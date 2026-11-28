@@ -1,5 +1,5 @@
 {
-  "now_perth": "Sat, 28 Nov, 3:12 pm",
+  "now_perth": "Sun, 29 Nov, 3:46 am",
   "bengals_next": {
     "id": "401873087",
     "week": 12,
@@ -13,8 +13,8 @@
       "tempC": 9
     },
     "moneyline": {
-      "away": "+418",
-      "home": "-550"
+      "away": "+411",
+      "home": "-539"
     },
     "detail": "11/29 - 1:00 PM EST",
     "final": false,
@@ -281,9 +281,27 @@
   },
   "news_bengals": [
     {
+      "headline": "Why Bengals' 2025 first-rounder Stewart can't crack lineup",
+      "summary": "Stewart hasn't seen action in three games this season despite being healthy enough to play.",
+      "published": "2026-11-28T15:11:48Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50621182/bengals-shemar-stewart-playing"
+    },
+    {
+      "headline": "Tee Higgins questionable vs. Saints with hamstring injury",
+      "summary": "Ben Baby reports on Higgins missing Friday's practice and Zac Taylor's optimism about his availability for Sunday.",
+      "published": "2026-11-28T06:58:33Z",
+      "url": "https://www.espn.com/video/clip/_/id/50619575/tee-higgins-questionable-vs-saints-hamstring-injury"
+    },
+    {
+      "headline": "NFL Week 12 betting odds: Lines and totals for every game",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 12.",
+      "published": "2026-11-28T03:51:36Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50570870/2026-nfl-week-12-schedule-odds-point-spreads-totals"
+    },
+    {
       "headline": "Bengals WR Tee Higgins dealing with 'sore' hamstring, says coach Zac Taylor",
       "summary": "Bengals receiver Tee Higgins is dealing with a \"sore\" hamstring, according to coach Zac Taylor, and is listed as questionable for Sunday's game vs. the Saints.",
-      "published": "2026-11-27T22:33:18Z",
+      "published": "2026-11-28T15:13:06Z",
       "url": "https://www.espn.com/nfl/story/_/id/50614804/bengals-wr-higgins-dealing-sore-hamstring-says-taylor"
     },
     {
@@ -309,24 +327,6 @@
       "summary": "Seahawks vs. 49ers? Kirk Cousins against Atlanta? There are 12 more games in Week 12, and we have picks, predictions and more for all of them.",
       "published": "2026-11-28T01:43:38Z",
       "url": "https://www.espn.com/nfl/story/_/id/50587851/week-12-picks-predictions-schedule-fantasy-odds-2026"
-    },
-    {
-      "headline": "NFL Week 12 betting odds: Lines and totals for every game",
-      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 12.",
-      "published": "2026-11-26T14:29:00Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50570870/2026-nfl-week-12-schedule-odds-point-spreads-totals"
-    },
-    {
-      "headline": "Bengals look to get back on track when they host the Saints on a short week",
-      "summary": "Most coaches don't like coming off a Monday night game the week of Thanksgiving because of changes to the practice schedule and a short week of preparation becoming even more condensed.",
-      "published": "2026-11-26T00:37:33Z",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873087"
-    },
-    {
-      "headline": "NFL survivor power rankings: Why this is the week to use the Jaguars or Texans",
-      "summary": "ESPN NFL survivor pool strategy, predictions and ranking the top seven options for Week 12.",
-      "published": "2026-11-25T18:23:21Z",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/50594339/nfl-survivor-week-12-survivor-pool-strategy-advice-picks"
     }
   ],
   "news_opponent": [
@@ -1346,8 +1346,8 @@
         "tempC": 8
       },
       "moneyline": {
-        "away": "-266",
-        "home": "+221"
+        "away": "-263",
+        "home": "+218"
       },
       "detail": "11/29 - 1:00 PM EST",
       "final": false,
@@ -1386,12 +1386,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 78,
+        "tempF": 79,
         "tempC": 26
       },
       "moneyline": {
-        "away": "-258",
-        "home": "+212"
+        "away": "-259",
+        "home": "+213"
       },
       "detail": "11/29 - 1:00 PM EST",
       "final": false,
@@ -1430,8 +1430,8 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 36,
-        "tempC": 2
+        "tempF": 37,
+        "tempC": 3
       },
       "moneyline": {
         "away": "+252",
@@ -1474,12 +1474,12 @@
       "clock": null,
       "weather": {
         "text": "Partly sunny",
-        "tempF": 65,
-        "tempC": 18
+        "tempF": 67,
+        "tempC": 19
       },
       "moneyline": {
-        "away": "+630",
-        "home": "-930"
+        "away": "+640",
+        "home": "-970"
       },
       "detail": "11/29 - 1:00 PM EST",
       "final": false,
@@ -1518,12 +1518,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly cloudy",
-        "tempF": 66,
-        "tempC": 19
+        "tempF": 65,
+        "tempC": 18
       },
       "moneyline": {
-        "away": "+267",
-        "home": "-332"
+        "away": "+260",
+        "home": "-323"
       },
       "detail": "11/29 - 1:00 PM EST",
       "final": false,
@@ -1562,12 +1562,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 73,
-        "tempC": 23
+        "tempF": 71,
+        "tempC": 22
       },
       "moneyline": {
-        "away": "-150",
-        "home": "+127"
+        "away": "-154",
+        "home": "+130"
       },
       "detail": "11/29 - 4:05 PM EST",
       "final": false,
@@ -1588,7 +1588,7 @@
         "record": "5-5"
       },
       "line": "NE -3",
-      "overUnder": 34.5,
+      "overUnder": 35.5,
       "venue": "SoFi Stadium",
       "city": "Inglewood",
       "tv": [
@@ -1610,8 +1610,8 @@
         "tempC": 24
       },
       "moneyline": {
-        "away": "-343",
-        "home": "+276"
+        "away": "-346",
+        "home": "+278"
       },
       "detail": "11/29 - 4:25 PM EST",
       "final": false,
@@ -1650,12 +1650,12 @@
       "clock": null,
       "weather": {
         "text": "Rain",
-        "tempF": 68,
-        "tempC": 20
+        "tempF": 69,
+        "tempC": 21
       },
       "moneyline": {
-        "away": "-121",
-        "home": "+102"
+        "away": "-122",
+        "home": "+104"
       },
       "detail": "11/29 - 4:25 PM EST",
       "final": false,
@@ -1693,13 +1693,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
+        "text": "Rain",
         "tempF": 49,
         "tempC": 9
       },
       "moneyline": {
-        "away": "+199",
-        "home": "-241"
+        "away": "+194",
+        "home": "-235"
       },
       "detail": "11/29 - 8:20 PM EST",
       "final": false,
@@ -1720,7 +1720,7 @@
         "record": "4-7"
       },
       "line": "CLE -4.5",
-      "overUnder": 39.5,
+      "overUnder": 38.5,
       "venue": "Huntington Bank Field",
       "city": "Cleveland",
       "tv": [
@@ -1738,12 +1738,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 67,
-        "tempC": 19
+        "tempF": 68,
+        "tempC": 20
       },
       "moneyline": {
-        "away": "+134",
-        "home": "-159"
+        "away": "+136",
+        "home": "-161"
       },
       "detail": "11/30 - 8:15 PM EST",
       "final": false,

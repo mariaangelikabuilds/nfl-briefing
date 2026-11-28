@@ -170,6 +170,16 @@
     "401873083"
   ],
   "briefing": {
+    "league": {
+      "lines": [
+        ">Buffalo beat Kansas City 13-10 at Highmark to move to 10-1. Mahomes went 16/29 for 174 yards. The Chiefs drop to 8-3 and the AFC top seed is slipping away.",
+        "Pittsburgh hammered Denver 27-5 on Prime. Bo Nix: 22/40, 169 yards, 2 INT. The Steelers are 7-4 and Denver falls to 8-3.",
+        "Chicago won 39-35 at Detroit on Thanksgiving despite Jahmyr Gibbs going 21 carries for 205 yards and 3 TDs. Bears 9-2, Lions 8-3.",
+        "Philadelphia edged Dallas 39-38. Joe Milton threw for 331 and 3 TDs, DeVonta Smith had 11 catches for 200 yards and 2 scores.",
+        "Seahawks at 49ers is the Week 12 line of note: SEA -1.5, total 42.5, rain in Santa Clara, Mon 30 Nov, 5:25 am Perth.",
+        "Cleveland hosts Las Vegas Monday 9:20 am Perth as CLE -4.5, total 39.5. A Browns win keeps them at the edge of the AFC North race."
+      ]
+    },
     "pregame": {
       "matchup_read": "Bengals host the Saints at Paycor on Monday 2:00 am Perth, cloudy and 9C. Cincinnati is 7-3 and laying 9.5 with a total of 48.5. New Orleans is 3-7 and coming off a 21-13 loss in Chicago.",
       "storylines": [
@@ -196,17 +206,7 @@
       "division_meaning": "Cincinnati stays first at 7-3 with a +83 differential, but it is L1. Cleveland and Pittsburgh are both 6-4. Baltimore is 4-7 on a six-game slide after losing 35-33 at Carolina.",
       "the_take": "The five-game win streak hid a run game that does not exist. 2.2 yards per carry and 150 rushing yards allowed is how you lose January games, not just Monday nights in Landover."
     },
-    "postgame_for": "401873078",
-    "league": {
-      "lines": [
-        ">Buffalo beat Kansas City 13-10 at Highmark to move to 10-1. Mahomes went 16/29 for 174 yards. The Chiefs drop to 8-3 and the AFC top seed is slipping away.",
-        "Pittsburgh hammered Denver 27-5 on Prime. Bo Nix: 22/40, 169 yards, 2 INT. The Steelers are 7-4 and Denver falls to 8-3.",
-        "Chicago won 39-35 at Detroit on Thanksgiving despite Jahmyr Gibbs going 21 carries for 205 yards and 3 TDs. Bears 9-2, Lions 8-3.",
-        "Philadelphia edged Dallas 39-38. Joe Milton threw for 331 and 3 TDs, DeVonta Smith had 11 catches for 200 yards and 2 scores.",
-        "Seahawks at 49ers is the Week 12 line of note: SEA -1.5, total 42.5, rain in Santa Clara, Mon 30 Nov, 5:25 am Perth.",
-        "Cleveland hosts Las Vegas Monday 9:20 am Perth as CLE -4.5, total 39.5. A Browns win keeps them at the edge of the AFC North race."
-      ]
-    }
+    "postgame_for": "401873078"
   },
   "written_at": "2026-11-28T07:12:14.085Z",
   "last_error": null
