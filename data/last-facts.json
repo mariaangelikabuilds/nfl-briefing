@@ -1,5 +1,5 @@
 {
-  "now_perth": "Sun, 29 Nov, 3:46 am",
+  "now_perth": "Sun, 29 Nov, 2:45 pm",
   "bengals_next": {
     "id": "401873087",
     "week": 12,
@@ -13,8 +13,8 @@
       "tempC": 9
     },
     "moneyline": {
-      "away": "+411",
-      "home": "-539"
+      "away": "+420",
+      "home": "-554"
     },
     "detail": "11/29 - 1:00 PM EST",
     "final": false,
@@ -35,7 +35,7 @@
       "record": "3-7"
     },
     "line": "CIN -9.5",
-    "overUnder": 48.5,
+    "overUnder": 47.5,
     "venue": "Paycor Stadium",
     "city": "Cincinnati",
     "tv": [
@@ -281,6 +281,12 @@
   },
   "news_bengals": [
     {
+      "headline": "Bengals activate WR Andrei Iosivas from IR after missing 8 games",
+      "summary": "Andrei Iosivas was officially activated from injured reserve Saturday, the team announced.",
+      "published": "2026-11-29T00:24:41Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50626626/bengals-activate-wr-andrei-iosivas-ir-missing-8-games"
+    },
+    {
       "headline": "Why Bengals' 2025 first-rounder Stewart can't crack lineup",
       "summary": "Stewart hasn't seen action in three games this season despite being healthy enough to play.",
       "published": "2026-11-28T15:11:48Z",
@@ -321,15 +327,15 @@
       "summary": "ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top five, in the top 10 and at No. 1.",
       "published": "2026-11-27T11:00:02Z",
       "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
-    },
-    {
-      "headline": "NFL Week 12 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Seahawks vs. 49ers? Kirk Cousins against Atlanta? There are 12 more games in Week 12, and we have picks, predictions and more for all of them.",
-      "published": "2026-11-28T01:43:38Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50587851/week-12-picks-predictions-schedule-fantasy-odds-2026"
     }
   ],
   "news_opponent": [
+    {
+      "headline": "NFL Week 12 uniforms: Rams debut alternates, Cowboys rock Thanksgiving throwbacks",
+      "summary": "Here's a look at what each NFL team is wearing in Week 12, led by an alternate uniform for the Los Angeles Rams.",
+      "published": "2026-11-29T01:37:02Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50577887/nfl-week-12-uniforms"
+    },
     {
       "headline": "NFL Week 12 betting odds: Lines and totals for every game",
       "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 12.",
@@ -341,12 +347,6 @@
       "summary": "Katherine Terrell explains why Jordyn Tyson's appearance in the game for New Orleans will make a difference.",
       "published": "2026-11-27T22:35:10Z",
       "url": "https://www.espn.com/video/clip/_/id/50614998/why-jordyn-tyson-needs-big-game-saints"
-    },
-    {
-      "headline": "NFL Week 12 uniforms: Rams debut alternates, Cowboys rock Thanksgiving throwbacks",
-      "summary": "Here's a look at what each NFL team is wearing in Week 12, led by an alternate uniform for the Los Angeles Rams.",
-      "published": "2026-11-27T21:58:32Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50577887/nfl-week-12-uniforms"
     },
     {
       "headline": "Saints rule TE Juwan Johnson out vs. Bengals; TE Noah Fant questionable",
@@ -1342,12 +1342,12 @@
       "clock": null,
       "weather": {
         "text": "Rain",
-        "tempF": 46,
+        "tempF": 47,
         "tempC": 8
       },
       "moneyline": {
-        "away": "-263",
-        "home": "+218"
+        "away": "-247",
+        "home": "+206"
       },
       "detail": "11/29 - 1:00 PM EST",
       "final": false,
@@ -1367,7 +1367,7 @@
         "winner": null,
         "record": "6-3-1"
       },
-      "line": "NYG -5.5",
+      "line": "NYG -4.5",
       "overUnder": 41.5,
       "venue": "Lucas Oil Stadium",
       "city": "Indianapolis",
@@ -1390,8 +1390,8 @@
         "tempC": 26
       },
       "moneyline": {
-        "away": "-259",
-        "home": "+213"
+        "away": "-275",
+        "home": "+224"
       },
       "detail": "11/29 - 1:00 PM EST",
       "final": false,
@@ -1411,7 +1411,7 @@
         "winner": null,
         "record": "3-8"
       },
-      "line": "NYJ -5.5",
+      "line": "NYJ -6",
       "overUnder": 39.5,
       "venue": "Hard Rock Stadium",
       "city": "Miami Gardens",
@@ -1430,12 +1430,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 37,
-        "tempC": 3
+        "tempF": 36,
+        "tempC": 2
       },
       "moneyline": {
-        "away": "+252",
-        "home": "-310"
+        "away": "+245",
+        "home": "-300"
       },
       "detail": "11/29 - 1:00 PM EST",
       "final": false,
@@ -1455,7 +1455,7 @@
         "winner": null,
         "record": "3-7"
       },
-      "line": "MIN -7",
+      "line": "MIN -6.5",
       "overUnder": 41.5,
       "venue": "U.S. Bank Stadium",
       "city": "Minneapolis",
@@ -1474,12 +1474,12 @@
       "clock": null,
       "weather": {
         "text": "Partly sunny",
-        "tempF": 67,
-        "tempC": 19
+        "tempF": 68,
+        "tempC": 20
       },
       "moneyline": {
-        "away": "+640",
-        "home": "-970"
+        "away": "+591",
+        "home": "-860"
       },
       "detail": "11/29 - 1:00 PM EST",
       "final": false,
@@ -1499,7 +1499,7 @@
         "winner": null,
         "record": "1-9"
       },
-      "line": "JAX -14",
+      "line": "JAX -13.5",
       "overUnder": 48.5,
       "venue": "EverBank Stadium",
       "city": "Jacksonville",
@@ -1522,8 +1522,8 @@
         "tempC": 18
       },
       "moneyline": {
-        "away": "+260",
-        "home": "-323"
+        "away": "+265",
+        "home": "-330"
       },
       "detail": "11/29 - 1:00 PM EST",
       "final": false,
@@ -1566,8 +1566,8 @@
         "tempC": 22
       },
       "moneyline": {
-        "away": "-154",
-        "home": "+130"
+        "away": "-173",
+        "home": "+146"
       },
       "detail": "11/29 - 4:05 PM EST",
       "final": false,
@@ -1610,8 +1610,8 @@
         "tempC": 24
       },
       "moneyline": {
-        "away": "-346",
-        "home": "+278"
+        "away": "-326",
+        "home": "+265"
       },
       "detail": "11/29 - 4:25 PM EST",
       "final": false,
@@ -1650,12 +1650,12 @@
       "clock": null,
       "weather": {
         "text": "Rain",
-        "tempF": 69,
-        "tempC": 21
+        "tempF": 68,
+        "tempC": 20
       },
       "moneyline": {
-        "away": "-122",
-        "home": "+104"
+        "away": "-119",
+        "home": "+101"
       },
       "detail": "11/29 - 4:25 PM EST",
       "final": false,
@@ -1676,7 +1676,7 @@
         "record": "6-4"
       },
       "line": "SEA -1.5",
-      "overUnder": 42.5,
+      "overUnder": 41.5,
       "venue": "Levi's Stadium",
       "city": "Santa Clara",
       "tv": [
@@ -1698,8 +1698,8 @@
         "tempC": 9
       },
       "moneyline": {
-        "away": "+194",
-        "home": "-235"
+        "away": "+233",
+        "home": "-285"
       },
       "detail": "11/29 - 8:20 PM EST",
       "final": false,
@@ -1719,7 +1719,7 @@
         "winner": null,
         "record": "4-7"
       },
-      "line": "CLE -4.5",
+      "line": "CLE -6",
       "overUnder": 38.5,
       "venue": "Huntington Bank Field",
       "city": "Cleveland",
@@ -1738,12 +1738,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 68,
-        "tempC": 20
+        "tempF": 69,
+        "tempC": 21
       },
       "moneyline": {
-        "away": "+136",
-        "home": "-161"
+        "away": "+140",
+        "home": "-166"
       },
       "detail": "11/30 - 8:15 PM EST",
       "final": false,
