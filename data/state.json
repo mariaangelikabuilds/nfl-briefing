@@ -167,47 +167,43 @@
     "401873080",
     "401873081",
     "401873082",
-    "401873083"
+    "401873083",
+    "401873084",
+    "401873085",
+    "401873086",
+    "401873087",
+    "401873088",
+    "401873089",
+    "401873090",
+    "401873091",
+    "401873092",
+    "401873093"
   ],
   "briefing": {
+    "pregame": null,
+    "pregame_for": "401873097",
+    "postgame": {
+      "what_decided_it": "Rain game, ugly on purpose. Cincinnati ran it 34 times for 126 yards, won the turnover battle 1-0, and went 6-12 on third down. New Orleans moved the ball for 313 yards but went 1-4 in the red zone and 0-4 on fourth down.",
+      "standouts": [
+        "Joe Burrow: 11/19, 141 yards, 1 TD, no picks, plus 8 carries for 35 yards and a rushing score. Efficient, not spectacular.",
+        "Samaje Perine: 14 carries, 64 yards, the lead back on a day with 34 team rushes.",
+        "Chris Olave had 7 for 129 for New Orleans and still no touchdown. That is the red zone story in one line."
+      ],
+      "division_meaning": "Bengals are 8-3 with a plus-93 point differential, a game clear of Pittsburgh at 7-4. Cleveland sits 6-5 after losing 13-16 at home to the Raiders. Baltimore is 4-8 and on a seven-game slide.",
+      "the_take": "Winning 19-9 without Tee Higgins, who was inactive with a hamstring, and with Ja'Marr Chase held to 1 catch for 15 yards is the kind of result good teams bank. Burrow downplayed an ankle knock, per ESPN. Watch that one."
+    },
+    "postgame_for": "401873087",
     "league": {
       "lines": [
-        ">Buffalo beat Kansas City 13-10 at Highmark to move to 10-1. Mahomes went 16/29 for 174 yards. The Chiefs drop to 8-3 and the AFC top seed is slipping away.",
-        "Pittsburgh hammered Denver 27-5 on Prime. Bo Nix: 22/40, 169 yards, 2 INT. The Steelers are 7-4 and Denver falls to 8-3.",
-        "Chicago won 39-35 at Detroit on Thanksgiving despite Jahmyr Gibbs going 21 carries for 205 yards and 3 TDs. Bears 9-2, Lions 8-3.",
-        "Philadelphia edged Dallas 39-38. Joe Milton threw for 331 and 3 TDs, DeVonta Smith had 11 catches for 200 yards and 2 scores.",
-        "Seahawks at 49ers is the Week 12 line of note: SEA -1.5, total 42.5, rain in Santa Clara, Mon 30 Nov, 5:25 am Perth.",
-        "Cleveland hosts Las Vegas Monday 9:20 am Perth as CLE -4.5, total 39.5. A Browns win keeps them at the edge of the AFC North race."
+        "Buffalo is 10-1 after holding Kansas City to 10 at home. James Cook III carried 32 times for 117 yards and a score. The Bills look like the AFC's bar.",
+        "San Francisco is 10-1 after a 20-17 win over Seattle. Jaxon Smith-Njigba had 7 for 138 and a TD in the loss.",
+        "Chicago won 39-35 at Detroit to go 9-2 despite Jahmyr Gibbs running for 205 and three scores. Caleb Williams threw for 345 and two.",
+        "Pittsburgh hammered Denver 27-5, dropping the Broncos to 8-3. Bo Nix threw two picks. The Steelers host Houston next, with Houston -3 on Mon, 7 Dec, 9:20 am Perth.",
+        "Cleveland's quarterback situation is unsettled. Coach Todd Monken called Deshaun Watson's late knee injury \"significant\", per ESPN.",
+        "Philadelphia edged Dallas 39-38 behind DeVonta Smith's 11 catches for 200 yards and two scores, and are still just 4-7."
       ]
-    },
-    "pregame": {
-      "matchup_read": "Bengals host the Saints at Paycor on Monday 2:00 am Perth, cloudy and 9C. Cincinnati is 7-3 and laying 9.5 with a total of 48.5. New Orleans is 3-7 and coming off a 21-13 loss in Chicago.",
-      "storylines": [
-        "ESPN's preview frames it as the Bengals trying to get back on track on a short week after Monday night, with Thanksgiving squeezing the practice schedule.",
-        "Cincinnati is on L1 after losing 22-20 at Washington. Burrow threw for 300 on 28 of 40 with 2 touchdowns and the run game still managed 31 yards on 14 carries.",
-        "A headline from Katherine Terrell asks whether the Saints offensive line will be at full strength Sunday, with linemen back at practice.",
-        "Tyler Shough went 25 of 42 for 222 with a touchdown and a pick against the Bears. Chris Olave had 9 catches for 102."
-      ],
-      "watch_for": [
-        "The run game. 2.2 yards a carry at Washington, with Perine at 6 for 26 and Chase Brown 6 for 6, is why a 300-yard passing day turned into 20 points.",
-        "Third down. Cincinnati went 4 of 12 in Landover and still had only 10 drives. Short week, so watch whether the early script gets cleaner.",
-        "Gesicki and Perine as outlets. They combined for 9 catches and 148 yards last week while Higgins had 2 for 43 with the score."
-      ],
-      "the_call": "Bengals win but do not cover the 9.5. Burrow gets his yards, the ground game stays stuck near last week's 2.2 a carry, and the Saints hang around into the fourth."
-    },
-    "pregame_for": "401873087",
-    "postgame": {
-      "what_decided_it": "Cincinnati ran for 31 yards on 14 carries and went 4-12 on third down. Washington gained 428 yards at 6.7 a play and moved 64 yards in 34 seconds at the end to set up the winning kick.",
-      "standouts": [
-        "Joe Burrow: 28/40, 300 yds, 2 TD, 0 INT. No turnovers, but 281 net passing yards had to carry everything.",
-        "Mike Gesicki led the receivers with 5 rec, 77 yds, and Samaje Perine added 4 rec, 71 yds plus 6 car, 26 yds.",
-        "Antonio Williams burned the secondary for 9 rec, 122 yds, and Jayden Daniels added 6 car, 55 yds on the ground."
-      ],
-      "division_meaning": "Cincinnati stays first at 7-3 with a +83 differential, but it is L1. Cleveland and Pittsburgh are both 6-4. Baltimore is 4-7 on a six-game slide after losing 35-33 at Carolina.",
-      "the_take": "The five-game win streak hid a run game that does not exist. 2.2 yards per carry and 150 rushing yards allowed is how you lose January games, not just Monday nights in Landover."
-    },
-    "postgame_for": "401873078"
+    }
   },
-  "written_at": "2026-11-28T07:12:14.085Z",
+  "written_at": "2026-11-30T07:27:00.989Z",
   "last_error": null
 }
