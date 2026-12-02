@@ -1,5 +1,5 @@
 {
-  "now_perth": "Tue, 1 Dec, 9:34 am",
+  "now_perth": "Wed, 2 Dec, 6:31 pm",
   "bengals_next": {
     "id": "401873097",
     "week": 13,
@@ -9,12 +9,12 @@
     "clock": null,
     "weather": {
       "text": "Cloudy",
-      "tempF": 51,
-      "tempC": 11
+      "tempF": 53,
+      "tempC": 12
     },
     "moneyline": {
-      "away": "-343",
-      "home": "+276"
+      "away": "-307",
+      "home": "+250"
     },
     "detail": "12/6 - 1:00 PM EST",
     "final": false,
@@ -34,7 +34,7 @@
       "winner": null,
       "record": "8-3"
     },
-    "line": "CIN -7",
+    "line": "CIN -6.5",
     "overUnder": 42.5,
     "venue": "Huntington Bank Field",
     "city": "Cleveland",
@@ -285,55 +285,79 @@
   },
   "news_bengals": [
     {
-      "headline": "NFL Week 12 arrivals: Bryce Young leads arrivals ahead of 'MNF'",
-      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
-      "published": "2026-12-01T00:56:04Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50588078/nfl-week-12-fashionable-arrivals"
-    },
-    {
-      "headline": "Bengals' Joe Burrow (ankle) in line to face Browns, coach Zac Taylor says",
-      "summary": "Zac Taylor said there isn't any concern from his end about whether Joe Burrow will be able to play against the Browns in Cleveland this weekend.",
-      "published": "2026-11-30T21:50:00Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50647418/bengals-joe-burrow-ankle-line-face-browns"
-    },
-    {
-      "headline": "NFL Week 13 odds for every game: Nine road teams favored",
-      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 13.",
-      "published": "2026-11-30T16:25:11Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals"
+      "headline": "Breaking down the state of the Bengals run game",
+      "summary": "Ben Baby discusses the Bengals run game and lack of production.",
+      "published": "2026-12-02T02:12:24Z",
+      "url": "https://www.espn.com/video/clip/_/id/50659037/breaking-state-bengals-run-game"
     },
     {
       "headline": "How active NFL players continue to redefine all-time sack list",
       "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
-      "published": "2026-11-30T16:49:34Z",
+      "published": "2026-12-01T21:11:45Z",
       "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald"
     },
     {
-      "headline": "2027 NFL draft order projections for Round 1, chances for top pick, more",
-      "summary": "ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top five, in the top 10 and at No. 1.",
-      "published": "2026-11-30T11:00:08Z",
+      "headline": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
+      "summary": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
+      "published": "2026-12-01T19:40:15Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs"
+    },
+    {
+      "headline": "Ja'Marr Chase: I've never seen anybody work harder than Joe Burrow",
+      "summary": "Ja'Marr Chase: I've never seen anybody work harder than Joe Burrow",
+      "published": "2026-12-01T19:10:00Z",
+      "url": "https://www.espn.com/video/clip/_/id/50655880/never-seen-anybody-work-harder-joe-burrow"
+    },
+    {
+      "headline": "Which team is the biggest threat to the Bills in the AFC?",
+      "summary": "Which team is the biggest threat to the Bills in the AFC?",
+      "published": "2026-12-01T15:03:46Z",
+      "url": "https://www.espn.com/video/clip/_/id/50653966/which-team-biggest-threat-bills-afc"
+    },
+    {
+      "headline": "NFL Power Rankings: Stacking all 32 teams for Week 13, plus early draft nuggets",
+      "summary": "How does every NFL team stack up heading into Week 13? We made our 1-32 list and went through early draft strategy for each team.",
+      "published": "2026-12-01T23:11:34Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50645384/nfl-power-rankings-week-13-draft-position-needs-quarterbacks"
+    },
+    {
+      "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 12",
+      "summary": "ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top 10 and at No. 1 after Week 12.",
+      "published": "2026-12-01T19:23:17Z",
       "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
     },
     {
-      "headline": "NFL Week 12: Big takeaways, questions and fantasy spin from Sunday's games",
-      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 12.",
-      "published": "2026-11-30T05:02:24Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50634590/week-12-sunday-games-takeaways-questions-2026"
-    },
-    {
-      "headline": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
-      "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-      "published": "2026-11-30T04:24:46Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026"
-    },
-    {
-      "headline": "Bengals' Joe Burrow downplays potential ankle injury after win over Saints",
-      "summary": "Quarterback Joe Burrow downplayed a potential ankle injury that he picked up in the closing minutes of the Bengals' 19-9 victory over the Saints.",
-      "published": "2026-11-29T23:46:12Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50638023/bengals-joe-burrow-downplays-potential-ankle-injury-win"
+      "headline": "NFL Week 12 arrivals: Bryce Young leads arrivals ahead of 'MNF'",
+      "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
+      "published": "2026-12-01T00:56:04Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50588078/nfl-week-12-fashionable-arrivals"
     }
   ],
   "news_opponent": [
+    {
+      "headline": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "published": "2026-12-01T21:11:45Z",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald"
+    },
+    {
+      "headline": "What's next for the Browns after Watson's injury?",
+      "summary": "Daniel Oyefusi reports on the outlook for the Browns after Deshaun Watson's devastating injury against the Raiders.",
+      "published": "2026-12-01T18:23:35Z",
+      "url": "https://www.espn.com/video/clip/_/id/50655636/next-browns-watson-injury"
+    },
+    {
+      "headline": "NFL Power Rankings: Stacking all 32 teams for Week 13, plus early draft nuggets",
+      "summary": "How does every NFL team stack up heading into Week 13? We made our 1-32 list and went through early draft strategy for each team.",
+      "published": "2026-12-01T23:11:34Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50645384/nfl-power-rankings-week-13-draft-position-needs-quarterbacks"
+    },
+    {
+      "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 12",
+      "summary": "ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top 10 and at No. 1 after Week 12.",
+      "published": "2026-12-01T19:23:17Z",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
     {
       "headline": "NFL Week 12 arrivals: Bryce Young leads arrivals ahead of 'MNF'",
       "summary": "NFL stars continue to turn game-day arrivals into their own weekly fashion showcase.",
@@ -357,30 +381,6 @@
       "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 13.",
       "published": "2026-11-30T16:25:11Z",
       "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals"
-    },
-    {
-      "headline": "Stephen A. doubts Shedeur Sanders can carry the Browns to the postseason",
-      "summary": "Stephen A. doubts Shedeur Sanders can carry the Browns to the postseason",
-      "published": "2026-11-30T16:48:52Z",
-      "url": "https://www.espn.com/video/clip/_/id/50645313/stephen-doubts-shedeur-sanders-carry-browns-postseason"
-    },
-    {
-      "headline": "What's next for the Browns?",
-      "summary": "Daniel Oyefusi breaks down the next steps for the Cleveland Browns after Deshaun Watson's season-ending injury.",
-      "published": "2026-11-30T15:37:06Z",
-      "url": "https://www.espn.com/video/clip/_/id/50645035/next-browns"
-    },
-    {
-      "headline": "Why Rex Ryan isn't ruling out the Browns after Deshaun Watson's injury",
-      "summary": "Why Rex Ryan isn't ruling out the Browns after Deshaun Watson's injury ",
-      "published": "2026-11-30T13:54:13Z",
-      "url": "https://www.espn.com/video/clip/_/id/50644465/why-rex-ryan-ruling-browns-deshaun-watson-injury"
-    },
-    {
-      "headline": "11 NFL teams that might need a new QB in 2027: Seahawks? Steelers? Falcons?",
-      "summary": "Should Seattle move on from Sam Darnold? Is it time for Atlanta to give up on Michael Penix Jr.? Where do the Steelers, Broncos and Saints go from here?",
-      "published": "2026-11-30T17:10:03Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50634773/week-12-quarterback-changes-2027-seahawks-steelers-broncos"
     }
   ],
   "league_week": 13,
@@ -535,7 +535,7 @@
         {
           "stat": "passingYards",
           "line": "21/31, 331 YDS, 3 TD, 1 INT",
-          "player": "Joe Milton",
+          "player": "Joe Milton III",
           "team": null
         },
         {
@@ -1174,31 +1174,27 @@
       "week": 12,
       "kickoff": "2026-12-01T01:15Z",
       "timeValid": true,
-      "state": "in",
-      "clock": "7:25 Q1",
-      "weather": {
-        "text": "7",
-        "tempF": 72,
-        "tempC": 22
-      },
+      "state": "post",
+      "clock": null,
+      "weather": null,
       "moneyline": null,
-      "detail": "7:25 - 1st",
-      "final": false,
+      "detail": "Final",
+      "final": true,
       "home": {
         "id": "27",
         "abbr": "TB",
         "name": "Tampa Bay Buccaneers",
-        "score": null,
-        "winner": null,
-        "record": "3-7"
+        "score": 20,
+        "winner": false,
+        "record": "3-8"
       },
       "away": {
         "id": "29",
         "abbr": "CAR",
         "name": "Carolina Panthers",
-        "score": null,
-        "winner": null,
-        "record": "5-5"
+        "score": 38,
+        "winner": true,
+        "record": "6-5"
       },
       "line": null,
       "overUnder": null,
@@ -1207,7 +1203,26 @@
       "tv": [
         "ESPN"
       ],
-      "leaders": [],
+      "leaders": [
+        {
+          "stat": "passingYards",
+          "line": "31/46, 323 YDS, 1 TD, 2 INT",
+          "player": "Baker Mayfield",
+          "team": null
+        },
+        {
+          "stat": "rushingYards",
+          "line": "25 CAR, 198 YDS, 3 TD",
+          "player": "Chuba Hubbard",
+          "team": null
+        },
+        {
+          "stat": "receivingYards",
+          "line": "6 REC, 162 YDS, 1 TD",
+          "player": "Jalen Coker",
+          "team": null
+        }
+      ],
       "kickoff_perth": "Tue, 1 Dec, 9:15 am"
     },
     {
@@ -1218,13 +1233,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Partly cloudy",
+        "text": "Intermittent clouds",
         "tempF": 66,
         "tempC": 19
       },
       "moneyline": {
-        "away": "-127",
-        "home": "+108"
+        "away": "-130",
+        "home": "+110"
       },
       "detail": "12/3 - 8:15 PM EST",
       "final": false,
@@ -1245,7 +1260,7 @@
         "record": "8-3"
       },
       "line": "KC -2.5",
-      "overUnder": 43.5,
+      "overUnder": 42.5,
       "venue": "SoFi Stadium",
       "city": "Inglewood",
       "tv": [
@@ -1262,13 +1277,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
-        "tempF": 65,
-        "tempC": 18
+        "text": "Rain",
+        "tempF": 66,
+        "tempC": 19
       },
       "moneyline": {
-        "away": "-265",
-        "home": "+217"
+        "away": "-259",
+        "home": "+213"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1289,7 +1304,7 @@
         "record": "8-3"
       },
       "line": "DET -5.5",
-      "overUnder": 52.5,
+      "overUnder": 54.5,
       "venue": "Mercedes-Benz Stadium",
       "city": "Atlanta",
       "tv": [
@@ -1306,13 +1321,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 45,
-        "tempC": 7
+        "text": "Rain",
+        "tempF": 49,
+        "tempC": 9
       },
       "moneyline": {
-        "away": "+153",
-        "home": "-182"
+        "away": "+155",
+        "home": "-184"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1333,7 +1348,7 @@
         "record": "8-3"
       },
       "line": "CHI -3.5",
-      "overUnder": 47.5,
+      "overUnder": 46.5,
       "venue": "Soldier Field",
       "city": "Chicago",
       "tv": [
@@ -1350,13 +1365,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
-        "tempF": 62,
-        "tempC": 17
+        "text": "Rain",
+        "tempF": 64,
+        "tempC": 18
       },
       "moneyline": {
-        "away": "-269",
-        "home": "+221"
+        "away": "-222",
+        "home": "+185"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1376,8 +1391,8 @@
         "winner": null,
         "record": "5-5-1"
       },
-      "line": "WSH -5.5",
-      "overUnder": 48.5,
+      "line": "WSH -4.5",
+      "overUnder": 45.5,
       "venue": "Nissan Stadium",
       "city": "Nashville",
       "tv": [
@@ -1394,13 +1409,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
-        "tempF": 77,
-        "tempC": 25
+        "text": "Intermittent clouds",
+        "tempF": 79,
+        "tempC": 26
       },
       "moneyline": {
-        "away": "-329",
-        "home": "+266"
+        "away": "-303",
+        "home": "+247"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1420,8 +1435,8 @@
         "winner": null,
         "record": "6-5"
       },
-      "line": "GB -7",
-      "overUnder": 44.5,
+      "line": "GB -6.5",
+      "overUnder": 43.5,
       "venue": "Caesars Superdome",
       "city": "New Orleans",
       "tv": [
@@ -1438,13 +1453,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
+        "text": "Partly sunny",
         "tempF": 48,
         "tempC": 9
       },
       "moneyline": {
-        "away": "-283",
-        "home": "+231"
+        "away": "-287",
+        "home": "+235"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1464,7 +1479,7 @@
         "winner": null,
         "record": "10-1"
       },
-      "line": "SF -6",
+      "line": "SF -6.5",
       "overUnder": 45.5,
       "venue": "MetLife Stadium",
       "city": "East Rutherford",
@@ -1482,13 +1497,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Showers",
+        "text": "Mostly cloudy",
         "tempF": 83,
         "tempC": 28
       },
       "moneyline": {
-        "away": "+275",
-        "home": "-342"
+        "away": "+292",
+        "home": "-365"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1498,7 +1513,7 @@
         "name": "Tampa Bay Buccaneers",
         "score": null,
         "winner": null,
-        "record": "3-7"
+        "record": "3-8"
       },
       "away": {
         "id": "24",
@@ -1508,7 +1523,7 @@
         "winner": null,
         "record": "1-10"
       },
-      "line": "TB -6.5",
+      "line": "TB -7",
       "overUnder": 40.5,
       "venue": "Raymond James Stadium",
       "city": "Tampa",
@@ -1526,13 +1541,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 41,
-        "tempC": 5
+        "text": "Cloudy",
+        "tempF": 33,
+        "tempC": 1
       },
       "moneyline": {
-        "away": "+820",
-        "home": "-1380"
+        "away": "+1160",
+        "home": "-2500"
       },
       "detail": "12/6 - 4:05 PM EST",
       "final": false,
@@ -1552,8 +1567,8 @@
         "winner": null,
         "record": "1-10"
       },
-      "line": "DEN -14.5",
-      "overUnder": 35.5,
+      "line": "DEN -16.5",
+      "overUnder": 36.5,
       "venue": "Empower Field at Mile High",
       "city": "Denver",
       "tv": [
@@ -1570,13 +1585,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
+        "text": "Mostly sunny",
         "tempF": 64,
         "tempC": 18
       },
       "moneyline": {
-        "away": "-222",
-        "home": "+185"
+        "away": "-204",
+        "home": "+171"
       },
       "detail": "12/6 - 4:05 PM EST",
       "final": false,
@@ -1614,13 +1629,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
+        "text": "Mostly cloudy",
         "tempF": 40,
         "tempC": 4
       },
       "moneyline": {
-        "away": "+230",
-        "home": "-280"
+        "away": "+221",
+        "home": "-270"
       },
       "detail": "12/6 - 4:25 PM EST",
       "final": false,
@@ -1638,10 +1653,10 @@
         "name": "Carolina Panthers",
         "score": null,
         "winner": null,
-        "record": "5-5"
+        "record": "6-5"
       },
       "line": "MIN -6.5",
-      "overUnder": 42.5,
+      "overUnder": 43.5,
       "venue": "U.S. Bank Stadium",
       "city": "Minneapolis",
       "tv": [
@@ -1658,13 +1673,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 41,
-        "tempC": 5
+        "text": "Mostly cloudy",
+        "tempF": 42,
+        "tempC": 6
       },
       "moneyline": {
-        "away": "-525",
-        "home": "+399"
+        "away": "-486",
+        "home": "+374"
       },
       "detail": "12/6 - 4:25 PM EST",
       "final": false,
@@ -1702,13 +1717,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly cloudy",
-        "tempF": 50,
-        "tempC": 10
+        "text": "Cloudy",
+        "tempF": 53,
+        "tempC": 12
       },
       "moneyline": {
-        "away": "-156",
-        "home": "+132"
+        "away": "-136",
+        "home": "+116"
       },
       "detail": "12/6 - 8:20 PM EST",
       "final": false,
@@ -1728,8 +1743,8 @@
         "winner": null,
         "record": "5-6"
       },
-      "line": "HOU -3",
-      "overUnder": 40.5,
+      "line": "HOU -2.5",
+      "overUnder": 39.5,
       "venue": "Acrisure Stadium",
       "city": "Pittsburgh",
       "tv": [
@@ -1746,13 +1761,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Partly cloudy",
-        "tempF": 45,
+        "text": "Mostly cloudy",
+        "tempF": 44,
         "tempC": 7
       },
       "moneyline": {
-        "away": "+245",
-        "home": "-301"
+        "away": "+243",
+        "home": "-299"
       },
       "detail": "12/7 - 8:15 PM EST",
       "final": false,
