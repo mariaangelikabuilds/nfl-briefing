@@ -178,19 +178,10 @@
     "401873091",
     "401873092",
     "401873093",
-    "401873094"
+    "401873094",
+    "401873096"
   ],
   "briefing": {
-    "league": {
-      "lines": [
-        "Buffalo is 10-1 after a 13-10 win over Kansas City, James Cook III going 32 car, 117 yds, 1 TD. The Bills are BUF -9.5 at New England, Mon 7 Dec, 5:25 am Perth.",
-        "San Francisco is 10-1 after edging Seattle 20-17. Next up at the Giants as SF -6.5, total 45.5, Mon 7 Dec, 2:00 am.",
-        "Chicago is 9-2 after a 39-35 win in Detroit, Caleb Williams 30/44 for 345 and 2 TD. Jacksonville, also 8-3, visits Soldier Field with CHI -3.5.",
-        "Pittsburgh sits 7-4 after dismantling Denver 27-5. The Steelers host Houston on Sunday night, and the market has HOU -2.5, total 39.5.",
-        "Kansas City at the Rams opens Week 13, KC -2.5, total 42.5, Fri 4 Dec, 9:15 am Perth on Prime Video.",
-        "Browns QB Deshaun Watson has a fractured left tibial plateau and ligament damage, per the team. Headline framing: Shedeur Sanders gets a six-game runway."
-      ]
-    },
     "pregame": null,
     "pregame_for": "401873097",
     "postgame": {
@@ -203,8 +194,18 @@
       "division_meaning": "Bengals are 8-3 with a plus-93 point differential, a game clear of Pittsburgh at 7-4. Cleveland sits 6-5 after losing 13-16 at home to the Raiders. Baltimore is 4-8 and on a seven-game slide.",
       "the_take": "Winning 19-9 without Tee Higgins, who was inactive with a hamstring, and with Ja'Marr Chase held to 1 catch for 15 yards is the kind of result good teams bank. Burrow downplayed an ankle knock, per ESPN. Watch that one."
     },
-    "postgame_for": "401873087"
+    "postgame_for": "401873087",
+    "league": {
+      "lines": [
+        ">Buffalo is 10-1 after the 13-10 win over Kansas City, and now hosts New England as BUF -8.5 with a total of 44.5. Mon, 7 Dec, 5:25 am Perth.",
+        "Steelers host Houston on Sunday night, Mon, 7 Dec, 9:20 am Perth, and Pittsburgh is the home dog at HOU -2.5 with a 37.5 total. A 7-4 team getting points at home says plenty.",
+        "Chicago is 9-2 after the 39-35 win in Detroit and hosts 8-3 Jacksonville as CHI -3, total 44.5, in the rain. Best game on the Week 13 board.",
+        "San Francisco at 10-1 visits the 7-3-1 Giants as SF -6.5, total 46.5. Niners edged Seattle 20-17 last week.",
+        "Kansas City moved to 9-3 with a 17-10 win at the Rams on Thursday despite Patrick Mahomes going 28/43, 315 YDS, 2 INT.",
+        "Denver is 8-3 and favoured by 16.5 over 1-10 Miami in flurries, total 36.5. Broncos are coming off a 27-5 loss in Pittsburgh."
+      ]
+    }
   },
-  "written_at": "2026-12-02T10:31:18.519Z",
+  "written_at": "2026-12-04T13:17:07.964Z",
   "last_error": null
 }

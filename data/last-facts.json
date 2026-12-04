@@ -1,5 +1,5 @@
 {
-  "now_perth": "Thu, 3 Dec, 10:50 pm",
+  "now_perth": "Fri, 4 Dec, 9:17 pm",
   "bengals_next": {
     "id": "401873097",
     "week": 13,
@@ -9,12 +9,12 @@
     "clock": null,
     "weather": {
       "text": "Cloudy",
-      "tempF": 55,
-      "tempC": 13
+      "tempF": 58,
+      "tempC": 14
     },
     "moneyline": {
-      "away": "-316",
-      "home": "+256"
+      "away": "-346",
+      "home": "+278"
     },
     "detail": "12/6 - 1:00 PM EST",
     "final": false,
@@ -34,7 +34,7 @@
       "winner": null,
       "record": "8-3"
     },
-    "line": "CIN -6.5",
+    "line": "CIN -7",
     "overUnder": 42.5,
     "venue": "Huntington Bank Field",
     "city": "Cleveland",
@@ -285,102 +285,102 @@
   },
   "news_bengals": [
     {
+      "headline": "NFL Week 13 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+      "summary": "49ers at Giants? Jaguars at Bears? Jahmyr Gibbs vs. Bijan Robinson? We have picks, predictions and more for 13 remaining NFL games this weekend.",
+      "published": "2026-12-04T11:38:47Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026"
+    },
+    {
+      "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 12",
+      "summary": "ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top 10 and at No. 1 after Week 12.",
+      "published": "2026-12-04T11:00:02Z",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
+    {
+      "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+      "published": "2026-12-04T04:41:29Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
+    },
+    {
+      "headline": "NFL Week 13 arrivals: Travis Kelce's pinstripe look ahead of TNF tops fashion",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "published": "2026-12-04T02:09:00Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
+    },
+    {
+      "headline": "Bengals brace for a 'rough and grimy' AFC North test as Browns turn to Shedeur Sanders",
+      "summary": "— Joe Burrow and the Cincinnati Bengals are right where they want to be as the December stretch run begins on Sunday with a key AFC North road test against the Cleveland Browns.",
+      "published": "2026-12-03T21:51:32Z",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873097"
+    },
+    {
+      "headline": "NFL players honor foundations and causes close to home with My Cause My Cleats",
+      "summary": "NFL Weeks 12 and 13 mean special cleats around the league as part of the \"My Cause My Cleats\" campaign.",
+      "published": "2026-12-03T16:27:32Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50670789/mycause-mycleats-nfl-2026"
+    },
+    {
+      "headline": "NFL Week 13 odds for every game: Nine road teams favored",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 13.",
+      "published": "2026-12-03T16:00:17Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals"
+    },
+    {
       "headline": "Ranking the best NFL free agent signings from the 2026 offseason through Week 12",
       "summary": "Now that we're through 12 weeks of play, who were the best free agent signings from the 2026 NFL offseason? What about the worst? We stacked 165 deals.",
-      "published": "2026-12-03T11:20:03Z",
+      "published": "2026-12-03T18:19:28Z",
       "url": "https://www.espn.com/nfl/story/_/id/50664398/ranking-free-agent-signings-impact-2026-offseason-week-12"
-    },
-    {
-      "headline": "How shadowboxing is taking over NFL locker rooms: 'It's Rock, Paper, Scissors on steroids.'",
-      "summary": "The two-player game tests reaction time, anticipation and misdirection and has created deeper bonds within teams.",
-      "published": "2026-12-03T13:44:34Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50665589/shadowboxing-nfl-locker-rooms-rams-seahawks-browns"
-    },
-    {
-      "headline": "Joe Burrow not at 100%",
-      "summary": "Ben Baby reports on Joe Burrow's ankle and whether he'll play vs. the Browns.",
-      "published": "2026-12-03T00:04:25Z",
-      "url": "https://www.espn.com/video/clip/_/id/50668991/joe-burrow-not-100"
-    },
-    {
-      "headline": "Bengals' Joe Burrow tapes up ankle, limited in practice",
-      "summary": "Joe Burrow's left ankle was noticeably covered in black tape as he was a limited participant at Wednesday's practice, but the Bengals QB said he \"felt great.\"",
-      "published": "2026-12-02T22:58:02Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50668089/bengals-joe-burrow-tapes-ankle-limited-practice"
-    },
-    {
-      "headline": "NFL survivor power rankings: Why this is the week to use the Broncos or Bills",
-      "summary": "ESPN NFL survivor pool strategy, predictions and ranking the top seven options for Week 13.",
-      "published": "2026-12-02T19:58:42Z",
-      "url": "https://www.espn.com/fantasy/football/story/_/id/50664841/nfl-survivor-week-13-survivor-pool-strategy-advice-picks"
-    },
-    {
-      "headline": "2027 NFL free agency: Early top 25 list, plus predicting who might re-sign",
-      "summary": "We listed the NFL's top 25 pending free agents, including Puka Nacua, Joey Porter Jr. and Sam LaPorta. Plus, we have intel on who might return to their current team.",
-      "published": "2026-12-02T16:51:43Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50654092/2027-nfl-free-agents-ranking-top-25-predictions-buzz"
-    },
-    {
-      "headline": "Breaking down the state of the Bengals run game",
-      "summary": "Ben Baby discusses the Bengals run game and lack of production.",
-      "published": "2026-12-02T02:12:24Z",
-      "url": "https://www.espn.com/video/clip/_/id/50659037/breaking-state-bengals-run-game"
-    },
-    {
-      "headline": "How active NFL players continue to redefine all-time sack list",
-      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
-      "published": "2026-12-01T21:11:45Z",
-      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald"
     }
   ],
   "news_opponent": [
     {
+      "headline": "NFL Week 13 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+      "summary": "49ers at Giants? Jaguars at Bears? Jahmyr Gibbs vs. Bijan Robinson? We have picks, predictions and more for 13 remaining NFL games this weekend.",
+      "published": "2026-12-04T11:38:47Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026"
+    },
+    {
+      "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 12",
+      "summary": "ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top 10 and at No. 1 after Week 12.",
+      "published": "2026-12-04T11:00:02Z",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
+    {
+      "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+      "published": "2026-12-04T04:41:29Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
+    },
+    {
+      "headline": "NFL Week 13 arrivals: Travis Kelce's pinstripe look ahead of TNF tops fashion",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "published": "2026-12-04T02:09:00Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
+    },
+    {
+      "headline": "Bengals brace for a 'rough and grimy' AFC North test as Browns turn to Shedeur Sanders",
+      "summary": "— Joe Burrow and the Cincinnati Bengals are right where they want to be as the December stretch run begins on Sunday with a key AFC North road test against the Cleveland Browns.",
+      "published": "2026-12-03T21:51:32Z",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873097"
+    },
+    {
+      "headline": "NFL players honor foundations and causes close to home with My Cause My Cleats",
+      "summary": "NFL Weeks 12 and 13 mean special cleats around the league as part of the \"My Cause My Cleats\" campaign.",
+      "published": "2026-12-03T16:27:32Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50670789/mycause-mycleats-nfl-2026"
+    },
+    {
+      "headline": "NFL Week 13 odds for every game: Nine road teams favored",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 13.",
+      "published": "2026-12-03T16:00:17Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals"
+    },
+    {
       "headline": "Ranking top 2026 NFL rookies: Arvell Reese, Fernando Mendoza, others in top 10",
       "summary": "How does Fernando Mendoza stack up among rookies after his third start? Does Arvell Reese have the edge over David Bailey on defense? Here's our top-10 rookie list.",
-      "published": "2026-12-03T12:41:05Z",
+      "published": "2026-12-03T19:52:30Z",
       "url": "https://www.espn.com/nfl/story/_/id/50664405/2026-rookies-ranking-top-10-reese-bailey-styles-mendoza"
-    },
-    {
-      "headline": "Ranking the best NFL free agent signings from the 2026 offseason through Week 12",
-      "summary": "Now that we're through 12 weeks of play, who were the best free agent signings from the 2026 NFL offseason? What about the worst? We stacked 165 deals.",
-      "published": "2026-12-03T11:20:03Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50664398/ranking-free-agent-signings-impact-2026-offseason-week-12"
-    },
-    {
-      "headline": "How shadowboxing is taking over NFL locker rooms: 'It's Rock, Paper, Scissors on steroids.'",
-      "summary": "The two-player game tests reaction time, anticipation and misdirection and has created deeper bonds within teams.",
-      "published": "2026-12-03T13:44:34Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50665589/shadowboxing-nfl-locker-rooms-rams-seahawks-browns"
-    },
-    {
-      "headline": "Sanders: 'Important for me to be myself' as Browns' QB1 with Watson out",
-      "summary": "Shedeur Sanders said Wednesday that it is \"important for me to be myself\" as he steps in as the Browns' starting quarterback.",
-      "published": "2026-12-02T17:58:32Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50665450/shedeur-sanders-important-browns-qb1"
-    },
-    {
-      "headline": "NFL Week 13 latest intel, buzz questions, news, fantasy tips: What we're hearing",
-      "summary": "Here's what we're hearing on Shedeur Sanders' outlook as QB1, Sam Darnold's future in Seattle, Caleb Williams' next contract and Mac Jones' free agent potential.",
-      "published": "2026-12-02T21:20:03Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50654288/week-13-buzz-fantasy-predictions-graziano-fowler-2026"
-    },
-    {
-      "headline": "How active NFL players continue to redefine all-time sack list",
-      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
-      "published": "2026-12-01T21:11:45Z",
-      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald"
-    },
-    {
-      "headline": "What's next for the Browns after Watson's injury?",
-      "summary": "Daniel Oyefusi reports on the outlook for the Browns after Deshaun Watson's devastating injury against the Raiders.",
-      "published": "2026-12-01T18:23:35Z",
-      "url": "https://www.espn.com/video/clip/_/id/50655636/next-browns-watson-injury"
-    },
-    {
-      "headline": "NFL Power Rankings: Stacking all 32 teams for Week 13, plus early draft nuggets",
-      "summary": "How does every NFL team stack up heading into Week 13? We made our 1-32 list and went through early draft strategy for each team.",
-      "published": "2026-12-01T23:11:34Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50645384/nfl-power-rankings-week-13-draft-position-needs-quarterbacks"
     }
   ],
   "league_week": 13,
@@ -1230,43 +1230,55 @@
       "week": 13,
       "kickoff": "2026-12-04T01:15Z",
       "timeValid": true,
-      "state": "pre",
+      "state": "post",
       "clock": null,
-      "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 66,
-        "tempC": 19
-      },
-      "moneyline": {
-        "away": "-115",
-        "home": "-103"
-      },
-      "detail": "12/3 - 8:15 PM EST",
-      "final": false,
+      "weather": null,
+      "moneyline": null,
+      "detail": "Final",
+      "final": true,
       "home": {
         "id": "14",
         "abbr": "LAR",
         "name": "Los Angeles Rams",
-        "score": null,
-        "winner": null,
-        "record": "7-4"
+        "score": 10,
+        "winner": false,
+        "record": "7-5"
       },
       "away": {
         "id": "12",
         "abbr": "KC",
         "name": "Kansas City Chiefs",
-        "score": null,
-        "winner": null,
-        "record": "8-3"
+        "score": 17,
+        "winner": true,
+        "record": "9-3"
       },
-      "line": "KC -1.5",
-      "overUnder": 43.5,
+      "line": null,
+      "overUnder": null,
       "venue": "SoFi Stadium",
       "city": "Inglewood",
       "tv": [
         "Prime Video"
       ],
-      "leaders": [],
+      "leaders": [
+        {
+          "stat": "passingYards",
+          "line": "28/43, 315 YDS, 2 INT",
+          "player": "Patrick Mahomes",
+          "team": null
+        },
+        {
+          "stat": "rushingYards",
+          "line": "19 CAR, 107 YDS",
+          "player": "Blake Corum",
+          "team": null
+        },
+        {
+          "stat": "receivingYards",
+          "line": "8 REC, 86 YDS",
+          "player": "Josh Downs",
+          "team": null
+        }
+      ],
       "kickoff_perth": "Fri, 4 Dec, 9:15 am"
     },
     {
@@ -1278,12 +1290,12 @@
       "clock": null,
       "weather": {
         "text": "Thunderstorms",
-        "tempF": 65,
-        "tempC": 18
+        "tempF": 68,
+        "tempC": 20
       },
       "moneyline": {
-        "away": "-242",
-        "home": "+199"
+        "away": "-248",
+        "home": "+204"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1303,7 +1315,7 @@
         "winner": null,
         "record": "8-3"
       },
-      "line": "DET -4.5",
+      "line": "DET -5.5",
       "overUnder": 54.5,
       "venue": "Mercedes-Benz Stadium",
       "city": "Atlanta",
@@ -1326,8 +1338,8 @@
         "tempC": 9
       },
       "moneyline": {
-        "away": "+132",
-        "home": "-157"
+        "away": "+136",
+        "home": "-161"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1348,7 +1360,7 @@
         "record": "8-3"
       },
       "line": "CHI -3",
-      "overUnder": 45.5,
+      "overUnder": 44.5,
       "venue": "Soldier Field",
       "city": "Chicago",
       "tv": [
@@ -1365,13 +1377,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
-        "tempF": 65,
-        "tempC": 18
+        "text": "Thunderstorms",
+        "tempF": 67,
+        "tempC": 19
       },
       "moneyline": {
-        "away": "-203",
-        "home": "+170"
+        "away": "-204",
+        "home": "+171"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1392,7 +1404,7 @@
         "record": "5-5-1"
       },
       "line": "WSH -3.5",
-      "overUnder": 44.5,
+      "overUnder": 43.5,
       "venue": "Nissan Stadium",
       "city": "Nashville",
       "tv": [
@@ -1409,13 +1421,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
-        "tempF": 79,
-        "tempC": 26
+        "text": "Thunderstorms",
+        "tempF": 77,
+        "tempC": 25
       },
       "moneyline": {
-        "away": "-278",
-        "home": "+228"
+        "away": "-271",
+        "home": "+222"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1454,12 +1466,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 47,
+        "tempF": 46,
         "tempC": 8
       },
       "moneyline": {
-        "away": "-296",
-        "home": "+241"
+        "away": "-311",
+        "home": "+252"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1498,12 +1510,12 @@
       "clock": null,
       "weather": {
         "text": "Partly sunny",
-        "tempF": 83,
-        "tempC": 28
+        "tempF": 84,
+        "tempC": 29
       },
       "moneyline": {
-        "away": "+250",
-        "home": "-308"
+        "away": "+238",
+        "home": "-291"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1523,8 +1535,8 @@
         "winner": null,
         "record": "1-10"
       },
-      "line": "TB -6.5",
-      "overUnder": 40.5,
+      "line": "TB -6",
+      "overUnder": 41.5,
       "venue": "Raymond James Stadium",
       "city": "Tampa",
       "tv": [
@@ -1541,12 +1553,12 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
-        "tempF": 33,
+        "text": "Flurries",
+        "tempF": 34,
         "tempC": 1
       },
       "moneyline": {
-        "away": "+820",
+        "away": "+810",
         "home": "-1380"
       },
       "detail": "12/6 - 4:05 PM EST",
@@ -1590,8 +1602,8 @@
         "tempC": 18
       },
       "moneyline": {
-        "away": "-220",
-        "home": "+183"
+        "away": "-207",
+        "home": "+173"
       },
       "detail": "12/6 - 4:05 PM EST",
       "final": false,
@@ -1630,12 +1642,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly sunny",
-        "tempF": 40,
+        "tempF": 39,
         "tempC": 4
       },
       "moneyline": {
-        "away": "+261",
-        "home": "-322"
+        "away": "+255",
+        "home": "-314"
       },
       "detail": "12/6 - 4:25 PM EST",
       "final": false,
@@ -1674,12 +1686,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 41,
-        "tempC": 5
+        "tempF": 43,
+        "tempC": 6
       },
       "moneyline": {
-        "away": "-523",
-        "home": "+398"
+        "away": "-530",
+        "home": "+403"
       },
       "detail": "12/6 - 4:25 PM EST",
       "final": false,
@@ -1699,8 +1711,8 @@
         "winner": null,
         "record": "10-1"
       },
-      "line": "BUF -9.5",
-      "overUnder": 42.5,
+      "line": "BUF -8.5",
+      "overUnder": 44.5,
       "venue": "Gillette Stadium",
       "city": "Foxborough",
       "tv": [
@@ -1717,13 +1729,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
-        "tempF": 54,
-        "tempC": 12
+        "text": "Rain",
+        "tempF": 55,
+        "tempC": 13
       },
       "moneyline": {
-        "away": "-133",
-        "home": "+114"
+        "away": "-134",
+        "home": "+115"
       },
       "detail": "12/6 - 8:20 PM EST",
       "final": false,
@@ -1744,7 +1756,7 @@
         "record": "5-6"
       },
       "line": "HOU -2.5",
-      "overUnder": 38.5,
+      "overUnder": 37.5,
       "venue": "Acrisure Stadium",
       "city": "Pittsburgh",
       "tv": [
@@ -1762,12 +1774,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 46,
-        "tempC": 8
+        "tempF": 49,
+        "tempC": 9
       },
       "moneyline": {
         "away": "+237",
-        "home": "-290"
+        "home": "-291"
       },
       "detail": "12/7 - 8:15 PM EST",
       "final": false,
