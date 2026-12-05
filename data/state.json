@@ -182,6 +182,16 @@
     "401873096"
   ],
   "briefing": {
+    "league": {
+      "lines": [
+        "Buffalo is 10-1 after beating Kansas City 13-10, and now goes to New England as BUF -8.5 with a 44.5 total.",
+        "San Francisco is 10-1 after a 20-17 win over Seattle and lays SF -6.5 at the 7-3-1 Giants.",
+        "Kansas City bounced back 17-10 at the Rams on Thursday to reach 9-3, even with Mahomes throwing 2 INTs on 28/43 for 315.",
+        "Chicago, 9-2 after a 39-35 win at Detroit, hosts Jacksonville 8-3 as a 3-point favourite in the rain.",
+        "Pittsburgh at 7-4 hosts Houston Monday 9:20 am Perth, and the Texans are the 1.5-point road favourite.",
+        "Denver is DEN -16.5 against 1-10 Miami in snow, total 36.5, a week after being held to 5 points in Pittsburgh."
+      ]
+    },
     "pregame": {
       "matchup_read": "Bengals 8-3 at Browns 6-5, Monday 2:00 am Perth, rain and 14C in Cleveland. CIN -7 with a 40.5 total says grind, not shootout. Cincinnati ran it 34 times for 126 yards last week and may need that script again.",
       "storylines": [
@@ -208,17 +218,7 @@
       "division_meaning": "Bengals are 8-3 with a plus-93 point differential, a game clear of Pittsburgh at 7-4. Cleveland sits 6-5 after losing 13-16 at home to the Raiders. Baltimore is 4-8 and on a seven-game slide.",
       "the_take": "Winning 19-9 without Tee Higgins, who was inactive with a hamstring, and with Ja'Marr Chase held to 1 catch for 15 yards is the kind of result good teams bank. Burrow downplayed an ankle knock, per ESPN. Watch that one."
     },
-    "postgame_for": "401873087",
-    "league": {
-      "lines": [
-        "Buffalo is 10-1 after beating Kansas City 13-10, and now goes to New England as BUF -8.5 with a 44.5 total.",
-        "San Francisco is 10-1 after a 20-17 win over Seattle and lays SF -6.5 at the 7-3-1 Giants.",
-        "Kansas City bounced back 17-10 at the Rams on Thursday to reach 9-3, even with Mahomes throwing 2 INTs on 28/43 for 315.",
-        "Chicago, 9-2 after a 39-35 win at Detroit, hosts Jacksonville 8-3 as a 3-point favourite in the rain.",
-        "Pittsburgh at 7-4 hosts Houston Monday 9:20 am Perth, and the Texans are the 1.5-point road favourite.",
-        "Denver is DEN -16.5 against 1-10 Miami in snow, total 36.5, a week after being held to 5 points in Pittsburgh."
-      ]
-    }
+    "postgame_for": "401873087"
   },
   "written_at": "2026-12-05T07:00:02.866Z",
   "last_error": null
