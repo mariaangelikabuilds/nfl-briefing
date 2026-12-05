@@ -182,7 +182,21 @@
     "401873096"
   ],
   "briefing": {
-    "pregame": null,
+    "pregame": {
+      "matchup_read": "Bengals 8-3 at Browns 6-5, Monday 2:00 am Perth, rain and 14C in Cleveland. CIN -7 with a 40.5 total says grind, not shootout. Cincinnati ran it 34 times for 126 yards last week and may need that script again.",
+      "storylines": [
+        "Zac Taylor \"feels good\" about Joe Burrow and Tee Higgins playing, per the ESPN headline, though both are listed questionable.",
+        "An ESPN preview frames it as a \"rough and grimy\" AFC North test with the Browns turning to Shedeur Sanders.",
+        "Cleveland is on L1 after losing 13-16 at home to the Raiders, and sits at -35 point differential.",
+        "Win and Cincinnati stays clear of Pittsburgh at 7-4, who host Houston on Monday night Perth time."
+      ],
+      "watch_for": [
+        "Burrow's workload. He was 11/19 for 141 and ran 8 times for 35 and a TD against New Orleans.",
+        "Penalties. Cincinnati took 7 for 81 yards last week and that travels badly in rain.",
+        "Red zone. The Bengals went 2-4 inside the 20 in Week 12 and a 40.5 total leaves no room to waste drives."
+      ],
+      "the_call": "Bengals win but do not cover. Rain, a 40.5 total and a division road game point to something like a 10-point lead that never feels comfortable. Take the under and the moneyline at -342."
+    },
     "pregame_for": "401873097",
     "postgame": {
       "what_decided_it": "Rain game, ugly on purpose. Cincinnati ran it 34 times for 126 yards, won the turnover battle 1-0, and went 6-12 on third down. New Orleans moved the ball for 313 yards but went 1-4 in the red zone and 0-4 on fourth down.",
@@ -197,15 +211,15 @@
     "postgame_for": "401873087",
     "league": {
       "lines": [
-        ">Buffalo is 10-1 after the 13-10 win over Kansas City, and now hosts New England as BUF -8.5 with a total of 44.5. Mon, 7 Dec, 5:25 am Perth.",
-        "Steelers host Houston on Sunday night, Mon, 7 Dec, 9:20 am Perth, and Pittsburgh is the home dog at HOU -2.5 with a 37.5 total. A 7-4 team getting points at home says plenty.",
-        "Chicago is 9-2 after the 39-35 win in Detroit and hosts 8-3 Jacksonville as CHI -3, total 44.5, in the rain. Best game on the Week 13 board.",
-        "San Francisco at 10-1 visits the 7-3-1 Giants as SF -6.5, total 46.5. Niners edged Seattle 20-17 last week.",
-        "Kansas City moved to 9-3 with a 17-10 win at the Rams on Thursday despite Patrick Mahomes going 28/43, 315 YDS, 2 INT.",
-        "Denver is 8-3 and favoured by 16.5 over 1-10 Miami in flurries, total 36.5. Broncos are coming off a 27-5 loss in Pittsburgh."
+        "Buffalo is 10-1 after beating Kansas City 13-10, and now goes to New England as BUF -8.5 with a 44.5 total.",
+        "San Francisco is 10-1 after a 20-17 win over Seattle and lays SF -6.5 at the 7-3-1 Giants.",
+        "Kansas City bounced back 17-10 at the Rams on Thursday to reach 9-3, even with Mahomes throwing 2 INTs on 28/43 for 315.",
+        "Chicago, 9-2 after a 39-35 win at Detroit, hosts Jacksonville 8-3 as a 3-point favourite in the rain.",
+        "Pittsburgh at 7-4 hosts Houston Monday 9:20 am Perth, and the Texans are the 1.5-point road favourite.",
+        "Denver is DEN -16.5 against 1-10 Miami in snow, total 36.5, a week after being held to 5 points in Pittsburgh."
       ]
     }
   },
-  "written_at": "2026-12-04T13:17:07.964Z",
+  "written_at": "2026-12-05T07:00:02.866Z",
   "last_error": null
 }

@@ -1,5 +1,5 @@
 {
-  "now_perth": "Fri, 4 Dec, 9:17 pm",
+  "now_perth": "Sat, 5 Dec, 3:00 pm",
   "bengals_next": {
     "id": "401873097",
     "week": 13,
@@ -8,13 +8,13 @@
     "state": "pre",
     "clock": null,
     "weather": {
-      "text": "Cloudy",
+      "text": "Rain",
       "tempF": 58,
       "tempC": 14
     },
     "moneyline": {
-      "away": "-346",
-      "home": "+278"
+      "away": "-342",
+      "home": "+275"
     },
     "detail": "12/6 - 1:00 PM EST",
     "final": false,
@@ -35,7 +35,7 @@
       "record": "8-3"
     },
     "line": "CIN -7",
-    "overUnder": 42.5,
+    "overUnder": 40.5,
     "venue": "Huntington Bank Field",
     "city": "Cleveland",
     "tv": [
@@ -100,7 +100,7 @@
     ],
     "kickoff_perth": "Mon, 30 Nov, 2:00 am"
   },
-  "write_pregame": false,
+  "write_pregame": true,
   "write_postgame": false,
   "division": {
     "name": "AFC North",
@@ -285,9 +285,39 @@
   },
   "news_bengals": [
     {
+      "headline": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
+      "summary": "Bengals QB Joe Burrow and WR Tee Higgins are listed as questionable, but coach Zac Taylor says he \"feels good\" about the pair's chances to play against the Browns.",
+      "published": "2026-12-04T21:01:49Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing"
+    },
+    {
+      "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+      "published": "2026-12-04T19:43:09Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
+    },
+    {
+      "headline": "Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage",
+      "summary": "The Super Bowl will air on ESPN on Feb. 14, 2027. We have all-time lists, predictions and unforgettable moments.",
+      "published": "2026-12-04T19:30:35Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50119009/super-bowl-2027-lxi-countdown-top-10-lists-rankings"
+    },
+    {
+      "headline": "Week 13 betting preview: Analysis, best bets, TD predictions for Sunday",
+      "summary": "Our experts dive into the odds and player props for Week 13 and offer their betting tips and favorite plays.",
+      "published": "2026-12-04T15:55:03Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games"
+    },
+    {
+      "headline": "NFL Week 13 odds for every game: Road teams have the edge?",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 13.",
+      "published": "2026-12-04T16:12:21Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals"
+    },
+    {
       "headline": "NFL Week 13 preview: Picks, predictions, schedule, betting odds, fantasy tips",
       "summary": "49ers at Giants? Jaguars at Bears? Jahmyr Gibbs vs. Bijan Robinson? We have picks, predictions and more for 13 remaining NFL games this weekend.",
-      "published": "2026-12-04T11:38:47Z",
+      "published": "2026-12-05T06:05:36Z",
       "url": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026"
     },
     {
@@ -297,47 +327,35 @@
       "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
     },
     {
-      "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
-      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
-      "published": "2026-12-04T04:41:29Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
-    },
-    {
       "headline": "NFL Week 13 arrivals: Travis Kelce's pinstripe look ahead of TNF tops fashion",
       "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
       "published": "2026-12-04T02:09:00Z",
       "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
-    },
-    {
-      "headline": "Bengals brace for a 'rough and grimy' AFC North test as Browns turn to Shedeur Sanders",
-      "summary": "— Joe Burrow and the Cincinnati Bengals are right where they want to be as the December stretch run begins on Sunday with a key AFC North road test against the Cleveland Browns.",
-      "published": "2026-12-03T21:51:32Z",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873097"
-    },
-    {
-      "headline": "NFL players honor foundations and causes close to home with My Cause My Cleats",
-      "summary": "NFL Weeks 12 and 13 mean special cleats around the league as part of the \"My Cause My Cleats\" campaign.",
-      "published": "2026-12-03T16:27:32Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50670789/mycause-mycleats-nfl-2026"
-    },
-    {
-      "headline": "NFL Week 13 odds for every game: Nine road teams favored",
-      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 13.",
-      "published": "2026-12-03T16:00:17Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals"
-    },
-    {
-      "headline": "Ranking the best NFL free agent signings from the 2026 offseason through Week 12",
-      "summary": "Now that we're through 12 weeks of play, who were the best free agent signings from the 2026 NFL offseason? What about the worst? We stacked 165 deals.",
-      "published": "2026-12-03T18:19:28Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50664398/ranking-free-agent-signings-impact-2026-offseason-week-12"
     }
   ],
   "news_opponent": [
     {
+      "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+      "published": "2026-12-04T19:43:09Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
+    },
+    {
+      "headline": "Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage",
+      "summary": "The Super Bowl will air on ESPN on Feb. 14, 2027. We have all-time lists, predictions and unforgettable moments.",
+      "published": "2026-12-04T19:30:35Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50119009/super-bowl-2027-lxi-countdown-top-10-lists-rankings"
+    },
+    {
+      "headline": "NFL Week 13 odds for every game: Road teams have the edge?",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 13.",
+      "published": "2026-12-04T16:12:21Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals"
+    },
+    {
       "headline": "NFL Week 13 preview: Picks, predictions, schedule, betting odds, fantasy tips",
       "summary": "49ers at Giants? Jaguars at Bears? Jahmyr Gibbs vs. Bijan Robinson? We have picks, predictions and more for 13 remaining NFL games this weekend.",
-      "published": "2026-12-04T11:38:47Z",
+      "published": "2026-12-05T06:05:36Z",
       "url": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026"
     },
     {
@@ -345,12 +363,6 @@
       "summary": "ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top 10 and at No. 1 after Week 12.",
       "published": "2026-12-04T11:00:02Z",
       "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
-    },
-    {
-      "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
-      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
-      "published": "2026-12-04T04:41:29Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
     },
     {
       "headline": "NFL Week 13 arrivals: Travis Kelce's pinstripe look ahead of TNF tops fashion",
@@ -369,18 +381,6 @@
       "summary": "NFL Weeks 12 and 13 mean special cleats around the league as part of the \"My Cause My Cleats\" campaign.",
       "published": "2026-12-03T16:27:32Z",
       "url": "https://www.espn.com/nfl/story/_/id/50670789/mycause-mycleats-nfl-2026"
-    },
-    {
-      "headline": "NFL Week 13 odds for every game: Nine road teams favored",
-      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 13.",
-      "published": "2026-12-03T16:00:17Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals"
-    },
-    {
-      "headline": "Ranking top 2026 NFL rookies: Arvell Reese, Fernando Mendoza, others in top 10",
-      "summary": "How does Fernando Mendoza stack up among rookies after his third start? Does Arvell Reese have the edge over David Bailey on defense? Here's our top-10 rookie list.",
-      "published": "2026-12-03T19:52:30Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50664405/2026-rookies-ranking-top-10-reese-bailey-styles-mendoza"
     }
   ],
   "league_week": 13,
@@ -1294,8 +1294,8 @@
         "tempC": 20
       },
       "moneyline": {
-        "away": "-248",
-        "home": "+204"
+        "away": "-317",
+        "home": "+254"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1315,8 +1315,8 @@
         "winner": null,
         "record": "8-3"
       },
-      "line": "DET -5.5",
-      "overUnder": 54.5,
+      "line": "DET -6.5",
+      "overUnder": 53.5,
       "venue": "Mercedes-Benz Stadium",
       "city": "Atlanta",
       "tv": [
@@ -1334,12 +1334,12 @@
       "clock": null,
       "weather": {
         "text": "Rain",
-        "tempF": 49,
-        "tempC": 9
+        "tempF": 50,
+        "tempC": 10
       },
       "moneyline": {
-        "away": "+136",
-        "home": "-161"
+        "away": "+141",
+        "home": "-167"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1360,7 +1360,7 @@
         "record": "8-3"
       },
       "line": "CHI -3",
-      "overUnder": 44.5,
+      "overUnder": 43.5,
       "venue": "Soldier Field",
       "city": "Chicago",
       "tv": [
@@ -1377,13 +1377,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Thunderstorms",
-        "tempF": 67,
-        "tempC": 19
+        "text": "Cloudy",
+        "tempF": 69,
+        "tempC": 21
       },
       "moneyline": {
-        "away": "-204",
-        "home": "+171"
+        "away": "-202",
+        "home": "+169"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1421,13 +1421,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Thunderstorms",
-        "tempF": 77,
-        "tempC": 25
+        "text": "Cloudy",
+        "tempF": 78,
+        "tempC": 26
       },
       "moneyline": {
-        "away": "-271",
-        "home": "+222"
+        "away": "-275",
+        "home": "+226"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1470,8 +1470,8 @@
         "tempC": 8
       },
       "moneyline": {
-        "away": "-311",
-        "home": "+252"
+        "away": "-301",
+        "home": "+245"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1510,12 +1510,12 @@
       "clock": null,
       "weather": {
         "text": "Partly sunny",
-        "tempF": 84,
-        "tempC": 29
+        "tempF": 83,
+        "tempC": 28
       },
       "moneyline": {
-        "away": "+238",
-        "home": "-291"
+        "away": "+247",
+        "home": "-304"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1553,13 +1553,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Flurries",
+        "text": "Snow",
         "tempF": 34,
         "tempC": 1
       },
       "moneyline": {
-        "away": "+810",
-        "home": "-1380"
+        "away": "+890",
+        "home": "-1560"
       },
       "detail": "12/6 - 4:05 PM EST",
       "final": false,
@@ -1602,8 +1602,8 @@
         "tempC": 18
       },
       "moneyline": {
-        "away": "-207",
-        "home": "+173"
+        "away": "-186",
+        "home": "+156"
       },
       "detail": "12/6 - 4:05 PM EST",
       "final": false,
@@ -1623,8 +1623,8 @@
         "winner": null,
         "record": "4-7"
       },
-      "line": "PHI -4.5",
-      "overUnder": 38.5,
+      "line": "PHI -3.5",
+      "overUnder": 37.5,
       "venue": "State Farm Stadium",
       "city": "Glendale",
       "tv": [
@@ -1642,12 +1642,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly sunny",
-        "tempF": 39,
-        "tempC": 4
+        "tempF": 38,
+        "tempC": 3
       },
       "moneyline": {
-        "away": "+255",
-        "home": "-314"
+        "away": "+266",
+        "home": "-329"
       },
       "detail": "12/6 - 4:25 PM EST",
       "final": false,
@@ -1686,12 +1686,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 43,
+        "tempF": 42,
         "tempC": 6
       },
       "moneyline": {
-        "away": "-530",
-        "home": "+403"
+        "away": "-522",
+        "home": "+398"
       },
       "detail": "12/6 - 4:25 PM EST",
       "final": false,
@@ -1730,12 +1730,12 @@
       "clock": null,
       "weather": {
         "text": "Rain",
-        "tempF": 55,
-        "tempC": 13
+        "tempF": 57,
+        "tempC": 14
       },
       "moneyline": {
-        "away": "-134",
-        "home": "+115"
+        "away": "-130",
+        "home": "+112"
       },
       "detail": "12/6 - 8:20 PM EST",
       "final": false,
@@ -1755,7 +1755,7 @@
         "winner": null,
         "record": "5-6"
       },
-      "line": "HOU -2.5",
+      "line": "HOU -1.5",
       "overUnder": 37.5,
       "venue": "Acrisure Stadium",
       "city": "Pittsburgh",
@@ -1774,12 +1774,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 49,
+        "tempF": 48,
         "tempC": 9
       },
       "moneyline": {
-        "away": "+237",
-        "home": "-291"
+        "away": "+240",
+        "home": "-295"
       },
       "detail": "12/7 - 8:15 PM EST",
       "final": false,
