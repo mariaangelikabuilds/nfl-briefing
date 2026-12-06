@@ -1,32 +1,24 @@
 {
-  "now_perth": "Sun, 6 Dec, 2:51 pm",
+  "now_perth": "Mon, 7 Dec, 4:11 am",
   "bengals_next": {
-    "id": "401873097",
-    "week": 13,
-    "kickoff": "2026-12-06T18:00Z",
+    "id": "401873119",
+    "week": 14,
+    "kickoff": "2026-12-13T18:00Z",
     "timeValid": true,
     "state": "pre",
     "clock": null,
     "weather": {
-      "text": "Rain",
-      "tempF": 59,
-      "tempC": 15
+      "text": "Cloudy",
+      "tempF": 47,
+      "tempC": 8
     },
     "moneyline": {
-      "away": "-368",
-      "home": "+293"
+      "away": "OFF",
+      "home": "OFF"
     },
-    "detail": "12/6 - 1:00 PM EST",
+    "detail": "12/13 - 1:00 PM EST",
     "final": false,
     "home": {
-      "id": "5",
-      "abbr": "CLE",
-      "name": "Cleveland Browns",
-      "score": null,
-      "winner": null,
-      "record": "6-5"
-    },
-    "away": {
       "id": "4",
       "abbr": "CIN",
       "name": "Cincinnati Bengals",
@@ -34,15 +26,23 @@
       "winner": null,
       "record": "8-3"
     },
-    "line": "CIN -7",
-    "overUnder": 40.5,
-    "venue": "Huntington Bank Field",
-    "city": "Cleveland",
+    "away": {
+      "id": "12",
+      "abbr": "KC",
+      "name": "Kansas City Chiefs",
+      "score": null,
+      "winner": null,
+      "record": "9-3"
+    },
+    "line": "KC -1.5",
+    "overUnder": 48.5,
+    "venue": "Paycor Stadium",
+    "city": "Cincinnati",
     "tv": [
-      "CBS"
+      "Fox"
     ],
     "leaders": [],
-    "kickoff_perth": "Mon, 7 Dec, 2:00 am"
+    "kickoff_perth": "Mon, 14 Dec, 2:00 am"
   },
   "bengals_last": {
     "id": "401873087",
@@ -285,6 +285,30 @@
   },
   "news_bengals": [
     {
+      "headline": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
+      "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
+      "published": "2026-12-06T19:36:24Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026"
+    },
+    {
+      "headline": "Bengals WR Tee Higgins a last-minute scratch vs. Browns, 2nd straight game out",
+      "summary": "Bengals wide receiver Tee Higgins was a last-minute scratch for Sunday's game against the Browns.",
+      "published": "2026-12-06T18:19:54Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50703237/bengals-wr-tee-higgins-last-minute-scratch-browns"
+    },
+    {
+      "headline": "NFL Week 13 arrivals: Rome Odunze leads pregame fashion",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "published": "2026-12-06T16:51:55Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
+    },
+    {
+      "headline": "Week 13 betting preview: Analysis, best bets, TD predictions for Sunday",
+      "summary": "Our experts dive into the odds and player props for Week 13 and offer their betting tips and favorite plays.",
+      "published": "2026-12-06T14:29:20Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games"
+    },
+    {
       "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
       "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
       "published": "2026-12-06T02:28:13Z",
@@ -293,7 +317,7 @@
     {
       "headline": "Bengals face test of linebacker depth against Browns",
       "summary": "Ben Baby reports on Cincinnati's linebacker concerns with Demetrius Knight ruled out.",
-      "published": "2026-12-06T00:40:26Z",
+      "published": "2026-12-06T17:07:41Z",
       "url": "https://www.espn.com/video/clip/_/id/50697351/bengals-face-test-linebacker-depth-browns"
     },
     {
@@ -307,33 +331,15 @@
       "summary": "Bengals QB Joe Burrow and WR Tee Higgins are listed as questionable, but coach Zac Taylor says he \"feels good\" about the pair's chances to play against the Browns.",
       "published": "2026-12-04T21:01:49Z",
       "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing"
-    },
-    {
-      "headline": "Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage",
-      "summary": "The Super Bowl will air on ESPN on Feb. 14, 2027. We have all-time lists, predictions and unforgettable moments.",
-      "published": "2026-12-04T19:30:35Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50119009/super-bowl-2027-lxi-countdown-top-10-lists-rankings"
-    },
-    {
-      "headline": "Week 13 betting preview: Analysis, best bets, TD predictions for Sunday",
-      "summary": "Our experts dive into the odds and player props for Week 13 and offer their betting tips and favorite plays.",
-      "published": "2026-12-05T18:26:46Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50672149/week-13-nfl-odds-touchdown-props-best-bets-sunday-games"
-    },
-    {
-      "headline": "NFL Week 13 odds for every game: Road teams have the edge?",
-      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 13.",
-      "published": "2026-12-04T16:12:21Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals"
-    },
-    {
-      "headline": "NFL Week 13 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "49ers at Giants? Jaguars at Bears? Jahmyr Gibbs vs. Bijan Robinson? We have picks, predictions and more for 13 remaining NFL games this weekend.",
-      "published": "2026-12-05T06:05:36Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026"
     }
   ],
   "news_opponent": [
+    {
+      "headline": "NFL Week 13 arrivals: Rome Odunze leads pregame fashion",
+      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
+      "published": "2026-12-06T16:51:55Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
+    },
     {
       "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
       "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
@@ -341,10 +347,10 @@
       "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
     },
     {
-      "headline": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
-      "summary": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
-      "published": "2026-12-05T11:34:34Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026"
+      "headline": "Is Josh Downs the Chiefs' new No. 1 receiver?",
+      "summary": "Nate Taylor reports the latest on the Chiefs' depth chart at wide receiver.",
+      "published": "2026-12-05T04:35:21Z",
+      "url": "https://www.espn.com/video/clip/_/id/50689520/is-josh-downs-chiefs-new-no-1-receiver"
     },
     {
       "headline": "Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage",
@@ -353,878 +359,32 @@
       "url": "https://www.espn.com/nfl/story/_/id/50119009/super-bowl-2027-lxi-countdown-top-10-lists-rankings"
     },
     {
+      "headline": "Chiefs defense shines in win over Rams",
+      "summary": "Nate Taylor breaks down Kansas City's 17-10 win over the Rams and how the defense stepped up despite two interceptions from Patrick Mahomes.",
+      "published": "2026-12-04T16:47:18Z",
+      "url": "https://www.espn.com/video/clip/_/id/50685272/chiefs-defense-shines-win-rams"
+    },
+    {
+      "headline": "Chris Canty adamant Chiefs are still the 'team to beat' in the AFC",
+      "summary": "Chris Canty adamant Chiefs are still the 'team to beat' in the AFC",
+      "published": "2026-12-04T15:35:34Z",
+      "url": "https://www.espn.com/video/clip/_/id/50684733/chris-canty-adamant-chiefs-team-beat-afc"
+    },
+    {
       "headline": "NFL Week 13 odds for every game: Road teams have the edge?",
       "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 13.",
       "published": "2026-12-04T16:12:21Z",
       "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals"
     },
     {
-      "headline": "NFL Week 13 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "49ers at Giants? Jaguars at Bears? Jahmyr Gibbs vs. Bijan Robinson? We have picks, predictions and more for 13 remaining NFL games this weekend.",
-      "published": "2026-12-05T06:05:36Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026"
-    },
-    {
-      "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 12",
-      "summary": "ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top 10 and at No. 1 after Week 12.",
-      "published": "2026-12-04T11:00:02Z",
-      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
-    },
-    {
-      "headline": "NFL Week 13 arrivals: Travis Kelce's pinstripe look ahead of TNF tops fashion",
-      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-      "published": "2026-12-04T02:09:00Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
-    },
-    {
-      "headline": "Bengals brace for a 'rough and grimy' AFC North test as Browns turn to Shedeur Sanders",
-      "summary": "— Joe Burrow and the Cincinnati Bengals are right where they want to be as the December stretch run begins on Sunday with a key AFC North road test against the Cleveland Browns.",
-      "published": "2026-12-03T21:51:32Z",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873097"
+      "headline": "Renaming all 60 Super Bowl MVP award winners: Who should have won every year?",
+      "summary": "Did Tom Brady deserve to win over Malcolm Butler in Super Bowl XLIX? Was Peyton Manning the real MVP in Super Bowl XLII? What about Kenneth Walker last season?",
+      "published": "2026-12-04T15:45:25Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50676368/super-bowl-mvp-redo-real-winners-award-every-year"
     }
   ],
-  "league_week": 13,
+  "league_week": 14,
   "league_games": [
-    {
-      "id": "401873079",
-      "week": 12,
-      "kickoff": "2026-11-26T01:00Z",
-      "timeValid": true,
-      "state": "post",
-      "clock": null,
-      "weather": null,
-      "moneyline": null,
-      "detail": "Final",
-      "final": true,
-      "home": {
-        "id": "14",
-        "abbr": "LAR",
-        "name": "Los Angeles Rams",
-        "score": 26,
-        "winner": true,
-        "record": "7-4"
-      },
-      "away": {
-        "id": "9",
-        "abbr": "GB",
-        "name": "Green Bay Packers",
-        "score": 13,
-        "winner": false,
-        "record": "6-5"
-      },
-      "line": null,
-      "overUnder": null,
-      "venue": "SoFi Stadium",
-      "city": "Inglewood",
-      "tv": [
-        "Netflix"
-      ],
-      "leaders": [
-        {
-          "stat": "passingYards",
-          "line": "17/29, 198 YDS, 1 TD, 2 INT",
-          "player": "Jordan Love",
-          "team": null
-        },
-        {
-          "stat": "rushingYards",
-          "line": "32 CAR, 184 YDS, 1 TD",
-          "player": "Blake Corum",
-          "team": null
-        },
-        {
-          "stat": "receivingYards",
-          "line": "4 REC, 69 YDS",
-          "player": "Konata Mumpfield",
-          "team": null
-        }
-      ],
-      "kickoff_perth": "Thu, 26 Nov, 9:00 am"
-    },
-    {
-      "id": "401873081",
-      "week": 12,
-      "kickoff": "2026-11-26T18:00Z",
-      "timeValid": true,
-      "state": "post",
-      "clock": null,
-      "weather": null,
-      "moneyline": null,
-      "detail": "Final",
-      "final": true,
-      "home": {
-        "id": "8",
-        "abbr": "DET",
-        "name": "Detroit Lions",
-        "score": 35,
-        "winner": false,
-        "record": "8-3"
-      },
-      "away": {
-        "id": "3",
-        "abbr": "CHI",
-        "name": "Chicago Bears",
-        "score": 39,
-        "winner": true,
-        "record": "9-2"
-      },
-      "line": null,
-      "overUnder": null,
-      "venue": "Ford Field",
-      "city": "Detroit",
-      "tv": [
-        "CBS"
-      ],
-      "leaders": [
-        {
-          "stat": "passingYards",
-          "line": "30/44, 345 YDS, 2 TD",
-          "player": "Caleb Williams",
-          "team": null
-        },
-        {
-          "stat": "rushingYards",
-          "line": "21 CAR, 205 YDS, 3 TD",
-          "player": "Jahmyr Gibbs",
-          "team": null
-        },
-        {
-          "stat": "receivingYards",
-          "line": "7 REC, 146 YDS",
-          "player": "Amon-Ra St. Brown",
-          "team": null
-        }
-      ],
-      "kickoff_perth": "Fri, 27 Nov, 2:00 am"
-    },
-    {
-      "id": "401873080",
-      "week": 12,
-      "kickoff": "2026-11-26T21:30Z",
-      "timeValid": true,
-      "state": "post",
-      "clock": null,
-      "weather": null,
-      "moneyline": null,
-      "detail": "Final",
-      "final": true,
-      "home": {
-        "id": "6",
-        "abbr": "DAL",
-        "name": "Dallas Cowboys",
-        "score": 38,
-        "winner": false,
-        "record": "5-7"
-      },
-      "away": {
-        "id": "21",
-        "abbr": "PHI",
-        "name": "Philadelphia Eagles",
-        "score": 39,
-        "winner": true,
-        "record": "4-7"
-      },
-      "line": null,
-      "overUnder": null,
-      "venue": "AT&T Stadium",
-      "city": "Arlington",
-      "tv": [
-        "Fox"
-      ],
-      "leaders": [
-        {
-          "stat": "passingYards",
-          "line": "21/31, 331 YDS, 3 TD, 1 INT",
-          "player": "Joe Milton III",
-          "team": null
-        },
-        {
-          "stat": "rushingYards",
-          "line": "29 CAR, 101 YDS, 2 TD",
-          "player": "Javonte Williams",
-          "team": null
-        },
-        {
-          "stat": "receivingYards",
-          "line": "11 REC, 200 YDS, 2 TD",
-          "player": "DeVonta Smith",
-          "team": null
-        }
-      ],
-      "kickoff_perth": "Fri, 27 Nov, 5:30 am"
-    },
-    {
-      "id": "401873082",
-      "week": 12,
-      "kickoff": "2026-11-27T01:20Z",
-      "timeValid": true,
-      "state": "post",
-      "clock": null,
-      "weather": null,
-      "moneyline": null,
-      "detail": "Final",
-      "final": true,
-      "home": {
-        "id": "2",
-        "abbr": "BUF",
-        "name": "Buffalo Bills",
-        "score": 13,
-        "winner": true,
-        "record": "10-1"
-      },
-      "away": {
-        "id": "12",
-        "abbr": "KC",
-        "name": "Kansas City Chiefs",
-        "score": 10,
-        "winner": false,
-        "record": "8-3"
-      },
-      "line": null,
-      "overUnder": null,
-      "venue": "Highmark Stadium",
-      "city": "Orchard Park",
-      "tv": [
-        "NBC"
-      ],
-      "leaders": [
-        {
-          "stat": "passingYards",
-          "line": "16/29, 174 YDS",
-          "player": "Patrick Mahomes",
-          "team": null
-        },
-        {
-          "stat": "rushingYards",
-          "line": "32 CAR, 117 YDS, 1 TD",
-          "player": "James Cook III",
-          "team": null
-        },
-        {
-          "stat": "receivingYards",
-          "line": "4 REC, 71 YDS",
-          "player": "Travis Kelce",
-          "team": null
-        }
-      ],
-      "kickoff_perth": "Fri, 27 Nov, 9:20 am"
-    },
-    {
-      "id": "401873083",
-      "week": 12,
-      "kickoff": "2026-11-27T20:00Z",
-      "timeValid": true,
-      "state": "post",
-      "clock": null,
-      "weather": null,
-      "moneyline": null,
-      "detail": "Final",
-      "final": true,
-      "home": {
-        "id": "23",
-        "abbr": "PIT",
-        "name": "Pittsburgh Steelers",
-        "score": 27,
-        "winner": true,
-        "record": "7-4"
-      },
-      "away": {
-        "id": "7",
-        "abbr": "DEN",
-        "name": "Denver Broncos",
-        "score": 5,
-        "winner": false,
-        "record": "8-3"
-      },
-      "line": null,
-      "overUnder": null,
-      "venue": "Acrisure Stadium",
-      "city": "Pittsburgh",
-      "tv": [
-        "Prime Video"
-      ],
-      "leaders": [
-        {
-          "stat": "passingYards",
-          "line": "22/40, 169 YDS, 2 INT",
-          "player": "Bo Nix",
-          "team": null
-        },
-        {
-          "stat": "rushingYards",
-          "line": "11 CAR, 71 YDS",
-          "player": "Rico Dowdle",
-          "team": null
-        },
-        {
-          "stat": "receivingYards",
-          "line": "1 REC, 58 YDS",
-          "player": "Germie Bernard",
-          "team": null
-        }
-      ],
-      "kickoff_perth": "Sat, 28 Nov, 4:00 am"
-    },
-    {
-      "id": "401873088",
-      "week": 12,
-      "kickoff": "2026-11-29T18:00Z",
-      "timeValid": true,
-      "state": "post",
-      "clock": null,
-      "weather": null,
-      "moneyline": null,
-      "detail": "Final",
-      "final": true,
-      "home": {
-        "id": "11",
-        "abbr": "IND",
-        "name": "Indianapolis Colts",
-        "score": 30,
-        "winner": false,
-        "record": "3-9"
-      },
-      "away": {
-        "id": "19",
-        "abbr": "NYG",
-        "name": "New York Giants",
-        "score": 34,
-        "winner": true,
-        "record": "7-3-1"
-      },
-      "line": null,
-      "overUnder": null,
-      "venue": "Lucas Oil Stadium",
-      "city": "Indianapolis",
-      "tv": [
-        "Fox"
-      ],
-      "leaders": [
-        {
-          "stat": "passingYards",
-          "line": "13/22, 268 YDS, 1 TD, 1 INT",
-          "player": "J.J. McCarthy",
-          "team": null
-        },
-        {
-          "stat": "rushingYards",
-          "line": "21 CAR, 133 YDS, 2 TD",
-          "player": "Jonathan Taylor",
-          "team": null
-        },
-        {
-          "stat": "receivingYards",
-          "line": "4 REC, 140 YDS, 1 TD",
-          "player": "Malachi Fields",
-          "team": null
-        }
-      ],
-      "kickoff_perth": "Mon, 30 Nov, 2:00 am"
-    },
-    {
-      "id": "401873089",
-      "week": 12,
-      "kickoff": "2026-11-29T18:00Z",
-      "timeValid": true,
-      "state": "post",
-      "clock": null,
-      "weather": null,
-      "moneyline": null,
-      "detail": "Final",
-      "final": true,
-      "home": {
-        "id": "15",
-        "abbr": "MIA",
-        "name": "Miami Dolphins",
-        "score": 12,
-        "winner": false,
-        "record": "1-10"
-      },
-      "away": {
-        "id": "20",
-        "abbr": "NYJ",
-        "name": "New York Jets",
-        "score": 23,
-        "winner": true,
-        "record": "4-8"
-      },
-      "line": null,
-      "overUnder": null,
-      "venue": "Hard Rock Stadium",
-      "city": "Miami Gardens",
-      "tv": [
-        "CBS"
-      ],
-      "leaders": [
-        {
-          "stat": "passingYards",
-          "line": "14/22, 243 YDS, 1 TD",
-          "player": "Geno Smith",
-          "team": null
-        },
-        {
-          "stat": "rushingYards",
-          "line": "16 CAR, 65 YDS",
-          "player": "Ollie Gordon II",
-          "team": null
-        },
-        {
-          "stat": "receivingYards",
-          "line": "4 REC, 94 YDS",
-          "player": "Garrett Wilson",
-          "team": null
-        }
-      ],
-      "kickoff_perth": "Mon, 30 Nov, 2:00 am"
-    },
-    {
-      "id": "401873084",
-      "week": 12,
-      "kickoff": "2026-11-29T18:00Z",
-      "timeValid": true,
-      "state": "post",
-      "clock": null,
-      "weather": null,
-      "moneyline": null,
-      "detail": "Final",
-      "final": true,
-      "home": {
-        "id": "16",
-        "abbr": "MIN",
-        "name": "Minnesota Vikings",
-        "score": 28,
-        "winner": true,
-        "record": "8-3"
-      },
-      "away": {
-        "id": "1",
-        "abbr": "ATL",
-        "name": "Atlanta Falcons",
-        "score": 14,
-        "winner": false,
-        "record": "3-8"
-      },
-      "line": null,
-      "overUnder": null,
-      "venue": "U.S. Bank Stadium",
-      "city": "Minneapolis",
-      "tv": [
-        "Fox"
-      ],
-      "leaders": [
-        {
-          "stat": "passingYards",
-          "line": "19/29, 186 YDS, 1 TD, 1 INT",
-          "player": "Kirk Cousins",
-          "team": null
-        },
-        {
-          "stat": "rushingYards",
-          "line": "27 CAR, 151 YDS, 1 TD",
-          "player": "Bijan Robinson",
-          "team": null
-        },
-        {
-          "stat": "receivingYards",
-          "line": "6 REC, 108 YDS",
-          "player": "Drake London",
-          "team": null
-        }
-      ],
-      "kickoff_perth": "Mon, 30 Nov, 2:00 am"
-    },
-    {
-      "id": "401873090",
-      "week": 12,
-      "kickoff": "2026-11-29T18:00Z",
-      "timeValid": true,
-      "state": "post",
-      "clock": null,
-      "weather": null,
-      "moneyline": null,
-      "detail": "Final",
-      "final": true,
-      "home": {
-        "id": "30",
-        "abbr": "JAX",
-        "name": "Jacksonville Jaguars",
-        "score": 37,
-        "winner": true,
-        "record": "8-3"
-      },
-      "away": {
-        "id": "10",
-        "abbr": "TEN",
-        "name": "Tennessee Titans",
-        "score": 20,
-        "winner": false,
-        "record": "1-10"
-      },
-      "line": null,
-      "overUnder": null,
-      "venue": "EverBank Stadium",
-      "city": "Jacksonville",
-      "tv": [
-        "Fox"
-      ],
-      "leaders": [
-        {
-          "stat": "passingYards",
-          "line": "25/31, 258 YDS",
-          "player": "Trevor Lawrence",
-          "team": null
-        },
-        {
-          "stat": "rushingYards",
-          "line": "20 CAR, 75 YDS",
-          "player": "Tony Pollard",
-          "team": null
-        },
-        {
-          "stat": "receivingYards",
-          "line": "8 REC, 141 YDS",
-          "player": "Carnell Tate",
-          "team": null
-        }
-      ],
-      "kickoff_perth": "Mon, 30 Nov, 2:00 am"
-    },
-    {
-      "id": "401873085",
-      "week": 12,
-      "kickoff": "2026-11-29T18:00Z",
-      "timeValid": true,
-      "state": "post",
-      "clock": null,
-      "weather": null,
-      "moneyline": null,
-      "detail": "Final/OT",
-      "final": true,
-      "home": {
-        "id": "34",
-        "abbr": "HOU",
-        "name": "Houston Texans",
-        "score": 26,
-        "winner": true,
-        "record": "5-6"
-      },
-      "away": {
-        "id": "33",
-        "abbr": "BAL",
-        "name": "Baltimore Ravens",
-        "score": 23,
-        "winner": false,
-        "record": "4-8"
-      },
-      "line": null,
-      "overUnder": null,
-      "venue": "Reliant Stadium",
-      "city": "Houston",
-      "tv": [
-        "CBS"
-      ],
-      "leaders": [
-        {
-          "stat": "passingYards",
-          "line": "26/42, 346 YDS, 2 TD",
-          "player": "C.J. Stroud",
-          "team": null
-        },
-        {
-          "stat": "rushingYards",
-          "line": "20 CAR, 83 YDS",
-          "player": "Derrick Henry",
-          "team": null
-        },
-        {
-          "stat": "receivingYards",
-          "line": "5 REC, 110 YDS, 1 TD",
-          "player": "Zay Flowers",
-          "team": null
-        }
-      ],
-      "kickoff_perth": "Mon, 30 Nov, 2:00 am"
-    },
-    {
-      "id": "401873093",
-      "week": 12,
-      "kickoff": "2026-11-29T21:05Z",
-      "timeValid": true,
-      "state": "post",
-      "clock": null,
-      "weather": null,
-      "moneyline": null,
-      "detail": "Final",
-      "final": true,
-      "home": {
-        "id": "24",
-        "abbr": "LAC",
-        "name": "Los Angeles Chargers",
-        "score": 10,
-        "winner": false,
-        "record": "1-10"
-      },
-      "away": {
-        "id": "17",
-        "abbr": "NE",
-        "name": "New England Patriots",
-        "score": 35,
-        "winner": true,
-        "record": "6-5"
-      },
-      "line": null,
-      "overUnder": null,
-      "venue": "SoFi Stadium",
-      "city": "Inglewood",
-      "tv": [
-        "CBS"
-      ],
-      "leaders": [
-        {
-          "stat": "passingYards",
-          "line": "17/22, 188 YDS, 2 TD, 1 INT",
-          "player": "Tommy DeVito",
-          "team": null
-        },
-        {
-          "stat": "rushingYards",
-          "line": "18 CAR, 109 YDS, 3 TD",
-          "player": "Rhamondre Stevenson",
-          "team": null
-        },
-        {
-          "stat": "receivingYards",
-          "line": "3 REC, 69 YDS",
-          "player": "Eli Raridon",
-          "team": null
-        }
-      ],
-      "kickoff_perth": "Mon, 30 Nov, 5:05 am"
-    },
-    {
-      "id": "401873092",
-      "week": 12,
-      "kickoff": "2026-11-29T21:25Z",
-      "timeValid": true,
-      "state": "post",
-      "clock": null,
-      "weather": null,
-      "moneyline": null,
-      "detail": "Final",
-      "final": true,
-      "home": {
-        "id": "22",
-        "abbr": "ARI",
-        "name": "Arizona Cardinals",
-        "score": 17,
-        "winner": false,
-        "record": "3-9"
-      },
-      "away": {
-        "id": "28",
-        "abbr": "WSH",
-        "name": "Washington Commanders",
-        "score": 27,
-        "winner": true,
-        "record": "5-5-1"
-      },
-      "line": null,
-      "overUnder": null,
-      "venue": "State Farm Stadium",
-      "city": "Glendale",
-      "tv": [
-        "Fox"
-      ],
-      "leaders": [
-        {
-          "stat": "passingYards",
-          "line": "21/30, 160 YDS, 1 INT",
-          "player": "Jayden Daniels",
-          "team": null
-        },
-        {
-          "stat": "rushingYards",
-          "line": "21 CAR, 83 YDS",
-          "player": "Tyler Allgeier",
-          "team": null
-        },
-        {
-          "stat": "receivingYards",
-          "line": "6 REC, 67 YDS, 1 TD",
-          "player": "Trey McBride",
-          "team": null
-        }
-      ],
-      "kickoff_perth": "Mon, 30 Nov, 5:25 am"
-    },
-    {
-      "id": "401873091",
-      "week": 12,
-      "kickoff": "2026-11-29T21:25Z",
-      "timeValid": true,
-      "state": "post",
-      "clock": null,
-      "weather": null,
-      "moneyline": null,
-      "detail": "Final",
-      "final": true,
-      "home": {
-        "id": "25",
-        "abbr": "SF",
-        "name": "San Francisco 49ers",
-        "score": 20,
-        "winner": true,
-        "record": "10-1"
-      },
-      "away": {
-        "id": "26",
-        "abbr": "SEA",
-        "name": "Seattle Seahawks",
-        "score": 17,
-        "winner": false,
-        "record": "6-5"
-      },
-      "line": null,
-      "overUnder": null,
-      "venue": "Levi's Stadium",
-      "city": "Santa Clara",
-      "tv": [
-        "Fox"
-      ],
-      "leaders": [
-        {
-          "stat": "passingYards",
-          "line": "18/35, 225 YDS, 2 TD, 1 INT",
-          "player": "Mac Jones",
-          "team": null
-        },
-        {
-          "stat": "rushingYards",
-          "line": "15 CAR, 58 YDS",
-          "player": "Zach Charbonnet",
-          "team": null
-        },
-        {
-          "stat": "receivingYards",
-          "line": "7 REC, 138 YDS, 1 TD",
-          "player": "Jaxon Smith-Njigba",
-          "team": null
-        }
-      ],
-      "kickoff_perth": "Mon, 30 Nov, 5:25 am"
-    },
-    {
-      "id": "401873086",
-      "week": 12,
-      "kickoff": "2026-11-30T01:20Z",
-      "timeValid": true,
-      "state": "post",
-      "clock": null,
-      "weather": null,
-      "moneyline": null,
-      "detail": "Final",
-      "final": true,
-      "home": {
-        "id": "5",
-        "abbr": "CLE",
-        "name": "Cleveland Browns",
-        "score": 13,
-        "winner": false,
-        "record": "6-5"
-      },
-      "away": {
-        "id": "13",
-        "abbr": "LV",
-        "name": "Las Vegas Raiders",
-        "score": 16,
-        "winner": true,
-        "record": "5-7"
-      },
-      "line": null,
-      "overUnder": null,
-      "venue": "Huntington Bank Field",
-      "city": "Cleveland",
-      "tv": [
-        "NBC"
-      ],
-      "leaders": [
-        {
-          "stat": "passingYards",
-          "line": "24/37, 270 YDS, 1 TD",
-          "player": "Deshaun Watson",
-          "team": null
-        },
-        {
-          "stat": "rushingYards",
-          "line": "12 CAR, 42 YDS",
-          "player": "Quinshon Judkins",
-          "team": null
-        },
-        {
-          "stat": "receivingYards",
-          "line": "5 REC, 73 YDS, 1 TD",
-          "player": "Michael Mayer",
-          "team": null
-        }
-      ],
-      "kickoff_perth": "Mon, 30 Nov, 9:20 am"
-    },
-    {
-      "id": "401873094",
-      "week": 12,
-      "kickoff": "2026-12-01T01:15Z",
-      "timeValid": true,
-      "state": "post",
-      "clock": null,
-      "weather": null,
-      "moneyline": null,
-      "detail": "Final",
-      "final": true,
-      "home": {
-        "id": "27",
-        "abbr": "TB",
-        "name": "Tampa Bay Buccaneers",
-        "score": 20,
-        "winner": false,
-        "record": "3-8"
-      },
-      "away": {
-        "id": "29",
-        "abbr": "CAR",
-        "name": "Carolina Panthers",
-        "score": 38,
-        "winner": true,
-        "record": "6-5"
-      },
-      "line": null,
-      "overUnder": null,
-      "venue": "Raymond James Stadium",
-      "city": "Tampa",
-      "tv": [
-        "ESPN"
-      ],
-      "leaders": [
-        {
-          "stat": "passingYards",
-          "line": "31/46, 323 YDS, 1 TD, 2 INT",
-          "player": "Baker Mayfield",
-          "team": null
-        },
-        {
-          "stat": "rushingYards",
-          "line": "25 CAR, 198 YDS, 3 TD",
-          "player": "Chuba Hubbard",
-          "team": null
-        },
-        {
-          "stat": "receivingYards",
-          "line": "6 REC, 162 YDS, 1 TD",
-          "player": "Jalen Coker",
-          "team": null
-        }
-      ],
-      "kickoff_perth": "Tue, 1 Dec, 9:15 am"
-    },
     {
       "id": "401873096",
       "week": 13,
@@ -1286,18 +446,15 @@
       "week": 13,
       "kickoff": "2026-12-06T18:00Z",
       "timeValid": true,
-      "state": "pre",
-      "clock": null,
+      "state": "in",
+      "clock": "8:31 Q3",
       "weather": {
-        "text": "Thunderstorms",
-        "tempF": 68,
-        "tempC": 20
+        "text": "15",
+        "tempF": 70,
+        "tempC": 21
       },
-      "moneyline": {
-        "away": "-314",
-        "home": "+254"
-      },
-      "detail": "12/6 - 1:00 PM EST",
+      "moneyline": null,
+      "detail": "8:31 - 3rd",
       "final": false,
       "home": {
         "id": "1",
@@ -1315,8 +472,8 @@
         "winner": null,
         "record": "8-3"
       },
-      "line": "DET -6.5",
-      "overUnder": 53.5,
+      "line": null,
+      "overUnder": null,
       "venue": "Mercedes-Benz Stadium",
       "city": "Atlanta",
       "tv": [
@@ -1330,18 +487,15 @@
       "week": 13,
       "kickoff": "2026-12-06T18:00Z",
       "timeValid": true,
-      "state": "pre",
-      "clock": null,
+      "state": "in",
+      "clock": "12:22 Q3",
       "weather": {
-        "text": "Rain",
-        "tempF": 50,
-        "tempC": 10
+        "text": "12",
+        "tempF": 49,
+        "tempC": 9
       },
-      "moneyline": {
-        "away": "+143",
-        "home": "-169"
-      },
-      "detail": "12/6 - 1:00 PM EST",
+      "moneyline": null,
+      "detail": "12:22 - 3rd",
       "final": false,
       "home": {
         "id": "3",
@@ -1359,8 +513,8 @@
         "winner": null,
         "record": "8-3"
       },
-      "line": "CHI -3",
-      "overUnder": 43.5,
+      "line": null,
+      "overUnder": null,
       "venue": "Soldier Field",
       "city": "Chicago",
       "tv": [
@@ -1374,18 +528,15 @@
       "week": 13,
       "kickoff": "2026-12-06T18:00Z",
       "timeValid": true,
-      "state": "pre",
-      "clock": null,
+      "state": "in",
+      "clock": "0:34 Q3",
       "weather": {
-        "text": "Cloudy",
-        "tempF": 69,
-        "tempC": 21
+        "text": "18",
+        "tempF": 65,
+        "tempC": 18
       },
-      "moneyline": {
-        "away": "-199",
-        "home": "+166"
-      },
-      "detail": "12/6 - 1:00 PM EST",
+      "moneyline": null,
+      "detail": "0:34 - 3rd",
       "final": false,
       "home": {
         "id": "10",
@@ -1403,8 +554,8 @@
         "winner": null,
         "record": "5-5-1"
       },
-      "line": "WSH -3.5",
-      "overUnder": 42.5,
+      "line": null,
+      "overUnder": null,
       "venue": "Nissan Stadium",
       "city": "Nashville",
       "tv": [
@@ -1418,18 +569,15 @@
       "week": 13,
       "kickoff": "2026-12-06T18:00Z",
       "timeValid": true,
-      "state": "pre",
-      "clock": null,
+      "state": "in",
+      "clock": "6:07 Q3",
       "weather": {
-        "text": "Mostly cloudy",
-        "tempF": 79,
-        "tempC": 26
+        "text": "7",
+        "tempF": 80,
+        "tempC": 27
       },
-      "moneyline": {
-        "away": "-268",
-        "home": "+220"
-      },
-      "detail": "12/6 - 1:00 PM EST",
+      "moneyline": null,
+      "detail": "6:07 - 3rd",
       "final": false,
       "home": {
         "id": "18",
@@ -1447,8 +595,8 @@
         "winner": null,
         "record": "6-5"
       },
-      "line": "GB -5.5",
-      "overUnder": 43.5,
+      "line": null,
+      "overUnder": null,
       "venue": "Caesars Superdome",
       "city": "New Orleans",
       "tv": [
@@ -1462,18 +610,15 @@
       "week": 13,
       "kickoff": "2026-12-06T18:00Z",
       "timeValid": true,
-      "state": "pre",
-      "clock": null,
+      "state": "in",
+      "clock": "6:03 Q3",
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 48,
-        "tempC": 9
+        "text": "7",
+        "tempF": 46,
+        "tempC": 8
       },
-      "moneyline": {
-        "away": "-370",
-        "home": "+295"
-      },
-      "detail": "12/6 - 1:00 PM EST",
+      "moneyline": null,
+      "detail": "6:03 - 3rd",
       "final": false,
       "home": {
         "id": "19",
@@ -1491,8 +636,8 @@
         "winner": null,
         "record": "10-1"
       },
-      "line": "SF -7.5",
-      "overUnder": 47.5,
+      "line": null,
+      "overUnder": null,
       "venue": "MetLife Stadium",
       "city": "East Rutherford",
       "tv": [
@@ -1506,18 +651,15 @@
       "week": 13,
       "kickoff": "2026-12-06T18:00Z",
       "timeValid": true,
-      "state": "pre",
-      "clock": null,
+      "state": "in",
+      "clock": "3:12 Q3",
       "weather": {
-        "text": "Mostly sunny",
-        "tempF": 83,
-        "tempC": 28
+        "text": "6",
+        "tempF": 85,
+        "tempC": 29
       },
-      "moneyline": {
-        "away": "+237",
-        "home": "-290"
-      },
-      "detail": "12/6 - 1:00 PM EST",
+      "moneyline": null,
+      "detail": "3:12 - 3rd",
       "final": false,
       "home": {
         "id": "27",
@@ -1535,8 +677,8 @@
         "winner": null,
         "record": "1-10"
       },
-      "line": "TB -6",
-      "overUnder": 41.5,
+      "line": null,
+      "overUnder": null,
       "venue": "Raymond James Stadium",
       "city": "Tampa",
       "tv": [
@@ -1554,12 +696,12 @@
       "clock": null,
       "weather": {
         "text": "Snow",
-        "tempF": 33,
-        "tempC": 1
+        "tempF": 36,
+        "tempC": 2
       },
       "moneyline": {
-        "away": "+970",
-        "home": "-1780"
+        "away": "+990",
+        "home": "-1840"
       },
       "detail": "12/6 - 4:05 PM EST",
       "final": false,
@@ -1598,12 +740,12 @@
       "clock": null,
       "weather": {
         "text": "Sunny",
-        "tempF": 63,
+        "tempF": 62,
         "tempC": 17
       },
       "moneyline": {
-        "away": "-204",
-        "home": "+171"
+        "away": "-202",
+        "home": "+169"
       },
       "detail": "12/6 - 4:05 PM EST",
       "final": false,
@@ -1624,7 +766,7 @@
         "record": "4-7"
       },
       "line": "PHI -3.5",
-      "overUnder": 37.5,
+      "overUnder": 38.5,
       "venue": "State Farm Stadium",
       "city": "Glendale",
       "tv": [
@@ -1642,12 +784,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly sunny",
-        "tempF": 38,
-        "tempC": 3
+        "tempF": 39,
+        "tempC": 4
       },
       "moneyline": {
-        "away": "+266",
-        "home": "-330"
+        "away": "+242",
+        "home": "-297"
       },
       "detail": "12/6 - 4:25 PM EST",
       "final": false,
@@ -1667,7 +809,7 @@
         "winner": null,
         "record": "6-5"
       },
-      "line": "MIN -7",
+      "line": "MIN -6.5",
       "overUnder": 44.5,
       "venue": "U.S. Bank Stadium",
       "city": "Minneapolis",
@@ -1686,12 +828,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 43,
+        "tempF": 42,
         "tempC": 6
       },
       "moneyline": {
-        "away": "-448",
-        "home": "+349"
+        "away": "-469",
+        "home": "+363"
       },
       "detail": "12/6 - 4:25 PM EST",
       "final": false,
@@ -1730,8 +872,8 @@
       "clock": null,
       "weather": {
         "text": "Rain",
-        "tempF": 58,
-        "tempC": 14
+        "tempF": 60,
+        "tempC": 16
       },
       "moneyline": {
         "away": "-131",
@@ -1755,7 +897,7 @@
         "winner": null,
         "record": "5-6"
       },
-      "line": "HOU -1.5",
+      "line": "HOU -2.5",
       "overUnder": 36.5,
       "venue": "Acrisure Stadium",
       "city": "Pittsburgh",
@@ -1774,11 +916,11 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 50,
-        "tempC": 10
+        "tempF": 51,
+        "tempC": 11
       },
       "moneyline": {
-        "away": "+266",
+        "away": "+265",
         "home": "-329"
       },
       "detail": "12/7 - 8:15 PM EST",
@@ -1809,6 +951,622 @@
       ],
       "leaders": [],
       "kickoff_perth": "Tue, 8 Dec, 9:15 am"
+    },
+    {
+      "id": "401873109",
+      "week": 14,
+      "kickoff": "2026-12-11T01:15Z",
+      "timeValid": true,
+      "state": "pre",
+      "clock": null,
+      "weather": {
+        "text": "Mostly cloudy",
+        "tempF": 39,
+        "tempC": 4
+      },
+      "moneyline": {
+        "away": "OFF",
+        "home": "OFF"
+      },
+      "detail": "12/10 - 8:15 PM EST",
+      "final": false,
+      "home": {
+        "id": "17",
+        "abbr": "NE",
+        "name": "New England Patriots",
+        "score": null,
+        "winner": null,
+        "record": "6-5"
+      },
+      "away": {
+        "id": "16",
+        "abbr": "MIN",
+        "name": "Minnesota Vikings",
+        "score": null,
+        "winner": null,
+        "record": "8-3"
+      },
+      "line": "MIN -6",
+      "overUnder": 38.5,
+      "venue": "Gillette Stadium",
+      "city": "Foxborough",
+      "tv": [
+        "Prime Video"
+      ],
+      "leaders": [],
+      "kickoff_perth": "Fri, 11 Dec, 9:15 am"
+    },
+    {
+      "id": "401873110",
+      "week": 14,
+      "kickoff": "2026-12-13T18:00Z",
+      "timeValid": true,
+      "state": "pre",
+      "clock": null,
+      "weather": {
+        "text": "Cloudy",
+        "tempF": 49,
+        "tempC": 9
+      },
+      "moneyline": {
+        "away": "-102",
+        "home": "OFF"
+      },
+      "detail": "12/13 - 1:00 PM EST",
+      "final": false,
+      "home": {
+        "id": "5",
+        "abbr": "CLE",
+        "name": "Cleveland Browns",
+        "score": null,
+        "winner": null,
+        "record": "6-5"
+      },
+      "away": {
+        "id": "1",
+        "abbr": "ATL",
+        "name": "Atlanta Falcons",
+        "score": null,
+        "winner": null,
+        "record": "3-8"
+      },
+      "line": "CLE -1.5",
+      "overUnder": 40.5,
+      "venue": "Huntington Bank Field",
+      "city": "Cleveland",
+      "tv": [
+        "CBS"
+      ],
+      "leaders": [],
+      "kickoff_perth": "Mon, 14 Dec, 2:00 am"
+    },
+    {
+      "id": "401873117",
+      "week": 14,
+      "kickoff": "2026-12-13T18:00Z",
+      "timeValid": true,
+      "state": "pre",
+      "clock": null,
+      "weather": {
+        "text": "Cloudy",
+        "tempF": 46,
+        "tempC": 8
+      },
+      "moneyline": {
+        "away": "OFF",
+        "home": "OFF"
+      },
+      "detail": "12/13 - 1:00 PM EST",
+      "final": false,
+      "home": {
+        "id": "8",
+        "abbr": "DET",
+        "name": "Detroit Lions",
+        "score": null,
+        "winner": null,
+        "record": "8-3"
+      },
+      "away": {
+        "id": "10",
+        "abbr": "TEN",
+        "name": "Tennessee Titans",
+        "score": null,
+        "winner": null,
+        "record": "1-10"
+      },
+      "line": "DET -12.5",
+      "overUnder": 55.5,
+      "venue": "Ford Field",
+      "city": "Detroit",
+      "tv": [
+        "Fox"
+      ],
+      "leaders": [],
+      "kickoff_perth": "Mon, 14 Dec, 2:00 am"
+    },
+    {
+      "id": "401873111",
+      "week": 14,
+      "kickoff": "2026-12-13T18:00Z",
+      "timeValid": true,
+      "state": "pre",
+      "clock": null,
+      "weather": {
+        "text": "Cloudy",
+        "tempF": 74,
+        "tempC": 23
+      },
+      "moneyline": {
+        "away": "OFF",
+        "home": "OFF"
+      },
+      "detail": "12/13 - 1:00 PM EST",
+      "final": false,
+      "home": {
+        "id": "15",
+        "abbr": "MIA",
+        "name": "Miami Dolphins",
+        "score": null,
+        "winner": null,
+        "record": "1-10"
+      },
+      "away": {
+        "id": "3",
+        "abbr": "CHI",
+        "name": "Chicago Bears",
+        "score": null,
+        "winner": null,
+        "record": "9-2"
+      },
+      "line": "CHI -15.5",
+      "overUnder": 44.5,
+      "venue": "Hard Rock Stadium",
+      "city": "Miami Gardens",
+      "tv": [
+        "CBS"
+      ],
+      "leaders": [],
+      "kickoff_perth": "Mon, 14 Dec, 2:00 am"
+    },
+    {
+      "id": "401873112",
+      "week": 14,
+      "kickoff": "2026-12-13T18:00Z",
+      "timeValid": true,
+      "state": "pre",
+      "clock": null,
+      "weather": {
+        "text": "Sunny",
+        "tempF": 50,
+        "tempC": 10
+      },
+      "moneyline": {
+        "away": "OFF",
+        "home": "OFF"
+      },
+      "detail": "12/13 - 1:00 PM EST",
+      "final": false,
+      "home": {
+        "id": "20",
+        "abbr": "NYJ",
+        "name": "New York Jets",
+        "score": null,
+        "winner": null,
+        "record": "4-8"
+      },
+      "away": {
+        "id": "7",
+        "abbr": "DEN",
+        "name": "Denver Broncos",
+        "score": null,
+        "winner": null,
+        "record": "8-3"
+      },
+      "line": "DEN -3.5",
+      "overUnder": 42.5,
+      "venue": "MetLife Stadium",
+      "city": "East Rutherford",
+      "tv": [
+        "CBS"
+      ],
+      "leaders": [],
+      "kickoff_perth": "Mon, 14 Dec, 2:00 am"
+    },
+    {
+      "id": "401873114",
+      "week": 14,
+      "kickoff": "2026-12-13T18:00Z",
+      "timeValid": true,
+      "state": "pre",
+      "clock": null,
+      "weather": {
+        "text": "Mostly sunny",
+        "tempF": 52,
+        "tempC": 11
+      },
+      "moneyline": {
+        "away": "OFF",
+        "home": "OFF"
+      },
+      "detail": "12/13 - 1:00 PM EST",
+      "final": false,
+      "home": {
+        "id": "21",
+        "abbr": "PHI",
+        "name": "Philadelphia Eagles",
+        "score": null,
+        "winner": null,
+        "record": "4-7"
+      },
+      "away": {
+        "id": "11",
+        "abbr": "IND",
+        "name": "Indianapolis Colts",
+        "score": null,
+        "winner": null,
+        "record": "3-9"
+      },
+      "line": "PHI -3.5",
+      "overUnder": 42.5,
+      "venue": "Lincoln Financial Field",
+      "city": "Philadelphia",
+      "tv": [
+        "Fox"
+      ],
+      "leaders": [],
+      "kickoff_perth": "Mon, 14 Dec, 2:00 am"
+    },
+    {
+      "id": "401873113",
+      "week": 14,
+      "kickoff": "2026-12-13T18:00Z",
+      "timeValid": true,
+      "state": "pre",
+      "clock": null,
+      "weather": {
+        "text": "Mostly sunny",
+        "tempF": 50,
+        "tempC": 10
+      },
+      "moneyline": {
+        "away": "OFF",
+        "home": "OFF"
+      },
+      "detail": "12/13 - 1:00 PM EST",
+      "final": false,
+      "home": {
+        "id": "28",
+        "abbr": "WSH",
+        "name": "Washington Commanders",
+        "score": null,
+        "winner": null,
+        "record": "5-5-1"
+      },
+      "away": {
+        "id": "34",
+        "abbr": "HOU",
+        "name": "Houston Texans",
+        "score": null,
+        "winner": null,
+        "record": "5-6"
+      },
+      "line": "HOU -2.5",
+      "overUnder": 46.5,
+      "venue": "Northwest Stadium",
+      "city": "Landover",
+      "tv": [
+        "CBS"
+      ],
+      "leaders": [],
+      "kickoff_perth": "Mon, 14 Dec, 2:00 am"
+    },
+    {
+      "id": "401873115",
+      "week": 14,
+      "kickoff": "2026-12-13T18:00Z",
+      "timeValid": true,
+      "state": "pre",
+      "clock": null,
+      "weather": {
+        "text": "Partly sunny",
+        "tempF": 55,
+        "tempC": 13
+      },
+      "moneyline": {
+        "away": "OFF",
+        "home": "OFF"
+      },
+      "detail": "12/13 - 1:00 PM EST",
+      "final": false,
+      "home": {
+        "id": "29",
+        "abbr": "CAR",
+        "name": "Carolina Panthers",
+        "score": null,
+        "winner": null,
+        "record": "6-5"
+      },
+      "away": {
+        "id": "18",
+        "abbr": "NO",
+        "name": "New Orleans Saints",
+        "score": null,
+        "winner": null,
+        "record": "3-8"
+      },
+      "line": "CAR -6.5",
+      "overUnder": 44.5,
+      "venue": "Bank of America Stadium",
+      "city": "Charlotte",
+      "tv": [
+        "CBS"
+      ],
+      "leaders": [],
+      "kickoff_perth": "Mon, 14 Dec, 2:00 am"
+    },
+    {
+      "id": "401873116",
+      "week": 14,
+      "kickoff": "2026-12-13T18:00Z",
+      "timeValid": true,
+      "state": "pre",
+      "clock": null,
+      "weather": {
+        "text": "Partly sunny",
+        "tempF": 53,
+        "tempC": 12
+      },
+      "moneyline": {
+        "away": "OFF",
+        "home": "OFF"
+      },
+      "detail": "12/13 - 1:00 PM EST",
+      "final": false,
+      "home": {
+        "id": "33",
+        "abbr": "BAL",
+        "name": "Baltimore Ravens",
+        "score": null,
+        "winner": null,
+        "record": "4-8"
+      },
+      "away": {
+        "id": "27",
+        "abbr": "TB",
+        "name": "Tampa Bay Buccaneers",
+        "score": null,
+        "winner": null,
+        "record": "3-8"
+      },
+      "line": "BAL -1.5",
+      "overUnder": 43.5,
+      "venue": "M&T Bank Stadium",
+      "city": "Baltimore",
+      "tv": [
+        "Fox"
+      ],
+      "leaders": [],
+      "kickoff_perth": "Mon, 14 Dec, 2:00 am"
+    },
+    {
+      "id": "401873118",
+      "week": 14,
+      "kickoff": "2026-12-13T21:05Z",
+      "timeValid": true,
+      "state": "pre",
+      "clock": null,
+      "weather": {
+        "text": "Sunny",
+        "tempF": 55,
+        "tempC": 13
+      },
+      "moneyline": {
+        "away": "OFF",
+        "home": "OFF"
+      },
+      "detail": "12/13 - 4:05 PM EST",
+      "final": false,
+      "home": {
+        "id": "13",
+        "abbr": "LV",
+        "name": "Las Vegas Raiders",
+        "score": null,
+        "winner": null,
+        "record": "5-7"
+      },
+      "away": {
+        "id": "24",
+        "abbr": "LAC",
+        "name": "Los Angeles Chargers",
+        "score": null,
+        "winner": null,
+        "record": "1-10"
+      },
+      "line": "LV -3",
+      "overUnder": 42.5,
+      "venue": "Allegiant Stadium",
+      "city": "Las Vegas",
+      "tv": [
+        "CBS"
+      ],
+      "leaders": [],
+      "kickoff_perth": "Mon, 14 Dec, 5:05 am"
+    },
+    {
+      "id": "401873120",
+      "week": 14,
+      "kickoff": "2026-12-13T21:25Z",
+      "timeValid": true,
+      "state": "pre",
+      "clock": null,
+      "weather": {
+        "text": "Sunny",
+        "tempF": 59,
+        "tempC": 15
+      },
+      "moneyline": {
+        "away": "OFF",
+        "home": "OFF"
+      },
+      "detail": "12/13 - 4:25 PM EST",
+      "final": false,
+      "home": {
+        "id": "25",
+        "abbr": "SF",
+        "name": "San Francisco 49ers",
+        "score": null,
+        "winner": null,
+        "record": "10-1"
+      },
+      "away": {
+        "id": "14",
+        "abbr": "LAR",
+        "name": "Los Angeles Rams",
+        "score": null,
+        "winner": null,
+        "record": "7-5"
+      },
+      "line": "SF -3.5",
+      "overUnder": null,
+      "venue": "Levi's Stadium",
+      "city": "Santa Clara",
+      "tv": [
+        "Fox"
+      ],
+      "leaders": [],
+      "kickoff_perth": "Mon, 14 Dec, 5:25 am"
+    },
+    {
+      "id": "401873121",
+      "week": 14,
+      "kickoff": "2026-12-13T21:25Z",
+      "timeValid": true,
+      "state": "pre",
+      "clock": null,
+      "weather": {
+        "text": "Rain",
+        "tempF": 48,
+        "tempC": 9
+      },
+      "moneyline": {
+        "away": "OFF",
+        "home": "OFF"
+      },
+      "detail": "12/13 - 4:25 PM EST",
+      "final": false,
+      "home": {
+        "id": "26",
+        "abbr": "SEA",
+        "name": "Seattle Seahawks",
+        "score": null,
+        "winner": null,
+        "record": "6-5"
+      },
+      "away": {
+        "id": "19",
+        "abbr": "NYG",
+        "name": "New York Giants",
+        "score": null,
+        "winner": null,
+        "record": "7-3-1"
+      },
+      "line": "SEA -7",
+      "overUnder": 41.5,
+      "venue": "Lumen Field",
+      "city": "Seattle",
+      "tv": [
+        "Fox"
+      ],
+      "leaders": [],
+      "kickoff_perth": "Mon, 14 Dec, 5:25 am"
+    },
+    {
+      "id": "401873122",
+      "week": 14,
+      "kickoff": "2026-12-14T01:20Z",
+      "timeValid": true,
+      "state": "pre",
+      "clock": null,
+      "weather": {
+        "text": "Mostly cloudy",
+        "tempF": 34,
+        "tempC": 1
+      },
+      "moneyline": {
+        "away": "OFF",
+        "home": "OFF"
+      },
+      "detail": "12/13 - 8:20 PM EST",
+      "final": false,
+      "home": {
+        "id": "9",
+        "abbr": "GB",
+        "name": "Green Bay Packers",
+        "score": null,
+        "winner": null,
+        "record": "6-5"
+      },
+      "away": {
+        "id": "2",
+        "abbr": "BUF",
+        "name": "Buffalo Bills",
+        "score": null,
+        "winner": null,
+        "record": "10-1"
+      },
+      "line": "BUF -3",
+      "overUnder": 46.5,
+      "venue": "Lambeau Field",
+      "city": "Green Bay",
+      "tv": [
+        "NBC"
+      ],
+      "leaders": [],
+      "kickoff_perth": "Mon, 14 Dec, 9:20 am"
+    },
+    {
+      "id": "401873123",
+      "week": 14,
+      "kickoff": "2026-12-15T01:15Z",
+      "timeValid": true,
+      "state": "pre",
+      "clock": null,
+      "weather": {
+        "text": "Intermittent clouds",
+        "tempF": 63,
+        "tempC": 17
+      },
+      "moneyline": {
+        "away": "OFF",
+        "home": "OFF"
+      },
+      "detail": "12/14 - 8:15 PM EST",
+      "final": false,
+      "home": {
+        "id": "30",
+        "abbr": "JAX",
+        "name": "Jacksonville Jaguars",
+        "score": null,
+        "winner": null,
+        "record": "8-3"
+      },
+      "away": {
+        "id": "23",
+        "abbr": "PIT",
+        "name": "Pittsburgh Steelers",
+        "score": null,
+        "winner": null,
+        "record": "7-4"
+      },
+      "line": "JAX -7",
+      "overUnder": 42.5,
+      "venue": "EverBank Stadium",
+      "city": "Jacksonville",
+      "tv": [
+        "ESPN"
+      ],
+      "leaders": [],
+      "kickoff_perth": "Tue, 15 Dec, 9:15 am"
     }
   ]
 }
