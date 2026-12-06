@@ -1,5 +1,5 @@
 {
-  "now_perth": "Sun, 6 Dec, 4:10 am",
+  "now_perth": "Sun, 6 Dec, 2:51 pm",
   "bengals_next": {
     "id": "401873097",
     "week": 13,
@@ -13,8 +13,8 @@
       "tempC": 15
     },
     "moneyline": {
-      "away": "-324",
-      "home": "+262"
+      "away": "-368",
+      "home": "+293"
     },
     "detail": "12/6 - 1:00 PM EST",
     "final": false,
@@ -285,6 +285,18 @@
   },
   "news_bengals": [
     {
+      "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+      "published": "2026-12-06T02:28:13Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
+    },
+    {
+      "headline": "Bengals face test of linebacker depth against Browns",
+      "summary": "Ben Baby reports on Cincinnati's linebacker concerns with Demetrius Knight ruled out.",
+      "published": "2026-12-06T00:40:26Z",
+      "url": "https://www.espn.com/video/clip/_/id/50697351/bengals-face-test-linebacker-depth-browns"
+    },
+    {
       "headline": "Bengals' Joe Burrow navigates ankle injury like wily vet",
       "summary": "Joe Burrow has dealt with enough injuries in his career to know when something is worth worrying about.",
       "published": "2026-12-05T11:00:10Z",
@@ -295,12 +307,6 @@
       "summary": "Bengals QB Joe Burrow and WR Tee Higgins are listed as questionable, but coach Zac Taylor says he \"feels good\" about the pair's chances to play against the Browns.",
       "published": "2026-12-04T21:01:49Z",
       "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing"
-    },
-    {
-      "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
-      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
-      "published": "2026-12-04T19:43:09Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
     },
     {
       "headline": "Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage",
@@ -325,26 +331,20 @@
       "summary": "49ers at Giants? Jaguars at Bears? Jahmyr Gibbs vs. Bijan Robinson? We have picks, predictions and more for 13 remaining NFL games this weekend.",
       "published": "2026-12-05T06:05:36Z",
       "url": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026"
-    },
-    {
-      "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 12",
-      "summary": "ESPN's Football Power Index projects the 2027 NFL draft order for Round 1, complete with each team's chances to pick in the top 10 and at No. 1 after Week 12.",
-      "published": "2026-12-04T11:00:02Z",
-      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
     }
   ],
   "news_opponent": [
+    {
+      "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
+      "published": "2026-12-06T02:28:13Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
+    },
     {
       "headline": "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
       "summary": "Multiple sacks for Micah Parsons? Rushing TD for Josh Allen? Browns upset win over the Bengals? Let's predict 15 things for the Sunday and Monday matchups.",
       "published": "2026-12-05T11:34:34Z",
       "url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026"
-    },
-    {
-      "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
-      "summary": "Here's a look at what each NFL team is wearing in Week 13, led by a throwback look from the Chicago Bears.",
-      "published": "2026-12-04T19:43:09Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50656912/nfl-week-13-uniforms"
     },
     {
       "headline": "Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage",
@@ -1290,11 +1290,11 @@
       "clock": null,
       "weather": {
         "text": "Thunderstorms",
-        "tempF": 67,
-        "tempC": 19
+        "tempF": 68,
+        "tempC": 20
       },
       "moneyline": {
-        "away": "-317",
+        "away": "-314",
         "home": "+254"
       },
       "detail": "12/6 - 1:00 PM EST",
@@ -1334,12 +1334,12 @@
       "clock": null,
       "weather": {
         "text": "Rain",
-        "tempF": 51,
-        "tempC": 11
+        "tempF": 50,
+        "tempC": 10
       },
       "moneyline": {
-        "away": "+139",
-        "home": "-165"
+        "away": "+143",
+        "home": "-169"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1378,12 +1378,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 68,
-        "tempC": 20
+        "tempF": 69,
+        "tempC": 21
       },
       "moneyline": {
-        "away": "-201",
-        "home": "+168"
+        "away": "-199",
+        "home": "+166"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1426,8 +1426,8 @@
         "tempC": 26
       },
       "moneyline": {
-        "away": "-272",
-        "home": "+223"
+        "away": "-268",
+        "home": "+220"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1466,12 +1466,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 47,
-        "tempC": 8
+        "tempF": 48,
+        "tempC": 9
       },
       "moneyline": {
-        "away": "-301",
-        "home": "+245"
+        "away": "-370",
+        "home": "+295"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1491,8 +1491,8 @@
         "winner": null,
         "record": "10-1"
       },
-      "line": "SF -6.5",
-      "overUnder": 46.5,
+      "line": "SF -7.5",
+      "overUnder": 47.5,
       "venue": "MetLife Stadium",
       "city": "East Rutherford",
       "tv": [
@@ -1510,12 +1510,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly sunny",
-        "tempF": 84,
-        "tempC": 29
+        "tempF": 83,
+        "tempC": 28
       },
       "moneyline": {
-        "away": "+240",
-        "home": "-294"
+        "away": "+237",
+        "home": "-290"
       },
       "detail": "12/6 - 1:00 PM EST",
       "final": false,
@@ -1554,12 +1554,12 @@
       "clock": null,
       "weather": {
         "text": "Snow",
-        "tempF": 34,
+        "tempF": 33,
         "tempC": 1
       },
       "moneyline": {
-        "away": "+880",
-        "home": "-1520"
+        "away": "+970",
+        "home": "-1780"
       },
       "detail": "12/6 - 4:05 PM EST",
       "final": false,
@@ -1598,12 +1598,12 @@
       "clock": null,
       "weather": {
         "text": "Sunny",
-        "tempF": 62,
+        "tempF": 63,
         "tempC": 17
       },
       "moneyline": {
-        "away": "-197",
-        "home": "+165"
+        "away": "-204",
+        "home": "+171"
       },
       "detail": "12/6 - 4:05 PM EST",
       "final": false,
@@ -1642,12 +1642,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly sunny",
-        "tempF": 39,
-        "tempC": 4
+        "tempF": 38,
+        "tempC": 3
       },
       "moneyline": {
         "away": "+266",
-        "home": "-329"
+        "home": "-330"
       },
       "detail": "12/6 - 4:25 PM EST",
       "final": false,
@@ -1690,8 +1690,8 @@
         "tempC": 6
       },
       "moneyline": {
-        "away": "-510",
-        "home": "+390"
+        "away": "-448",
+        "home": "+349"
       },
       "detail": "12/6 - 4:25 PM EST",
       "final": false,
@@ -1730,12 +1730,12 @@
       "clock": null,
       "weather": {
         "text": "Rain",
-        "tempF": 59,
-        "tempC": 15
+        "tempF": 58,
+        "tempC": 14
       },
       "moneyline": {
         "away": "-131",
-        "home": "+112"
+        "home": "+111"
       },
       "detail": "12/6 - 8:20 PM EST",
       "final": false,
@@ -1779,7 +1779,7 @@
       },
       "moneyline": {
         "away": "+266",
-        "home": "-330"
+        "home": "-329"
       },
       "detail": "12/7 - 8:15 PM EST",
       "final": false,
