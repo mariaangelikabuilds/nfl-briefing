@@ -179,47 +179,45 @@
     "401873092",
     "401873093",
     "401873094",
-    "401873096"
+    "401873095",
+    "401873096",
+    "401873097",
+    "401873098",
+    "401873099",
+    "401873100",
+    "401873101",
+    "401873102",
+    "401873103",
+    "401873104",
+    "401873105",
+    "401873106",
+    "401873107"
   ],
   "briefing": {
+    "pregame": null,
+    "pregame_for": "401873119",
+    "postgame": {
+      "what_decided_it": "Cleveland ran it and Cincinnati could not. Browns 170 rushing yards at 5.5 a carry, Bengals 61 on 17 attempts. Burrow was sacked 5 times for 32 yards and Cincinnati went 3-13 on third down.",
+      "standouts": [
+        "Ja'Marr Chase: 12 rec, 172 yds, no touchdown. He was the offense and it still produced 10 points.",
+        "Joe Burrow: 24/46, 306 yds, 0 TD, 1 INT. Volume without points, and 1-2 in the red zone did not help.",
+        "Shedeur Sanders: 14/21, 209 yds, 2 TD, plus 11 carries for 75 yards on the ground."
+      ],
+      "division_meaning": "Pittsburgh beat Houston 13-10 to move to 8-4 and take the lead on the Bengals at 8-4 with an L1 streak. Cleveland is 7-5. Baltimore is 4-8 on a seven game slide.",
+      "the_take": "Cincinnati still owns the best point differential in the division at +76, which tells you this is a run game and protection problem, not a talent problem. Chase Brown had 4 carries. Fix that first."
+    },
+    "postgame_for": "401873097",
     "league": {
       "lines": [
-        "Buffalo is 10-1 after beating Kansas City 13-10, and now goes to New England as BUF -8.5 with a 44.5 total.",
-        "San Francisco is 10-1 after a 20-17 win over Seattle and lays SF -6.5 at the 7-3-1 Giants.",
-        "Kansas City bounced back 17-10 at the Rams on Thursday to reach 9-3, even with Mahomes throwing 2 INTs on 28/43 for 315.",
-        "Chicago, 9-2 after a 39-35 win at Detroit, hosts Jacksonville 8-3 as a 3-point favourite in the rain.",
-        "Pittsburgh at 7-4 hosts Houston Monday 9:20 am Perth, and the Texans are the 1.5-point road favourite.",
-        "Denver is DEN -16.5 against 1-10 Miami in snow, total 36.5, a week after being held to 5 points in Pittsburgh."
+        "San Francisco is 11-1 after 33-23 at the Giants. Brock Purdy went 25/34, 308 yds, 4 TD. They host the Rams Mon, 14 Dec, 5:25 am Perth, SF -4.5.",
+        "New England stunned Buffalo 26-24, Tommy DeVito 19/25 for 265 and 2 TD. Bills drop to 10-2 and visit Green Bay as BUF -2.5.",
+        "Chicago is 10-2 after 27-9 over Jacksonville, Rome Odunze 5 rec, 129 yds, 2 TD. The Bears are laying 17.5 at Miami.",
+        "Denver hammered Miami 41-10 to reach 9-3. Bo Nix went 23/27, 258 yds, 3 TD. Next up a trip to the Jets, DEN -3.5.",
+        "Arizona beat Philadelphia 39-38, with Tyler Allgeier at 29 car, 141 yds, 1 TD. The 4-8 Eagles are still 3.5 point home favourites over Indianapolis.",
+        "Justin Jefferson went 13 rec, 219 yds, 1 TD in Minnesota's 30-17 win. Vikings are 9-3 and at New England on Fri, 11 Dec, 9:15 am Perth, MIN -5.5."
       ]
-    },
-    "pregame": {
-      "matchup_read": "Bengals 8-3 at Browns 6-5, Monday 2:00 am Perth, rain and 14C in Cleveland. CIN -7 with a 40.5 total says grind, not shootout. Cincinnati ran it 34 times for 126 yards last week and may need that script again.",
-      "storylines": [
-        "Zac Taylor \"feels good\" about Joe Burrow and Tee Higgins playing, per the ESPN headline, though both are listed questionable.",
-        "An ESPN preview frames it as a \"rough and grimy\" AFC North test with the Browns turning to Shedeur Sanders.",
-        "Cleveland is on L1 after losing 13-16 at home to the Raiders, and sits at -35 point differential.",
-        "Win and Cincinnati stays clear of Pittsburgh at 7-4, who host Houston on Monday night Perth time."
-      ],
-      "watch_for": [
-        "Burrow's workload. He was 11/19 for 141 and ran 8 times for 35 and a TD against New Orleans.",
-        "Penalties. Cincinnati took 7 for 81 yards last week and that travels badly in rain.",
-        "Red zone. The Bengals went 2-4 inside the 20 in Week 12 and a 40.5 total leaves no room to waste drives."
-      ],
-      "the_call": "Bengals win but do not cover. Rain, a 40.5 total and a division road game point to something like a 10-point lead that never feels comfortable. Take the under and the moneyline at -342."
-    },
-    "pregame_for": "401873097",
-    "postgame": {
-      "what_decided_it": "Rain game, ugly on purpose. Cincinnati ran it 34 times for 126 yards, won the turnover battle 1-0, and went 6-12 on third down. New Orleans moved the ball for 313 yards but went 1-4 in the red zone and 0-4 on fourth down.",
-      "standouts": [
-        "Joe Burrow: 11/19, 141 yards, 1 TD, no picks, plus 8 carries for 35 yards and a rushing score. Efficient, not spectacular.",
-        "Samaje Perine: 14 carries, 64 yards, the lead back on a day with 34 team rushes.",
-        "Chris Olave had 7 for 129 for New Orleans and still no touchdown. That is the red zone story in one line."
-      ],
-      "division_meaning": "Bengals are 8-3 with a plus-93 point differential, a game clear of Pittsburgh at 7-4. Cleveland sits 6-5 after losing 13-16 at home to the Raiders. Baltimore is 4-8 and on a seven-game slide.",
-      "the_take": "Winning 19-9 without Tee Higgins, who was inactive with a hamstring, and with Ja'Marr Chase held to 1 catch for 15 yards is the kind of result good teams bank. Burrow downplayed an ankle knock, per ESPN. Watch that one."
-    },
-    "postgame_for": "401873087"
+    }
   },
-  "written_at": "2026-12-05T07:00:02.866Z",
+  "written_at": "2026-12-07T07:23:08.055Z",
   "last_error": null
 }
