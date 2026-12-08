@@ -191,19 +191,10 @@
     "401873104",
     "401873105",
     "401873106",
-    "401873107"
+    "401873107",
+    "401873108"
   ],
   "briefing": {
-    "league": {
-      "lines": [
-        "San Francisco is 11-1 after 33-23 at the Giants. Brock Purdy went 25/34, 308 yds, 4 TD. They host the Rams Mon, 14 Dec, 5:25 am Perth, SF -4.5.",
-        "New England stunned Buffalo 26-24, Tommy DeVito 19/25 for 265 and 2 TD. Bills drop to 10-2 and visit Green Bay as BUF -2.5.",
-        "Chicago is 10-2 after 27-9 over Jacksonville, Rome Odunze 5 rec, 129 yds, 2 TD. The Bears are laying 17.5 at Miami.",
-        "Denver hammered Miami 41-10 to reach 9-3. Bo Nix went 23/27, 258 yds, 3 TD. Next up a trip to the Jets, DEN -3.5.",
-        "Arizona beat Philadelphia 39-38, with Tyler Allgeier at 29 car, 141 yds, 1 TD. The 4-8 Eagles are still 3.5 point home favourites over Indianapolis.",
-        "Justin Jefferson went 13 rec, 219 yds, 1 TD in Minnesota's 30-17 win. Vikings are 9-3 and at New England on Fri, 11 Dec, 9:15 am Perth, MIN -5.5."
-      ]
-    },
     "pregame": null,
     "pregame_for": "401873119",
     "postgame": {
@@ -216,8 +207,18 @@
       "division_meaning": "Pittsburgh beat Houston 13-10 to move to 8-4 and take the lead on the Bengals at 8-4 with an L1 streak. Cleveland is 7-5. Baltimore is 4-8 on a seven game slide.",
       "the_take": "Cincinnati still owns the best point differential in the division at +76, which tells you this is a run game and protection problem, not a talent problem. Chase Brown had 4 carries. Fix that first."
     },
-    "postgame_for": "401873097"
+    "postgame_for": "401873097",
+    "league": {
+      "lines": [
+        "Chicago is the NFC's hottest number at 10-2 after 27-9 over Jacksonville. Rome Odunze went 5 rec, 129 yds, 2 TD. They get Miami in Week 14 as 16.5-point favourites.",
+        "San Francisco sits 11-1 after 33-23 at the Giants, Brock Purdy 25/34, 308 yds, 4 TD. The Rams visit Levi's on Mon 14 Dec, 5:25 am Perth, SF -5.5.",
+        "Buffalo lost 26-24 at New England and fell to 10-2. Next up is Lambeau on Mon 14 Dec, 9:20 am Perth, Bills -2.5, total 49.5, forecast 32F.",
+        "Pittsburgh ground out 13-10 over Houston to reach 8-4 and W2. They travel to Jacksonville Tue 15 Dec, 9:15 am Perth as 6.5-point dogs, total 39.5.",
+        "Arizona beat Philadelphia 39-38, and the Eagles are 4-8. ESPN's Week 14 odds piece has the Chiefs and Bills as slight favourites in tough matchups.",
+        "Justin Jefferson had 13 rec, 219 yds, 1 TD in Minnesota's 30-17 win. The 9-3 Vikings are at New England on Fri 11 Dec, 9:15 am Perth, MIN -4.5."
+      ]
+    }
   },
-  "written_at": "2026-12-07T07:23:08.055Z",
+  "written_at": "2026-12-08T23:22:44.648Z",
   "last_error": null
 }
