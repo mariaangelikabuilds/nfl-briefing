@@ -1,5 +1,5 @@
 {
-  "now_perth": "Mon, 7 Dec, 3:23 pm",
+  "now_perth": "Tue, 8 Dec, 9:40 am",
   "bengals_next": {
     "id": "401873119",
     "week": 14,
@@ -9,12 +9,12 @@
     "clock": null,
     "weather": {
       "text": "Cloudy",
-      "tempF": 50,
-      "tempC": 10
+      "tempF": 48,
+      "tempC": 9
     },
     "moneyline": {
-      "away": "-124",
-      "home": "+105"
+      "away": "-141",
+      "home": "+119"
     },
     "detail": "12/13 - 1:00 PM EST",
     "final": false,
@@ -34,8 +34,8 @@
       "winner": null,
       "record": "9-3"
     },
-    "line": "KC -1.5",
-    "overUnder": 48.5,
+    "line": "KC -2.5",
+    "overUnder": 47.5,
     "venue": "Paycor Stadium",
     "city": "Cincinnati",
     "tv": [
@@ -101,7 +101,7 @@
     "kickoff_perth": "Mon, 7 Dec, 2:00 am"
   },
   "write_pregame": false,
-  "write_postgame": true,
+  "write_postgame": false,
   "division": {
     "name": "AFC North",
     "rows": [
@@ -285,60 +285,90 @@
   },
   "news_bengals": [
     {
-      "headline": "NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
-      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 13.",
-      "published": "2026-12-07T05:42:45Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026"
-    },
-    {
-      "headline": "Steelers poke fun at Texans after SNF win to headline NFL Week 13 trolls",
-      "summary": "NFL teams remained petty in Week 13, led by posts from the Pittsburgh Steelers aimed at the Houston Texans.",
-      "published": "2026-12-07T05:10:43Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50707547/nfl-week-13-trolls"
-    },
-    {
-      "headline": "Week 13 NFL highlights: Best plays, moments, touchdowns, more",
-      "summary": "Check here for all of the top moments, TDs and analysis from Sunday's games.",
-      "published": "2026-12-07T04:34:01Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50702100/week-13-highlights-sunday-best-plays-touchdowns-2026"
-    },
-    {
-      "headline": "Bengals searching for answers in the run game",
-      "summary": "Ben Baby reports on Cincinnati's struggles to establish the run and protect Joe Burrow.",
-      "published": "2026-12-07T02:50:19Z",
-      "url": "https://www.espn.com/video/clip/_/id/50710645/bengals-searching-answers-run-game"
-    },
-    {
-      "headline": "Caleb Williams, Joe Burrow headline weatherproof Week 13 fashion",
+      "headline": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
       "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-      "published": "2026-12-07T00:04:08Z",
+      "published": "2026-12-08T00:05:15Z",
       "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
     },
     {
-      "headline": "Chase Brown, Bengals acknowledge frustration with ground game stuck in neutral",
-      "summary": "After another lackluster rushing game, Bengals running back Chase Brown acknowledged a bit of frustration with his lack of touches.",
-      "published": "2026-12-07T01:20:57Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50708534/chase-brown-bengals-say-rushing-attack-needs-better"
+      "headline": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "published": "2026-12-07T16:53:39Z",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald"
     },
     {
-      "headline": "Shedeur Sanders throws 2 TD passes and Browns sack Joe Burrow 5 times in 27-10 win over Bengals",
-      "summary": "— If the Cleveland Browns were hoping to cheer up Deshaun Watson with a get-well-soon gift, Sunday's 27-10 victory over the Cincinnati Bengals was a good start.",
-      "published": "2026-12-07T01:16:32Z",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873097"
+      "headline": "Early bets for Week 14: Will Bengals rebound? Losing streak for Bills?",
+      "summary": "Which Week 14 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
+      "published": "2026-12-07T14:53:31Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709186/nfl-week-14-betting-odds-props-early-picks-predictions"
     },
     {
-      "headline": "Cincinnati Bengals vs. Cleveland Browns: Game Highlights",
-      "summary": "Cincinnati Bengals vs. Cleveland Browns: Game Highlights",
-      "published": "2026-12-06T21:37:54Z",
-      "url": "https://www.espn.com/video/clip/_/id/50706982/game-highlights"
+      "headline": "Domonique Foxworth: Bengals' foundation is fragile",
+      "summary": "Domonique Foxworth: Bengals' foundation is fragile",
+      "published": "2026-12-07T15:41:40Z",
+      "url": "https://www.espn.com/video/clip/_/id/50714066/bengals-foundation-fragile"
+    },
+    {
+      "headline": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
+      "published": "2026-12-07T14:45:51Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals"
+    },
+    {
+      "headline": "Week 13 losses for AFC 1-seed contenders: What now for Bills, Bengals, Jaguars?",
+      "summary": "Were flaws exposed for Jacksonville, Buffalo and Cincinnati in their Week 13 losses? What now for all three teams in a tight race for the AFC's top seed?",
+      "published": "2026-12-07T16:27:39Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50704266/week-13-afc-top-seed-race-bills-bengals-jaguars-losses"
+    },
+    {
+      "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
+      "published": "2026-12-07T17:49:15Z",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
+    {
+      "headline": "NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
+      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 13.",
+      "published": "2026-12-07T16:58:30Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026"
     }
   ],
   "news_opponent": [
     {
-      "headline": "Caleb Williams, Joe Burrow headline weatherproof Week 13 fashion",
+      "headline": "NFL Week 13 arrivals: Jaxon Smith-Njigba reps Texas as Seahawks host Cowboys",
       "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 13.",
-      "published": "2026-12-07T00:04:08Z",
+      "published": "2026-12-08T00:05:15Z",
       "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion"
+    },
+    {
+      "headline": "Justin Tucker likely to remain Chiefs' kicker, Andy Reid says",
+      "summary": "Chiefs coach Andy Reid said Monday \"there's a good chance\" kicker Justin Tucker will continue to handle the kicking duties for Sunday's game against the Bengals.",
+      "published": "2026-12-07T19:43:13Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50715994/justin-tucker-likely-remain-chiefs-kicker-andy-reid-says"
+    },
+    {
+      "headline": "How active NFL players continue to redefine all-time sack list",
+      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+      "published": "2026-12-07T16:53:39Z",
+      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald"
+    },
+    {
+      "headline": "Early bets for Week 14: Will Bengals rebound? Losing streak for Bills?",
+      "summary": "Which Week 14 lines offered immediate value once odds came out? Here are two games we're jumping on now.",
+      "published": "2026-12-07T14:53:31Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709186/nfl-week-14-betting-odds-props-early-picks-predictions"
+    },
+    {
+      "headline": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
+      "published": "2026-12-07T14:45:51Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals"
+    },
+    {
+      "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 13",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 13.",
+      "published": "2026-12-07T17:49:15Z",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
     },
     {
       "headline": "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
@@ -351,36 +381,6 @@
       "summary": "Nate Taylor reports the latest on the Chiefs' depth chart at wide receiver.",
       "published": "2026-12-05T04:35:21Z",
       "url": "https://www.espn.com/video/clip/_/id/50689520/is-josh-downs-chiefs-new-no-1-receiver"
-    },
-    {
-      "headline": "Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage",
-      "summary": "The Super Bowl will air on ESPN on Feb. 14, 2027. We have all-time lists, predictions and unforgettable moments.",
-      "published": "2026-12-04T19:30:35Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50119009/super-bowl-2027-lxi-countdown-top-10-lists-rankings"
-    },
-    {
-      "headline": "Chiefs defense shines in win over Rams",
-      "summary": "Nate Taylor breaks down Kansas City's 17-10 win over the Rams and how the defense stepped up despite two interceptions from Patrick Mahomes.",
-      "published": "2026-12-04T16:47:18Z",
-      "url": "https://www.espn.com/video/clip/_/id/50685272/chiefs-defense-shines-win-rams"
-    },
-    {
-      "headline": "Chris Canty adamant Chiefs are still the 'team to beat' in the AFC",
-      "summary": "Chris Canty adamant Chiefs are still the 'team to beat' in the AFC",
-      "published": "2026-12-04T15:35:34Z",
-      "url": "https://www.espn.com/video/clip/_/id/50684733/chris-canty-adamant-chiefs-team-beat-afc"
-    },
-    {
-      "headline": "NFL Week 13 odds for every game: Road teams have the edge?",
-      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 13.",
-      "published": "2026-12-04T16:12:21Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50645025/2026-nfl-week-13-schedule-odds-point-spreads-totals"
-    },
-    {
-      "headline": "Renaming all 60 Super Bowl MVP award winners: Who should have won every year?",
-      "summary": "Did Tom Brady deserve to win over Malcolm Butler in Super Bowl XLIX? Was Peyton Manning the real MVP in Super Bowl XLII? What about Kenneth Walker last season?",
-      "published": "2026-12-04T15:45:25Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50676368/super-bowl-mvp-redo-real-winners-award-every-year"
     }
   ],
   "league_week": 14,
@@ -1062,18 +1062,15 @@
       "week": 13,
       "kickoff": "2026-12-08T01:15Z",
       "timeValid": true,
-      "state": "pre",
-      "clock": null,
+      "state": "in",
+      "clock": "6:45 Q1",
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 50,
-        "tempC": 10
+        "text": "7",
+        "tempF": 51,
+        "tempC": 11
       },
-      "moneyline": {
-        "away": "+246",
-        "home": "-303"
-      },
-      "detail": "12/7 - 8:15 PM EST",
+      "moneyline": null,
+      "detail": "6:45 - 1st",
       "final": false,
       "home": {
         "id": "26",
@@ -1091,13 +1088,13 @@
         "winner": null,
         "record": "5-7"
       },
-      "line": "SEA -6.5",
-      "overUnder": 51.5,
+      "line": null,
+      "overUnder": null,
       "venue": "Lumen Field",
       "city": "Seattle",
       "tv": [
-        "ESPN",
-        "ABC"
+        "ABC",
+        "ESPN"
       ],
       "leaders": [],
       "kickoff_perth": "Tue, 8 Dec, 9:15 am"
@@ -1110,13 +1107,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly cloudy",
-        "tempF": 38,
+        "text": "Intermittent clouds",
+        "tempF": 37,
         "tempC": 3
       },
       "moneyline": {
-        "away": "-237",
-        "home": "+197"
+        "away": "-246",
+        "home": "+203"
       },
       "detail": "12/10 - 8:15 PM EST",
       "final": false,
@@ -1159,8 +1156,8 @@
         "tempC": 9
       },
       "moneyline": {
-        "away": "+159",
-        "home": "-190"
+        "away": "+184",
+        "home": "-222"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1203,8 +1200,8 @@
         "tempC": 8
       },
       "moneyline": {
-        "away": "+424",
-        "home": "-564"
+        "away": "+379",
+        "home": "-493"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1224,7 +1221,7 @@
         "winner": null,
         "record": "2-10"
       },
-      "line": "DET -10",
+      "line": "DET -8.5",
       "overUnder": 54.5,
       "venue": "Ford Field",
       "city": "Detroit",
@@ -1242,13 +1239,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
+        "text": "Thunderstorms",
         "tempF": 79,
         "tempC": 26
       },
       "moneyline": {
-        "away": "-2400",
-        "home": "+1140"
+        "away": "-2200",
+        "home": "+1080"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1268,8 +1265,8 @@
         "winner": null,
         "record": "10-2"
       },
-      "line": "CHI -17.5",
-      "overUnder": 42.5,
+      "line": "CHI -16.5",
+      "overUnder": 43.5,
       "venue": "Hard Rock Stadium",
       "city": "Miami Gardens",
       "tv": [
@@ -1287,12 +1284,12 @@
       "clock": null,
       "weather": {
         "text": "Sunny",
-        "tempF": 52,
+        "tempF": 51,
         "tempC": 11
       },
       "moneyline": {
-        "away": "-181",
-        "home": "+152"
+        "away": "-174",
+        "home": "+146"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1312,8 +1309,8 @@
         "winner": null,
         "record": "9-3"
       },
-      "line": "DEN -3.5",
-      "overUnder": 41.5,
+      "line": "DEN -3",
+      "overUnder": 42.5,
       "venue": "MetLife Stadium",
       "city": "East Rutherford",
       "tv": [
@@ -1330,13 +1327,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly sunny",
-        "tempF": 53,
+        "text": "Sunny",
+        "tempF": 54,
         "tempC": 12
       },
       "moneyline": {
-        "away": "+148",
-        "home": "-176"
+        "away": "+136",
+        "home": "-161"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1356,8 +1353,8 @@
         "winner": null,
         "record": "3-9"
       },
-      "line": "PHI -3.5",
-      "overUnder": 43.5,
+      "line": "PHI -3",
+      "overUnder": 41.5,
       "venue": "Lincoln Financial Field",
       "city": "Philadelphia",
       "tv": [
@@ -1374,13 +1371,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly sunny",
-        "tempF": 55,
-        "tempC": 13
+        "text": "Mostly cloudy",
+        "tempF": 57,
+        "tempC": 14
       },
       "moneyline": {
-        "away": "-183",
-        "home": "+154"
+        "away": "-138",
+        "home": "+117"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1400,7 +1397,7 @@
         "winner": null,
         "record": "5-7"
       },
-      "line": "HOU -3.5",
+      "line": "HOU -2.5",
       "overUnder": 44.5,
       "venue": "Northwest Stadium",
       "city": "Landover",
@@ -1418,13 +1415,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Partly sunny",
-        "tempF": 54,
-        "tempC": 12
+        "text": "Cloudy",
+        "tempF": 57,
+        "tempC": 14
       },
       "moneyline": {
-        "away": "+208",
-        "home": "-253"
+        "away": "+213",
+        "home": "-258"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1463,12 +1460,12 @@
       "clock": null,
       "weather": {
         "text": "Partly sunny",
-        "tempF": 58,
-        "tempC": 14
+        "tempF": 56,
+        "tempC": 13
       },
       "moneyline": {
-        "away": "+112",
-        "home": "-132"
+        "away": "+114",
+        "home": "-135"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1506,13 +1503,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Sunny",
-        "tempF": 54,
-        "tempC": 12
+        "text": "Mostly sunny",
+        "tempF": 52,
+        "tempC": 11
       },
       "moneyline": {
-        "away": "+163",
-        "home": "-194"
+        "away": "+150",
+        "home": "-178"
       },
       "detail": "12/13 - 4:05 PM EST",
       "final": false,
@@ -1550,13 +1547,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Sunny",
-        "tempF": 55,
-        "tempC": 13
+        "text": "Intermittent clouds",
+        "tempF": 58,
+        "tempC": 14
       },
       "moneyline": {
-        "away": "+183",
-        "home": "-220"
+        "away": "+202",
+        "home": "-244"
       },
       "detail": "12/13 - 4:25 PM EST",
       "final": false,
@@ -1576,8 +1573,8 @@
         "winner": null,
         "record": "7-5"
       },
-      "line": "SF -4.5",
-      "overUnder": 47.5,
+      "line": "SF -5.5",
+      "overUnder": 46.5,
       "venue": "Levi's Stadium",
       "city": "Santa Clara",
       "tv": [
@@ -1594,13 +1591,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Rain",
-        "tempF": 47,
-        "tempC": 8
+        "text": "Cloudy",
+        "tempF": 43,
+        "tempC": 6
       },
       "moneyline": {
-        "away": "+248",
-        "home": "-304"
+        "away": "+238",
+        "home": "-291"
       },
       "detail": "12/13 - 4:25 PM EST",
       "final": false,
@@ -1620,7 +1617,7 @@
         "winner": null,
         "record": "7-4-1"
       },
-      "line": "SEA -7",
+      "line": "SEA -6.5",
       "overUnder": 40.5,
       "venue": "Lumen Field",
       "city": "Seattle",
@@ -1638,13 +1635,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly cloudy",
-        "tempF": 34,
-        "tempC": 1
+        "text": "Mostly clear",
+        "tempF": 29,
+        "tempC": -2
       },
       "moneyline": {
-        "away": "-145",
-        "home": "+123"
+        "away": "-149",
+        "home": "+126"
       },
       "detail": "12/13 - 8:20 PM EST",
       "final": false,
@@ -1682,13 +1679,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 68,
-        "tempC": 20
+        "text": "Cloudy",
+        "tempF": 67,
+        "tempC": 19
       },
       "moneyline": {
-        "away": "+216",
-        "home": "-263"
+        "away": "+221",
+        "home": "-269"
       },
       "detail": "12/14 - 8:15 PM EST",
       "final": false,
@@ -1708,7 +1705,7 @@
         "winner": null,
         "record": "8-4"
       },
-      "line": "JAX -6",
+      "line": "JAX -6.5",
       "overUnder": 40.5,
       "venue": "EverBank Stadium",
       "city": "Jacksonville",
