@@ -192,19 +192,10 @@
     "401873105",
     "401873106",
     "401873107",
-    "401873108"
+    "401873108",
+    "401873109"
   ],
   "briefing": {
-    "league": {
-      "lines": [
-        "Chicago is the NFC's hottest number at 10-2 after 27-9 over Jacksonville. Rome Odunze went 5 rec, 129 yds, 2 TD. They get Miami in Week 14 as 16.5-point favourites.",
-        "San Francisco sits 11-1 after 33-23 at the Giants, Brock Purdy 25/34, 308 yds, 4 TD. The Rams visit Levi's on Mon 14 Dec, 5:25 am Perth, SF -5.5.",
-        "Buffalo lost 26-24 at New England and fell to 10-2. Next up is Lambeau on Mon 14 Dec, 9:20 am Perth, Bills -2.5, total 49.5, forecast 32F.",
-        "Pittsburgh ground out 13-10 over Houston to reach 8-4 and W2. They travel to Jacksonville Tue 15 Dec, 9:15 am Perth as 6.5-point dogs, total 39.5.",
-        "Arizona beat Philadelphia 39-38, and the Eagles are 4-8. ESPN's Week 14 odds piece has the Chiefs and Bills as slight favourites in tough matchups.",
-        "Justin Jefferson had 13 rec, 219 yds, 1 TD in Minnesota's 30-17 win. The 9-3 Vikings are at New England on Fri 11 Dec, 9:15 am Perth, MIN -4.5."
-      ]
-    },
     "pregame": null,
     "pregame_for": "401873119",
     "postgame": {
@@ -217,8 +208,18 @@
       "division_meaning": "Pittsburgh beat Houston 13-10 to move to 8-4 and take the lead on the Bengals at 8-4 with an L1 streak. Cleveland is 7-5. Baltimore is 4-8 on a seven game slide.",
       "the_take": "Cincinnati still owns the best point differential in the division at +76, which tells you this is a run game and protection problem, not a talent problem. Chase Brown had 4 carries. Fix that first."
     },
-    "postgame_for": "401873097"
+    "postgame_for": "401873097",
+    "league": {
+      "lines": [
+        " Steelers at Jaguars closes Week 14 on Tue, 15 Dec, 9:15 am Perth, JAX -6.5 and a 38.5 total. Pittsburgh sits 8-4 with you, so that one matters most for the North race.",
+        "Bills at Lambeau Sunday night, BUF -2.5, total 50.5, kickoff Mon, 14 Dec, 9:20 am Perth. Buffalo is 10-2 but just lost 26-24 at New England in Week 13.",
+        "Minnesota already banked Week 14, a 10-9 win at New England on Thursday. Vikings now 10-3, Patriots 7-6. Kirk Cousins went 24/38 for 266 and two picks.",
+        "Browns host Atlanta at Mon, 14 Dec, 2:00 am Perth, CLE -3, total 35.5 in the rain. Cleveland is 7-5 and a win keeps them inside the North picture.",
+        "San Francisco is 11-1 after 33-23 at the Giants and gets the Rams at Levi's, SF -5.5, total 46.5, Mon, 14 Dec, 5:25 am Perth.",
+        "Headline from ESPN: Tyreek Hill suspended for the remainder of the 2026 season."
+      ]
+    }
   },
-  "written_at": "2026-12-08T23:22:44.648Z",
+  "written_at": "2026-12-11T05:37:33.878Z",
   "last_error": null
 }
