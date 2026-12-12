@@ -196,7 +196,20 @@
     "401873109"
   ],
   "briefing": {
-    "pregame": null,
+    "pregame": {
+      "matchup_read": "Chiefs at Paycor, KC -2.5 with a 48.5 total and rain forecast, 48F. Cincy is 8-4 at home, Kansas City 9-3. Moneyline has it near a coin flip at -145 KC, +122 Cincinnati. Kickoff Mon, 14 Dec, 2:00 am Perth on Fox.",
+      "storylines": [
+        "Ben Baby reported Tee Higgins is ready to go, per the ESPN headline. That matters against a Chiefs secondary ESPN framed as young corners facing a major test.",
+        "An ESPN preview headline suggests Mahomes and Burrow may take a back seat, with the game turning on defenses and run games.",
+        "Cincinnati is on L1 after losing 27-10 in Cleveland. Pittsburgh is also 8-4 and riding W2, so the division lead swings on this one."
+      ],
+      "watch_for": [
+        "Third down. The Bengals went 3-13 at Cleveland and still only trailed by a score at points. Rain will not help that.",
+        "The run game both ways. Cincinnati managed 61 yards on 17 carries last week while Cleveland piled up 170 on 31.",
+        "Penalties. Nine for 83 yards in Cleveland is how you lose a tight one against Kansas City."
+      ],
+      "the_call": "Bengals win outright as home dogs at +122. Chase went 12 for 172 in a loss, Higgins is back, and if KC's corners are the soft spot, 48.5 is beatable even in rain."
+    },
     "pregame_for": "401873119",
     "postgame": {
       "what_decided_it": "Cleveland ran it and Cincinnati could not. Browns 170 rushing yards at 5.5 a carry, Bengals 61 on 17 attempts. Burrow was sacked 5 times for 32 yards and Cincinnati went 3-13 on third down.",
@@ -211,15 +224,15 @@
     "postgame_for": "401873097",
     "league": {
       "lines": [
-        " Steelers at Jaguars closes Week 14 on Tue, 15 Dec, 9:15 am Perth, JAX -6.5 and a 38.5 total. Pittsburgh sits 8-4 with you, so that one matters most for the North race.",
-        "Bills at Lambeau Sunday night, BUF -2.5, total 50.5, kickoff Mon, 14 Dec, 9:20 am Perth. Buffalo is 10-2 but just lost 26-24 at New England in Week 13.",
-        "Minnesota already banked Week 14, a 10-9 win at New England on Thursday. Vikings now 10-3, Patriots 7-6. Kirk Cousins went 24/38 for 266 and two picks.",
-        "Browns host Atlanta at Mon, 14 Dec, 2:00 am Perth, CLE -3, total 35.5 in the rain. Cleveland is 7-5 and a win keeps them inside the North picture.",
-        "San Francisco is 11-1 after 33-23 at the Giants and gets the Rams at Levi's, SF -5.5, total 46.5, Mon, 14 Dec, 5:25 am Perth.",
-        "Headline from ESPN: Tyreek Hill suspended for the remainder of the 2026 season."
+        "San Francisco is 11-1 after 33-23 at the Giants, Purdy 25/34 for 308 and 4 TD. The Rams visit Sunday with SF -5.5.",
+        "Buffalo fell 26-24 at New England and now goes to Lambeau as a 2.5-point favorite, total 50.5, kickoff Mon, 14 Dec, 9:20 am Perth.",
+        "Pittsburgh, also 8-4, plays Monday night at Jacksonville as a 6.5-point dog with a 38.5 total. Tue, 15 Dec, 9:15 am Perth.",
+        "Minnesota ground out 10-9 at New England on Thursday to reach 10-3. Cousins 24/38, 266 yards, 2 INT.",
+        "Chicago is 10-2 and laying 15.5 at 1-11 Miami. Denver, 9-3 off a 41-10 win over the Dolphins, is only -3 at the Jets.",
+        "Baltimore is 4-8 on a seven-game slide and hosts Tampa Bay as a 2.5-point favorite."
       ]
     }
   },
-  "written_at": "2026-12-11T05:37:33.878Z",
+  "written_at": "2026-12-12T05:35:51.120Z",
   "last_error": null
 }

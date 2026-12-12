@@ -1,5 +1,5 @@
 {
-  "now_perth": "Fri, 11 Dec, 1:37 pm",
+  "now_perth": "Sat, 12 Dec, 1:35 pm",
   "bengals_next": {
     "id": "401873119",
     "week": 14,
@@ -9,12 +9,12 @@
     "clock": null,
     "weather": {
       "text": "Rain",
-      "tempF": 46,
-      "tempC": 8
+      "tempF": 48,
+      "tempC": 9
     },
     "moneyline": {
-      "away": "-147",
-      "home": "+124"
+      "away": "-145",
+      "home": "+122"
     },
     "detail": "12/13 - 1:00 PM EST",
     "final": false,
@@ -35,7 +35,7 @@
       "record": "9-3"
     },
     "line": "KC -2.5",
-    "overUnder": 47.5,
+    "overUnder": 48.5,
     "venue": "Paycor Stadium",
     "city": "Cincinnati",
     "tv": [
@@ -100,7 +100,7 @@
     ],
     "kickoff_perth": "Mon, 7 Dec, 2:00 am"
   },
-  "write_pregame": false,
+  "write_pregame": true,
   "write_postgame": false,
   "division": {
     "name": "AFC North",
@@ -285,6 +285,36 @@
   },
   "news_bengals": [
     {
+      "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
+      "summary": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
+      "published": "2026-12-11T21:34:16Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms"
+    },
+    {
+      "headline": "Week 14 betting preview: Analysis, best bets, TD predictions for Sunday",
+      "summary": "Our experts offer picks for Chiefs-Bengals and 49ers-Rams, and bet on a productive return for Brock Bowers.",
+      "published": "2026-12-11T19:10:24Z",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/50751813/week-14-nfl-odds-touchdown-props-best-bets-sunday-games"
+    },
+    {
+      "headline": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
+      "published": "2026-12-11T14:05:46Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals"
+    },
+    {
+      "headline": "NFL Week 14 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+      "summary": "Patrick Mahomes vs. Joe Burrow? Rams facing the 49ers? Bills visiting Green Bay? We have picks, predictions and more for 14 remaining NFL games this weekend.",
+      "published": "2026-12-11T15:22:07Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026"
+    },
+    {
+      "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 14",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 entering Week 14.",
+      "published": "2026-12-11T11:49:30Z",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
+    {
       "headline": "What are the longest field goals in NFL history?",
       "summary": "Timely field goals can change game trajectories in a dramatic fashion. Check out the longest field goals in NFL history now.",
       "published": "2026-12-11T04:21:55Z",
@@ -292,8 +322,8 @@
     },
     {
       "headline": "Mahomes and Burrow could take a back seat as the Chiefs-Bengals matchup turns gritty",
-      "summary": "— Patrick Mahomes and Joe Burrow are usually the focus any time the Kansas City Chiefs face the Cincinnati Bengals. But Sunday's matchup of 8-4 teams might come down to the defenses and the run games.",
-      "published": "2026-12-11T00:57:34Z",
+      "summary": "— Patrick Mahomes and Joe Burrow are usually the focus any time the Kansas City Chiefs face the Cincinnati Bengals. But Sunday's matchup might come down to the defenses and the run games.",
+      "published": "2026-12-11T05:25:33Z",
       "url": "http://www.espn.com/nfl/preview?gameId=401873119"
     },
     {
@@ -301,86 +331,56 @@
       "summary": "Ben Baby provides an injury update on Tee Higgins before Sunday's high-profile matchup vs. the Chiefs.",
       "published": "2026-12-11T00:03:33Z",
       "url": "https://www.espn.com/video/clip/_/id/50746398/tee-higgins-ready-go-bengals"
-    },
-    {
-      "headline": "NFL Week 14 arrivals: Patriots WR Mack Hollins pays homage to Patriots legend",
-      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 14.",
-      "published": "2026-12-11T00:23:45Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion"
-    },
-    {
-      "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
-      "published": "2026-12-10T23:04:48Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms"
-    },
-    {
-      "headline": "With hamstring 'great,' Bengals' Tee Higgins expecting to return vs. Chiefs",
-      "summary": "The Bengals likely will have star receiver Tee Higgins for Sunday's showdown against the Chiefs.",
-      "published": "2026-12-10T23:27:45Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50745437/bengals-tee-higgins-hamstring-expects-face-chiefs"
-    },
-    {
-      "headline": "Why Stephen A. still trusts the Bengals to win AFC North",
-      "summary": "Why Stephen A. still trusts the Bengals to win AFC North",
-      "published": "2026-12-10T15:59:00Z",
-      "url": "https://www.espn.com/video/clip/_/id/50742302/why-stephen-trusts-bengals-win-afc-north"
-    },
-    {
-      "headline": "2027 NFL offseason: Early roster needs for all 32 teams for free agency, draft",
-      "summary": "Edge rusher for the Titans? Line help for the Rams? DBs for the Steelers? We have offseason needs, free agents to watch and early draft targets for every team.",
-      "published": "2026-12-10T17:14:49Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50726494/2027-nfl-offseason-needs-free-agency-draft-prospects"
     }
   ],
   "news_opponent": [
     {
-      "headline": "What are the longest field goals in NFL history?",
-      "summary": "Timely field goals can change game trajectories in a dramatic fashion. Check out the longest field goals in NFL history now.",
-      "published": "2026-12-11T04:21:55Z",
-      "url": "https://www.espn.com/nfl/story/_/id/40994229/what-longest-field-goals-nfl-history"
-    },
-    {
-      "headline": "Mahomes and Burrow could take a back seat as the Chiefs-Bengals matchup turns gritty",
-      "summary": "— Patrick Mahomes and Joe Burrow are usually the focus any time the Kansas City Chiefs face the Cincinnati Bengals. But Sunday's matchup of 8-4 teams might come down to the defenses and the run games.",
-      "published": "2026-12-11T00:57:34Z",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873119"
-    },
-    {
-      "headline": "NFL Week 14 arrivals: Patriots WR Mack Hollins pays homage to Patriots legend",
-      "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 14.",
-      "published": "2026-12-11T00:23:45Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion"
-    },
-    {
       "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
       "summary": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
-      "published": "2026-12-10T23:04:48Z",
+      "published": "2026-12-11T21:34:16Z",
       "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms"
     },
     {
-      "headline": "How Kansas City Chiefs QB Patrick Mahomes became the NFL's toughest to sack",
-      "summary": "Mahomes has been pressured on 35% of his dropbacks this season, yet has been sacked a league-low 14 times.",
-      "published": "2026-12-10T20:34:51Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50744032/chiefs-qb-patrick-mahomes-sacks-pressure-legs-injury"
+      "headline": "Rashee Rice: 'Won't be able to afford' to pay debts from lawsuits",
+      "summary": "Chiefs wide receiver Rashee Rice spoke in a hearing about his filing for bankruptcy. He claimed in November that he had more than $3.45 million in debts.",
+      "published": "2026-12-11T21:00:18Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing"
     },
     {
-      "headline": "Wetzel: Why the NFL's patience with Tyreek Hill may finally be up",
-      "summary": "For 10 years, Hill's ability meant more to NFL teams than his inability to stay out of trouble. That may have changed.",
-      "published": "2026-12-10T18:50:20Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50743161/tyreek-hill-chiefs-dolphins-nfl-suspension"
+      "headline": "Week 14 betting preview: Analysis, best bets, TD predictions for Sunday",
+      "summary": "Our experts offer picks for Chiefs-Bengals and 49ers-Rams, and bet on a productive return for Brock Bowers.",
+      "published": "2026-12-11T19:10:24Z",
+      "url": "https://www.espn.com/fantasy/football/story/_/id/50751813/week-14-nfl-odds-touchdown-props-best-bets-sunday-games"
     },
     {
-      "headline": "2027 NFL offseason: Early roster needs for all 32 teams for free agency, draft",
-      "summary": "Edge rusher for the Titans? Line help for the Rams? DBs for the Steelers? We have offseason needs, free agents to watch and early draft targets for every team.",
-      "published": "2026-12-10T17:14:49Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50726494/2027-nfl-offseason-needs-free-agency-draft-prospects"
+      "headline": "Chiefs' young corners face major test against Bengals' star receivers",
+      "summary": "Nate Taylor breaks down how Kansas City's young cornerbacks will match up against the Bengals' receiving core.",
+      "published": "2026-12-11T21:50:55Z",
+      "url": "https://www.espn.com/video/clip/_/id/50751970/chiefs-young-corners-face-major-test-bengals-star-receivers"
     },
     {
-      "headline": "Tyreek Hill suspended for remainder of 2026 season",
-      "summary": "Ian Rapaport explains why Tyreek Hill is suspended for the rest of the 2026 season.",
-      "published": "2026-12-09T21:47:10Z",
-      "url": "https://www.espn.com/video/clip/_/id/50734998/tyreek-hill-suspended-remainder-2026-season"
+      "headline": "NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 14.",
+      "published": "2026-12-11T14:05:46Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals"
+    },
+    {
+      "headline": "NFL Week 14 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+      "summary": "Patrick Mahomes vs. Joe Burrow? Rams facing the 49ers? Bills visiting Green Bay? We have picks, predictions and more for 14 remaining NFL games this weekend.",
+      "published": "2026-12-11T15:22:07Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026"
+    },
+    {
+      "headline": "Predicting 10 key races in the final month of NFL season: NFC North, DPOY, more",
+      "summary": "Who will win the NFC North? Which team will have the No. 1 pick? Can Jeffery Simmons win DPOY? And will Jaxon Smith-Njigba break the receiving record?",
+      "published": "2026-12-12T00:08:56Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50742950/2026-nfl-season-races-divisions-stats-playoff-seeding"
+    },
+    {
+      "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 14",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 entering Week 14.",
+      "published": "2026-12-11T11:49:30Z",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
     }
   ],
   "league_week": 14,
@@ -1178,8 +1178,8 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Rain",
-        "tempF": 48,
+        "text": "Cloudy",
+        "tempF": 49,
         "tempC": 9
       },
       "moneyline": {
@@ -1222,13 +1222,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly cloudy",
-        "tempF": 46,
+        "text": "Cloudy",
+        "tempF": 47,
         "tempC": 8
       },
       "moneyline": {
-        "away": "+431",
-        "home": "-575"
+        "away": "+456",
+        "home": "-620"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1248,7 +1248,7 @@
         "winner": null,
         "record": "2-10"
       },
-      "line": "DET -9.5",
+      "line": "DET -10",
       "overUnder": 53.5,
       "venue": "Ford Field",
       "city": "Detroit",
@@ -1267,12 +1267,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 81,
-        "tempC": 27
+        "tempF": 82,
+        "tempC": 28
       },
       "moneyline": {
-        "away": "-1260",
-        "home": "+780"
+        "away": "-1580",
+        "home": "+890"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1311,12 +1311,12 @@
       "clock": null,
       "weather": {
         "text": "Sunny",
-        "tempF": 54,
-        "tempC": 12
+        "tempF": 55,
+        "tempC": 13
       },
       "moneyline": {
-        "away": "-156",
-        "home": "+131"
+        "away": "-158",
+        "home": "+133"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1354,13 +1354,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Partly sunny",
-        "tempF": 54,
-        "tempC": 12
+        "text": "Mostly sunny",
+        "tempF": 55,
+        "tempC": 13
       },
       "moneyline": {
-        "away": "+133",
-        "home": "-158"
+        "away": "+128",
+        "home": "-151"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1399,12 +1399,12 @@
       "clock": null,
       "weather": {
         "text": "Partly sunny",
-        "tempF": 55,
-        "tempC": 13
+        "tempF": 54,
+        "tempC": 12
       },
       "moneyline": {
-        "away": "-157",
-        "home": "+133"
+        "away": "-160",
+        "home": "+135"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1425,7 +1425,7 @@
         "record": "5-7"
       },
       "line": "HOU -3",
-      "overUnder": 44.5,
+      "overUnder": 45.5,
       "venue": "Northwest Stadium",
       "city": "Landover",
       "tv": [
@@ -1447,8 +1447,8 @@
         "tempC": 13
       },
       "moneyline": {
-        "away": "+210",
-        "home": "-255"
+        "away": "+204",
+        "home": "-246"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1491,8 +1491,8 @@
         "tempC": 12
       },
       "moneyline": {
-        "away": "+117",
-        "home": "-138"
+        "away": "+116",
+        "home": "-137"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1535,8 +1535,8 @@
         "tempC": 10
       },
       "moneyline": {
-        "away": "+145",
-        "home": "-172"
+        "away": "+144",
+        "home": "-170"
       },
       "detail": "12/13 - 4:05 PM EST",
       "final": false,
@@ -1575,12 +1575,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly sunny",
-        "tempF": 56,
-        "tempC": 13
+        "tempF": 57,
+        "tempC": 14
       },
       "moneyline": {
-        "away": "+220",
-        "home": "-267"
+        "away": "+218",
+        "home": "-265"
       },
       "detail": "12/13 - 4:25 PM EST",
       "final": false,
@@ -1619,12 +1619,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 45,
-        "tempC": 7
+        "tempF": 47,
+        "tempC": 8
       },
       "moneyline": {
-        "away": "+328",
-        "home": "-417"
+        "away": "+357",
+        "home": "-459"
       },
       "detail": "12/13 - 4:25 PM EST",
       "final": false,
@@ -1644,7 +1644,7 @@
         "winner": null,
         "record": "7-4-1"
       },
-      "line": "SEA -8.5",
+      "line": "SEA -9.5",
       "overUnder": 39.5,
       "venue": "Lumen Field",
       "city": "Seattle",
@@ -1662,9 +1662,9 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 32,
-        "tempC": 0
+        "text": "Partly cloudy",
+        "tempF": 30,
+        "tempC": -1
       },
       "moneyline": {
         "away": "-144",
@@ -1706,13 +1706,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
-        "tempF": 72,
-        "tempC": 22
+        "text": "Thunderstorms",
+        "tempF": 68,
+        "tempC": 20
       },
       "moneyline": {
-        "away": "+248",
-        "home": "-305"
+        "away": "+240",
+        "home": "-294"
       },
       "detail": "12/14 - 8:15 PM EST",
       "final": false,
