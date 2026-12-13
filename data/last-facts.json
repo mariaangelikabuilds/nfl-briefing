@@ -1,5 +1,5 @@
 {
-  "now_perth": "Sat, 12 Dec, 1:35 pm",
+  "now_perth": "Sun, 13 Dec, 12:09 pm",
   "bengals_next": {
     "id": "401873119",
     "week": 14,
@@ -9,11 +9,11 @@
     "clock": null,
     "weather": {
       "text": "Rain",
-      "tempF": 48,
+      "tempF": 49,
       "tempC": 9
     },
     "moneyline": {
-      "away": "-145",
+      "away": "-144",
       "home": "+122"
     },
     "detail": "12/13 - 1:00 PM EST",
@@ -100,7 +100,7 @@
     ],
     "kickoff_perth": "Mon, 7 Dec, 2:00 am"
   },
-  "write_pregame": true,
+  "write_pregame": false,
   "write_postgame": false,
   "division": {
     "name": "AFC North",
@@ -287,13 +287,25 @@
     {
       "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
       "summary": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
-      "published": "2026-12-11T21:34:16Z",
+      "published": "2026-12-12T20:47:26Z",
       "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms"
+    },
+    {
+      "headline": "ESPN survey: How fans handle multiple Super Bowl losses through heartbreak, humor",
+      "summary": "Fans of the Falcons, Vikings, Bills, Bengals and Panthers share their hard-luck tales of championship disappointment.",
+      "published": "2026-12-12T12:49:04Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50744251/super-bowl-losses-vikings-bengals-bills-falcons-panthers"
+    },
+    {
+      "headline": "How fans handle Super Bowl losses",
+      "summary": "Here's how fans from the Bengals, Vikings, Panthers, Bills and Falcons handle rooting for a franchise without a Super Bowl win.",
+      "published": "2026-12-12T11:52:10Z",
+      "url": "https://www.espn.com/video/clip/_/id/50753798/how-fans-handle-super-bowl-losses"
     },
     {
       "headline": "Week 14 betting preview: Analysis, best bets, TD predictions for Sunday",
       "summary": "Our experts offer picks for Chiefs-Bengals and 49ers-Rams, and bet on a productive return for Brock Bowers.",
-      "published": "2026-12-11T19:10:24Z",
+      "published": "2026-12-12T22:44:03Z",
       "url": "https://www.espn.com/fantasy/football/story/_/id/50751813/week-14-nfl-odds-touchdown-props-best-bets-sunday-games"
     },
     {
@@ -319,26 +331,26 @@
       "summary": "Timely field goals can change game trajectories in a dramatic fashion. Check out the longest field goals in NFL history now.",
       "published": "2026-12-11T04:21:55Z",
       "url": "https://www.espn.com/nfl/story/_/id/40994229/what-longest-field-goals-nfl-history"
-    },
-    {
-      "headline": "Mahomes and Burrow could take a back seat as the Chiefs-Bengals matchup turns gritty",
-      "summary": "— Patrick Mahomes and Joe Burrow are usually the focus any time the Kansas City Chiefs face the Cincinnati Bengals. But Sunday's matchup might come down to the defenses and the run games.",
-      "published": "2026-12-11T05:25:33Z",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873119"
-    },
-    {
-      "headline": "Tee Higgins ready to go for Bengals",
-      "summary": "Ben Baby provides an injury update on Tee Higgins before Sunday's high-profile matchup vs. the Chiefs.",
-      "published": "2026-12-11T00:03:33Z",
-      "url": "https://www.espn.com/video/clip/_/id/50746398/tee-higgins-ready-go-bengals"
     }
   ],
   "news_opponent": [
     {
       "headline": "NFL Week 14 uniforms: Packers throw it back to 1923, 49ers rock 'Rivalries'",
       "summary": "Here's a look at what each NFL team is wearing in Week 14, led by a throwback look from the Green Bay Packers.",
-      "published": "2026-12-11T21:34:16Z",
+      "published": "2026-12-12T20:47:26Z",
       "url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms"
+    },
+    {
+      "headline": "NFL Week 14 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+      "summary": "Packers upset win over the Bills? Rushing touchdown for Anthony Richardson? 100 receiving yards for Josh Downs? Let's predict 15 things.",
+      "published": "2026-12-12T11:40:38Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026"
+    },
+    {
+      "headline": "How Chiefs defense has overtaken Vikings Seahawks as NFL's best",
+      "summary": "Kansas City entered Week 14 with the league's best defense in several categories.",
+      "published": "2026-12-12T11:41:59Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50745197/chiefs-defense-nfl-best-vikings-seahawks"
     },
     {
       "headline": "Rashee Rice: 'Won't be able to afford' to pay debts from lawsuits",
@@ -349,7 +361,7 @@
     {
       "headline": "Week 14 betting preview: Analysis, best bets, TD predictions for Sunday",
       "summary": "Our experts offer picks for Chiefs-Bengals and 49ers-Rams, and bet on a productive return for Brock Bowers.",
-      "published": "2026-12-11T19:10:24Z",
+      "published": "2026-12-12T22:44:03Z",
       "url": "https://www.espn.com/fantasy/football/story/_/id/50751813/week-14-nfl-odds-touchdown-props-best-bets-sunday-games"
     },
     {
@@ -369,18 +381,6 @@
       "summary": "Patrick Mahomes vs. Joe Burrow? Rams facing the 49ers? Bills visiting Green Bay? We have picks, predictions and more for 14 remaining NFL games this weekend.",
       "published": "2026-12-11T15:22:07Z",
       "url": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026"
-    },
-    {
-      "headline": "Predicting 10 key races in the final month of NFL season: NFC North, DPOY, more",
-      "summary": "Who will win the NFC North? Which team will have the No. 1 pick? Can Jeffery Simmons win DPOY? And will Jaxon Smith-Njigba break the receiving record?",
-      "published": "2026-12-12T00:08:56Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50742950/2026-nfl-season-races-divisions-stats-playoff-seeding"
-    },
-    {
-      "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 14",
-      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 entering Week 14.",
-      "published": "2026-12-11T11:49:30Z",
-      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
     }
   ],
   "league_week": 14,
@@ -1179,12 +1179,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 49,
+        "tempF": 48,
         "tempC": 9
       },
       "moneyline": {
-        "away": "+146",
-        "home": "-173"
+        "away": "+145",
+        "home": "-172"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1205,7 +1205,7 @@
         "record": "3-9"
       },
       "line": "CLE -3",
-      "overUnder": 35.5,
+      "overUnder": 36.5,
       "venue": "Huntington Bank Field",
       "city": "Cleveland",
       "tv": [
@@ -1222,13 +1222,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
-        "tempF": 47,
-        "tempC": 8
+        "text": "Mostly cloudy",
+        "tempF": 49,
+        "tempC": 9
       },
       "moneyline": {
-        "away": "+456",
-        "home": "-620"
+        "away": "+433",
+        "home": "-579"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1248,7 +1248,7 @@
         "winner": null,
         "record": "2-10"
       },
-      "line": "DET -10",
+      "line": "DET -9.5",
       "overUnder": 53.5,
       "venue": "Ford Field",
       "city": "Detroit",
@@ -1267,12 +1267,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 82,
-        "tempC": 28
+        "tempF": 81,
+        "tempC": 27
       },
       "moneyline": {
-        "away": "-1580",
-        "home": "+890"
+        "away": "-1780",
+        "home": "+950"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1292,8 +1292,8 @@
         "winner": null,
         "record": "10-2"
       },
-      "line": "CHI -15.5",
-      "overUnder": 40.5,
+      "line": "CHI -16.5",
+      "overUnder": 39.5,
       "venue": "Hard Rock Stadium",
       "city": "Miami Gardens",
       "tv": [
@@ -1310,13 +1310,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Sunny",
+        "text": "Mostly sunny",
         "tempF": 55,
         "tempC": 13
       },
       "moneyline": {
-        "away": "-158",
-        "home": "+133"
+        "away": "-156",
+        "home": "+132"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1355,12 +1355,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly sunny",
-        "tempF": 55,
-        "tempC": 13
+        "tempF": 54,
+        "tempC": 12
       },
       "moneyline": {
-        "away": "+128",
-        "home": "-151"
+        "away": "+127",
+        "home": "-150"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1399,12 +1399,12 @@
       "clock": null,
       "weather": {
         "text": "Partly sunny",
-        "tempF": 54,
-        "tempC": 12
+        "tempF": 55,
+        "tempC": 13
       },
       "moneyline": {
-        "away": "-160",
-        "home": "+135"
+        "away": "-155",
+        "home": "+131"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1443,12 +1443,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 55,
+        "tempF": 56,
         "tempC": 13
       },
       "moneyline": {
-        "away": "+204",
-        "home": "-246"
+        "away": "+212",
+        "home": "-257"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1487,12 +1487,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly sunny",
-        "tempF": 53,
-        "tempC": 12
+        "tempF": 55,
+        "tempC": 13
       },
       "moneyline": {
-        "away": "+116",
-        "home": "-137"
+        "away": "+112",
+        "home": "-132"
       },
       "detail": "12/13 - 1:00 PM EST",
       "final": false,
@@ -1531,12 +1531,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly sunny",
-        "tempF": 50,
-        "tempC": 10
+        "tempF": 49,
+        "tempC": 9
       },
       "moneyline": {
-        "away": "+144",
-        "home": "-170"
+        "away": "+149",
+        "home": "-177"
       },
       "detail": "12/13 - 4:05 PM EST",
       "final": false,
@@ -1579,8 +1579,8 @@
         "tempC": 14
       },
       "moneyline": {
-        "away": "+218",
-        "home": "-265"
+        "away": "+206",
+        "home": "-250"
       },
       "detail": "12/13 - 4:25 PM EST",
       "final": false,
@@ -1623,8 +1623,8 @@
         "tempC": 8
       },
       "moneyline": {
-        "away": "+357",
-        "home": "-459"
+        "away": "+361",
+        "home": "-466"
       },
       "detail": "12/13 - 4:25 PM EST",
       "final": false,
@@ -1663,11 +1663,11 @@
       "clock": null,
       "weather": {
         "text": "Partly cloudy",
-        "tempF": 30,
-        "tempC": -1
+        "tempF": 28,
+        "tempC": -2
       },
       "moneyline": {
-        "away": "-144",
+        "away": "-145",
         "home": "+122"
       },
       "detail": "12/13 - 8:20 PM EST",
@@ -1706,13 +1706,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Thunderstorms",
+        "text": "Cloudy",
         "tempF": 68,
         "tempC": 20
       },
       "moneyline": {
-        "away": "+240",
-        "home": "-294"
+        "away": "+246",
+        "home": "-302"
       },
       "detail": "12/14 - 8:15 PM EST",
       "final": false,
@@ -1733,7 +1733,7 @@
         "record": "8-4"
       },
       "line": "JAX -6.5",
-      "overUnder": 38.5,
+      "overUnder": 37.5,
       "venue": "EverBank Stadium",
       "city": "Jacksonville",
       "tv": [
