@@ -193,46 +193,45 @@
     "401873106",
     "401873107",
     "401873108",
-    "401873109"
+    "401873109",
+    "401873110",
+    "401873111",
+    "401873112",
+    "401873113",
+    "401873114",
+    "401873115",
+    "401873116",
+    "401873117",
+    "401873118",
+    "401873119",
+    "401873120",
+    "401873121"
   ],
   "briefing": {
+    "pregame": null,
+    "pregame_for": "401873129",
+    "postgame": {
+      "what_decided_it": "Cincinnati won the margins. Mahomes threw two picks, Kansas City lost a fumble, and the Bengals added a defensive touchdown. 34:32 of possession and 130 rushing yards did the rest in a 30-20 win.",
+      "standouts": [
+        ": Chase Brown, 17 carries, 80 yards, 1 TD, plus Joe Burrow's 6 carries for 20 and a rushing score.",
+        ": Burrow 20/31, 217 yards, no touchdowns, no picks. Clean, not spectacular, and enough.",
+        ": Ja'Marr Chase 7 rec, 80 yards. Travis Kelce went for 7 rec, 100 yards and a TD the other way."
+      ],
+      "division_meaning": "Bengals are 9-4 and alone on top of the AFC North at +86. Pittsburgh sits 8-4 with Jacksonville next, Cleveland 8-5 after beating Atlanta 27-13, Baltimore 4-9 on an eight-game slide.",
+      "the_take": "Burrow called the contender talk hyperbole, and the box score backs him. Cincinnati out-gained KC by just 11 yards, 330 to 319. This was a turnover win, not a takeover."
+    },
+    "postgame_for": "401873119",
     "league": {
       "lines": [
-        "San Francisco is 11-1 after 33-23 at the Giants, Purdy 25/34 for 308 and 4 TD. The Rams visit Sunday with SF -5.5.",
-        "Buffalo fell 26-24 at New England and now goes to Lambeau as a 2.5-point favorite, total 50.5, kickoff Mon, 14 Dec, 9:20 am Perth.",
-        "Pittsburgh, also 8-4, plays Monday night at Jacksonville as a 6.5-point dog with a 38.5 total. Tue, 15 Dec, 9:15 am Perth.",
-        "Minnesota ground out 10-9 at New England on Thursday to reach 10-3. Cousins 24/38, 266 yards, 2 INT.",
-        "Chicago is 10-2 and laying 15.5 at 1-11 Miami. Denver, 9-3 off a 41-10 win over the Dolphins, is only -3 at the Jets.",
-        "Baltimore is 4-8 on a seven-game slide and hosts Tampa Bay as a 2.5-point favorite."
+        "Pittsburgh at Jacksonville, Tue 9:15 am Perth, JAX -6.5 with a 37.5 total. Both 8-4, and the AFC North race runs through it.",
+        "San Francisco is 12-1 after handling the Rams 27-12. Chicago 11-2 won 29-23 at Miami and visits Buffalo in Week 15, BUF -2.5.",
+        "Baltimore lost 33-32 at home to Tampa Bay, Baker Mayfield 35/47 for 306 and 4 TDs. The Ravens are 4-9 and head to Pittsburgh, PIT -3.",
+        "Sam Darnold went 14/18, 234 yards, 5 TDs as Seattle beat the Giants 38-10. Jaxon Smith-Njigba had 7 rec, 171 yards, 3 TDs.",
+        "Philadelphia was shut out 27-0 by Indianapolis, Anthony Richardson Sr. 19/31, 210 yards, 3 TDs. The Eagles fall to 4-9.",
+        "Detroit and Minnesota are both 10-3 and meet Monday 9:20 am Perth, MIN -3, total 46.5."
       ]
-    },
-    "pregame": {
-      "matchup_read": "Chiefs at Paycor, KC -2.5 with a 48.5 total and rain forecast, 48F. Cincy is 8-4 at home, Kansas City 9-3. Moneyline has it near a coin flip at -145 KC, +122 Cincinnati. Kickoff Mon, 14 Dec, 2:00 am Perth on Fox.",
-      "storylines": [
-        "Ben Baby reported Tee Higgins is ready to go, per the ESPN headline. That matters against a Chiefs secondary ESPN framed as young corners facing a major test.",
-        "An ESPN preview headline suggests Mahomes and Burrow may take a back seat, with the game turning on defenses and run games.",
-        "Cincinnati is on L1 after losing 27-10 in Cleveland. Pittsburgh is also 8-4 and riding W2, so the division lead swings on this one."
-      ],
-      "watch_for": [
-        "Third down. The Bengals went 3-13 at Cleveland and still only trailed by a score at points. Rain will not help that.",
-        "The run game both ways. Cincinnati managed 61 yards on 17 carries last week while Cleveland piled up 170 on 31.",
-        "Penalties. Nine for 83 yards in Cleveland is how you lose a tight one against Kansas City."
-      ],
-      "the_call": "Bengals win outright as home dogs at +122. Chase went 12 for 172 in a loss, Higgins is back, and if KC's corners are the soft spot, 48.5 is beatable even in rain."
-    },
-    "pregame_for": "401873119",
-    "postgame": {
-      "what_decided_it": "Cleveland ran it and Cincinnati could not. Browns 170 rushing yards at 5.5 a carry, Bengals 61 on 17 attempts. Burrow was sacked 5 times for 32 yards and Cincinnati went 3-13 on third down.",
-      "standouts": [
-        "Ja'Marr Chase: 12 rec, 172 yds, no touchdown. He was the offense and it still produced 10 points.",
-        "Joe Burrow: 24/46, 306 yds, 0 TD, 1 INT. Volume without points, and 1-2 in the red zone did not help.",
-        "Shedeur Sanders: 14/21, 209 yds, 2 TD, plus 11 carries for 75 yards on the ground."
-      ],
-      "division_meaning": "Pittsburgh beat Houston 13-10 to move to 8-4 and take the lead on the Bengals at 8-4 with an L1 streak. Cleveland is 7-5. Baltimore is 4-8 on a seven game slide.",
-      "the_take": "Cincinnati still owns the best point differential in the division at +76, which tells you this is a run game and protection problem, not a talent problem. Chase Brown had 4 carries. Fix that first."
-    },
-    "postgame_for": "401873097"
+    }
   },
-  "written_at": "2026-12-12T05:35:51.120Z",
+  "written_at": "2026-12-14T03:35:00.540Z",
   "last_error": null
 }
