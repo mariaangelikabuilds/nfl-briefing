@@ -205,7 +205,9 @@
     "401873118",
     "401873119",
     "401873120",
-    "401873121"
+    "401873121",
+    "401873122",
+    "401873123"
   ],
   "briefing": {
     "pregame": null,
@@ -223,15 +225,15 @@
     "postgame_for": "401873119",
     "league": {
       "lines": [
-        "Pittsburgh at Jacksonville, Tue 9:15 am Perth, JAX -6.5 with a 37.5 total. Both 8-4, and the AFC North race runs through it.",
-        "San Francisco is 12-1 after handling the Rams 27-12. Chicago 11-2 won 29-23 at Miami and visits Buffalo in Week 15, BUF -2.5.",
-        "Baltimore lost 33-32 at home to Tampa Bay, Baker Mayfield 35/47 for 306 and 4 TDs. The Ravens are 4-9 and head to Pittsburgh, PIT -3.",
-        "Sam Darnold went 14/18, 234 yards, 5 TDs as Seattle beat the Giants 38-10. Jaxon Smith-Njigba had 7 rec, 171 yards, 3 TDs.",
-        "Philadelphia was shut out 27-0 by Indianapolis, Anthony Richardson Sr. 19/31, 210 yards, 3 TDs. The Eagles fall to 4-9.",
-        "Detroit and Minnesota are both 10-3 and meet Monday 9:20 am Perth, MIN -3, total 46.5."
+        " Bills vs Bears in Orchard Park is the week's headliner, two 11-2 teams, BUF -2.5 and a total of 56.5, Sun 20 Dec 9:20am Perth.",
+        "Lions at Vikings closes Sunday night with the NFC North on the line, both 10-3, MIN -3.5, total 45.5, Mon 21 Dec 9:20am Perth.",
+        "Jaguars went to 9-4 by burying Pittsburgh 27-9. Next up they are at Houston as slight dogs, HOU -1.5, total 45.5.",
+        "Steelers host the 4-9 Ravens at PIT -2.5 with a 38.5 total. Browns, 8-5 and on a W2, are at the Giants as 2.5-point dogs.",
+        "San Francisco is 12-1 after beating the Rams 27-12 and opens Week 15 at the 2-11 Chargers, SF -11.5, Fri 18 Dec 9:15am Perth.",
+        "Headline from ESPN betting: the Bills took control of the AFC odds board after the Chiefs-Bengals game."
       ]
     }
   },
-  "written_at": "2026-12-14T03:35:00.540Z",
+  "written_at": "2026-12-15T09:52:28.878Z",
   "last_error": null
 }
