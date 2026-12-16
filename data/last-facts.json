@@ -1,5 +1,5 @@
 {
-  "now_perth": "Tue, 15 Dec, 5:52 pm",
+  "now_perth": "Wed, 16 Dec, 1:45 pm",
   "bengals_next": {
     "id": "401873129",
     "week": 15,
@@ -8,13 +8,13 @@
     "state": "pre",
     "clock": null,
     "weather": {
-      "text": "Intermittent clouds",
-      "tempF": 49,
-      "tempC": 9
+      "text": "Sunny",
+      "tempF": 52,
+      "tempC": 11
     },
     "moneyline": {
-      "away": "-204",
-      "home": "+170"
+      "away": "-196",
+      "home": "+164"
     },
     "detail": "12/20 - 1:00 PM EST",
     "final": false,
@@ -281,56 +281,92 @@
   },
   "news_bengals": [
     {
+      "headline": "How Creed is taking over the Cincinnati Bengals' locker room",
+      "summary": "Before and after Cincinnati's big Week 14 win over Kansas City, hit songs from the band who rose to prominence in the mid 2000s served as the Bengals' soundtrack.",
+      "published": "2026-12-15T22:57:03Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50792345/cincinnati-bengals-creed-locker-room-anthem"
+    },
+    {
+      "headline": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
+      "summary": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
+      "published": "2026-12-15T21:51:15Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs"
+    },
+    {
+      "headline": "Two Chilean men plead guilty to burglary of Burrow, Morant homes",
+      "summary": "Two Chilean men have pleaded guilty to the 2024 home burglaries of Bengals QB Joe Burrow and ex-Grizzlies guard Ja Morant.",
+      "published": "2026-12-15T22:15:07Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50791619/two-chilean-men-plead-guilty-burglary-burrow-morant-homes"
+    },
+    {
+      "headline": "Who's catching 'em all? A look at the Pokémon craze that's taking over the NFL",
+      "summary": "A dozen NFL players share how they've turned a hobby into a passion and, in some cases, a money-making obsession.",
+      "published": "2026-12-15T11:33:55Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50781944/nfl-pokemon-trading-cards-collections-charizard-pikachu"
+    },
+    {
+      "headline": "NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking stats",
+      "summary": "How does every NFL team stack up heading into Week 15? We made our 1-32 list and picked the most surprising statistical rankings for each squad.",
+      "published": "2026-12-15T16:43:24Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
+    },
+    {
+      "headline": "He's not WR1, but Bengals star Tee Higgins is a vital X factor",
+      "summary": "Higgins made a catch Sunday that few others can pull off, enhancing his reputation for coming up big in big moments.",
+      "published": "2026-12-15T13:25:44Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50783312/bengals-tee-higgins-passing-offense"
+    },
+    {
+      "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 14",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 ahead of Week 15.",
+      "published": "2026-12-15T12:00:48Z",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
+    {
       "headline": "NFL Week 14 arrivals: Jalen Ramsey arrives to Steelers-Jaguars in style",
       "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 14.",
       "published": "2026-12-14T23:55:38Z",
       "url": "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion"
-    },
-    {
-      "headline": "Countdown to Super Bowl LXI: Top-10 lists, projections, rankings, more coverage",
-      "summary": "The Super Bowl will air on ESPN on Feb. 14, 2027. We have all-time lists, predictions and unforgettable moments.",
-      "published": "2026-12-14T20:06:50Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50119009/super-bowl-2027-lxi-countdown-top-10-lists-rankings"
-    },
-    {
-      "headline": "Betting buzz: Bills take control of the AFC odds board after Chiefs-Bengals battle",
-      "summary": "As the rest of the AFC waits to see how Steelers-Jaguars impacts the playoffs, the Bills solidified their status.",
-      "published": "2026-12-14T18:27:26Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/49466506/nfl-betting-buzz-odds-updates-line-moves-spreads"
-    },
-    {
-      "headline": "How active NFL players continue to redefine all-time sack list",
-      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
-      "published": "2026-12-14T16:03:50Z",
-      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald"
-    },
-    {
-      "headline": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
-      "published": "2026-12-14T18:40:01Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"
-    },
-    {
-      "headline": "Domonique Foxworth upset with officiating in Bengals-Chiefs",
-      "summary": "Domonique Foxworth upset with officiating in Bengals-Chiefs",
-      "published": "2026-12-14T14:12:24Z",
-      "url": "https://www.espn.com/video/clip/_/id/50779921/domonique-foxworth-upset-officiating-bengals-chiefs"
-    },
-    {
-      "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 14",
-      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 14.",
-      "published": "2026-12-14T11:00:07Z",
-      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
-    },
-    {
-      "headline": "NFL Week 14: Big takeaways, questions and fantasy spin from Sunday's games",
-      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 14.",
-      "published": "2026-12-14T13:28:06Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026"
     }
   ],
   "news_opponent": [
     {
+      "headline": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
+      "summary": "The 49ers are the only team that has clinched a playoff spot so far. Here's how seven more can get into the postseason in Week 15.",
+      "published": "2026-12-15T21:17:13Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15"
+    },
+    {
+      "headline": "JSN, Chuba Hubbard both record triple touchdowns in huge offensive week for NFL stars with Africa links",
+      "summary": "While there have been many notable performances by NFL stars of proud African heritage over decades in the league, week 14 saw two of the best in recent memory.",
+      "published": "2026-12-15T13:19:55Z",
+      "url": "https://www.espn.com/espn/story/_/id/50788882/jsn-chuba-hubbard-record-triple-touchdowns-huge-offensive-week-nfl-stars-africa-links"
+    },
+    {
+      "headline": "Seven things Solak thinks for NFL Week 15: Takes on Packers, Aaron Glenn, Chiefs",
+      "summary": "Let's kick off Week 15 with takes on the Packers' postseason chances, two coaches and a GM on the hot seat, and Chuba Hubbard's breakout.",
+      "published": "2026-12-15T15:49:28Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50783365/week-15-seven-things-solak-thinks-packers-jets-chiefs"
+    },
+    {
+      "headline": "Who's catching 'em all? A look at the Pokémon craze that's taking over the NFL",
+      "summary": "A dozen NFL players share how they've turned a hobby into a passion and, in some cases, a money-making obsession.",
+      "published": "2026-12-15T11:33:55Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50781944/nfl-pokemon-trading-cards-collections-charizard-pikachu"
+    },
+    {
+      "headline": "NFL Power Rankings: Stacking 32 teams for Week 15, plus most shocking stats",
+      "summary": "How does every NFL team stack up heading into Week 15? We made our 1-32 list and picked the most surprising statistical rankings for each squad.",
+      "published": "2026-12-15T16:43:24Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50783370/nfl-power-rankings-week-15-most-shocking-rankings-stats"
+    },
+    {
+      "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 14",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 ahead of Week 15.",
+      "published": "2026-12-15T12:00:48Z",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
+    {
       "headline": "NFL Week 14 arrivals: Jalen Ramsey arrives to Steelers-Jaguars in style",
       "summary": "Rounding up all top pregame and tunnel arrivals from around the league in Week 14.",
       "published": "2026-12-14T23:55:38Z",
@@ -341,42 +377,6 @@
       "summary": "The Super Bowl will air on ESPN on Feb. 14, 2027. We have all-time lists, predictions and unforgettable moments.",
       "published": "2026-12-14T20:06:50Z",
       "url": "https://www.espn.com/nfl/story/_/id/50119009/super-bowl-2027-lxi-countdown-top-10-lists-rankings"
-    },
-    {
-      "headline": "Panthers rule out top LB Devin Lloyd (groin) for Sunday's game vs. Bengals",
-      "summary": "The Panthers will be without top linebacker Devin Lloyd against MVP candidate quarterback Joe Burrow and the Bengals in Week 15.",
-      "published": "2026-12-14T19:36:52Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50782310/panthers-rule-top-lb-devin-lloyd-groin-sunday"
-    },
-    {
-      "headline": "How active NFL players continue to redefine all-time sack list",
-      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
-      "published": "2026-12-14T16:03:50Z",
-      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald"
-    },
-    {
-      "headline": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
-      "published": "2026-12-14T18:40:01Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"
-    },
-    {
-      "headline": "Early bets for Week 15: 2 'dogs, 2 favorites to take before the lines move",
-      "summary": "Lines move fast in the NFL.  We've got four picks we like right now in four matchups with playoff implications in Week 15.",
-      "published": "2026-12-14T18:40:02Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50780332/nfl-week-15-betting-odds-props-early-picks-predictions"
-    },
-    {
-      "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 14",
-      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 14.",
-      "published": "2026-12-14T11:00:07Z",
-      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
-    },
-    {
-      "headline": "NFL Week 14: Big takeaways, questions and fantasy spin from Sunday's games",
-      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each Sunday game. Here's what we learned from Week 14.",
-      "published": "2026-12-14T13:28:06Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026"
     }
   ],
   "league_week": 15,
@@ -1174,12 +1174,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly clear",
-        "tempF": 69,
-        "tempC": 21
+        "tempF": 68,
+        "tempC": 20
       },
       "moneyline": {
-        "away": "-700",
-        "home": "+502"
+        "away": "-650",
+        "home": "+472"
       },
       "detail": "12/17 - 8:15 PM EST",
       "final": false,
@@ -1199,8 +1199,8 @@
         "winner": null,
         "record": "12-1"
       },
-      "line": "SF -11.5",
-      "overUnder": 49.5,
+      "line": "SF -10.5",
+      "overUnder": 50.5,
       "venue": "SoFi Stadium",
       "city": "Inglewood",
       "tv": [
@@ -1217,13 +1217,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly cloudy",
-        "tempF": 39,
+        "text": "Partly cloudy",
+        "tempF": 40,
         "tempC": 4
       },
       "moneyline": {
-        "away": "-690",
-        "home": "+499"
+        "away": "-660",
+        "home": "+479"
       },
       "detail": "12/19 - 5:00 PM EST",
       "final": false,
@@ -1262,12 +1262,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 31,
-        "tempC": -1
+        "tempF": 33,
+        "tempC": 1
       },
       "moneyline": {
-        "away": "+125",
-        "home": "-148"
+        "away": "+130",
+        "home": "-154"
       },
       "detail": "12/19 - 8:20 PM EST",
       "final": false,
@@ -1287,7 +1287,7 @@
         "winner": null,
         "record": "11-2"
       },
-      "line": "BUF -2.5",
+      "line": "BUF -3",
       "overUnder": 56.5,
       "venue": "Highmark Stadium",
       "city": "Orchard Park",
@@ -1310,8 +1310,8 @@
         "tempC": 4
       },
       "moneyline": {
-        "away": "+650",
-        "home": "-980"
+        "away": "+620",
+        "home": "-930"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1332,7 +1332,7 @@
         "record": "1-12"
       },
       "line": "GB -13.5",
-      "overUnder": 43.5,
+      "overUnder": 42.5,
       "venue": "Lambeau Field",
       "city": "Green Bay",
       "tv": [
@@ -1350,12 +1350,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly sunny",
-        "tempF": 51,
-        "tempC": 11
+        "tempF": 54,
+        "tempC": 12
       },
       "moneyline": {
-        "away": "-107",
-        "home": "-111"
+        "away": "-104",
+        "home": "-113"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1376,7 +1376,7 @@
         "record": "4-9"
       },
       "line": "TEN -1.5",
-      "overUnder": 47.5,
+      "overUnder": 48.5,
       "venue": "Nissan Stadium",
       "city": "Nashville",
       "tv": [
@@ -1393,13 +1393,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly sunny",
-        "tempF": 44,
+        "text": "Intermittent clouds",
+        "tempF": 45,
         "tempC": 7
       },
       "moneyline": {
-        "away": "+121",
-        "home": "-143"
+        "away": "+127",
+        "home": "-151"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1419,8 +1419,8 @@
         "winner": null,
         "record": "8-5"
       },
-      "line": "NYG -2.5",
-      "overUnder": 39.5,
+      "line": "NYG -3",
+      "overUnder": 41.5,
       "venue": "MetLife Stadium",
       "city": "East Rutherford",
       "tv": [
@@ -1437,13 +1437,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 42,
+        "text": "Cloudy",
+        "tempF": 43,
         "tempC": 6
       },
       "moneyline": {
-        "away": "+121",
-        "home": "-143"
+        "away": "+116",
+        "home": "-137"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1482,12 +1482,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 62,
-        "tempC": 17
+        "tempF": 60,
+        "tempC": 16
       },
       "moneyline": {
-        "away": "+247",
-        "home": "-304"
+        "away": "+248",
+        "home": "-305"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1525,13 +1525,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly sunny",
+        "text": "Intermittent clouds",
         "tempF": 49,
         "tempC": 9
       },
       "moneyline": {
-        "away": "+206",
-        "home": "-250"
+        "away": "+196",
+        "home": "-237"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1569,13 +1569,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Sunny",
-        "tempF": 58,
-        "tempC": 14
+        "text": "Intermittent clouds",
+        "tempF": 65,
+        "tempC": 18
       },
       "moneyline": {
-        "away": "-101",
-        "home": "-117"
+        "away": "+152",
+        "home": "-181"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1595,8 +1595,8 @@
         "winner": null,
         "record": "9-4"
       },
-      "line": "HOU -1.5",
-      "overUnder": 45.5,
+      "line": "HOU -3.5",
+      "overUnder": 42.5,
       "venue": "Reliant Stadium",
       "city": "Houston",
       "tv": [
@@ -1614,12 +1614,12 @@
       "clock": null,
       "weather": {
         "text": "Sunny",
-        "tempF": 70,
+        "tempF": 69,
         "tempC": 21
       },
       "moneyline": {
-        "away": "-187",
-        "home": "+157"
+        "away": "-226",
+        "home": "+188"
       },
       "detail": "12/20 - 4:05 PM EST",
       "final": false,
@@ -1639,7 +1639,7 @@
         "winner": null,
         "record": "4-9"
       },
-      "line": "NYJ -3.5",
+      "line": "NYJ -4.5",
       "overUnder": 43.5,
       "venue": "State Farm Stadium",
       "city": "Glendale",
@@ -1657,13 +1657,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly sunny",
+        "text": "Partly sunny",
         "tempF": 61,
         "tempC": 16
       },
       "moneyline": {
-        "away": "-306",
-        "home": "+249"
+        "away": "-281",
+        "home": "+230"
       },
       "detail": "12/20 - 4:25 PM EST",
       "final": false,
@@ -1701,13 +1701,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly sunny",
-        "tempF": 73,
-        "tempC": 23
+        "text": "Sunny",
+        "tempF": 72,
+        "tempC": 22
       },
       "moneyline": {
-        "away": "+179",
-        "home": "-214"
+        "away": "+167",
+        "home": "-199"
       },
       "detail": "12/20 - 4:25 PM EST",
       "final": false,
@@ -1745,13 +1745,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 34,
-        "tempC": 1
+        "text": "Mostly cloudy",
+        "tempF": 35,
+        "tempC": 2
       },
       "moneyline": {
-        "away": "+166",
-        "home": "-199"
+        "away": "+179",
+        "home": "-215"
       },
       "detail": "12/20 - 8:20 PM EST",
       "final": false,
@@ -1771,7 +1771,7 @@
         "winner": null,
         "record": "10-3"
       },
-      "line": "MIN -3.5",
+      "line": "MIN -4.5",
       "overUnder": 45.5,
       "venue": "U.S. Bank Stadium",
       "city": "Minneapolis",
@@ -1789,13 +1789,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
-        "tempF": 51,
+        "text": "Intermittent clouds",
+        "tempF": 52,
         "tempC": 11
       },
       "moneyline": {
-        "away": "+450",
-        "home": "-610"
+        "away": "+447",
+        "home": "-600"
       },
       "detail": "12/21 - 8:15 PM EST",
       "final": false,

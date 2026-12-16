@@ -210,6 +210,16 @@
     "401873123"
   ],
   "briefing": {
+    "league": {
+      "lines": [
+        " Bills vs Bears in Orchard Park is the week's headliner, two 11-2 teams, BUF -2.5 and a total of 56.5, Sun 20 Dec 9:20am Perth.",
+        "Lions at Vikings closes Sunday night with the NFC North on the line, both 10-3, MIN -3.5, total 45.5, Mon 21 Dec 9:20am Perth.",
+        "Jaguars went to 9-4 by burying Pittsburgh 27-9. Next up they are at Houston as slight dogs, HOU -1.5, total 45.5.",
+        "Steelers host the 4-9 Ravens at PIT -2.5 with a 38.5 total. Browns, 8-5 and on a W2, are at the Giants as 2.5-point dogs.",
+        "San Francisco is 12-1 after beating the Rams 27-12 and opens Week 15 at the 2-11 Chargers, SF -11.5, Fri 18 Dec 9:15am Perth.",
+        "Headline from ESPN betting: the Bills took control of the AFC odds board after the Chiefs-Bengals game."
+      ]
+    },
     "pregame": null,
     "pregame_for": "401873129",
     "postgame": {
@@ -222,17 +232,7 @@
       "division_meaning": "Bengals are 9-4 and alone on top of the AFC North at +86. Pittsburgh sits 8-4 with Jacksonville next, Cleveland 8-5 after beating Atlanta 27-13, Baltimore 4-9 on an eight-game slide.",
       "the_take": "Burrow called the contender talk hyperbole, and the box score backs him. Cincinnati out-gained KC by just 11 yards, 330 to 319. This was a turnover win, not a takeover."
     },
-    "postgame_for": "401873119",
-    "league": {
-      "lines": [
-        " Bills vs Bears in Orchard Park is the week's headliner, two 11-2 teams, BUF -2.5 and a total of 56.5, Sun 20 Dec 9:20am Perth.",
-        "Lions at Vikings closes Sunday night with the NFC North on the line, both 10-3, MIN -3.5, total 45.5, Mon 21 Dec 9:20am Perth.",
-        "Jaguars went to 9-4 by burying Pittsburgh 27-9. Next up they are at Houston as slight dogs, HOU -1.5, total 45.5.",
-        "Steelers host the 4-9 Ravens at PIT -2.5 with a 38.5 total. Browns, 8-5 and on a W2, are at the Giants as 2.5-point dogs.",
-        "San Francisco is 12-1 after beating the Rams 27-12 and opens Week 15 at the 2-11 Chargers, SF -11.5, Fri 18 Dec 9:15am Perth.",
-        "Headline from ESPN betting: the Bills took control of the AFC odds board after the Chiefs-Bengals game."
-      ]
-    }
+    "postgame_for": "401873119"
   },
   "written_at": "2026-12-15T09:52:28.878Z",
   "last_error": null
