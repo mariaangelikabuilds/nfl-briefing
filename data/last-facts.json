@@ -1,5 +1,5 @@
 {
-  "now_perth": "Thu, 17 Dec, 4:55 am",
+  "now_perth": "Thu, 17 Dec, 1:21 pm",
   "bengals_next": {
     "id": "401873129",
     "week": 15,
@@ -13,8 +13,8 @@
       "tempC": 11
     },
     "moneyline": {
-      "away": "-198",
-      "home": "+166"
+      "away": "-194",
+      "home": "+162"
     },
     "detail": "12/20 - 1:00 PM EST",
     "final": false,
@@ -331,6 +331,12 @@
   ],
   "news_opponent": [
     {
+      "headline": "When will Jaycee Horn return to action?",
+      "summary": "Mike Kaye reports on Jaycee Horn's return to Panthers practice following a quad injury in Week 3.",
+      "published": "2026-12-16T22:03:34Z",
+      "url": "https://www.espn.com/video/clip/_/id/50802492/when-jaycee-horn-return-action"
+    },
+    {
       "headline": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
       "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
       "published": "2026-12-16T17:12:25Z",
@@ -371,12 +377,6 @@
       "summary": "Let's kick off Week 15 with takes on the Packers' postseason chances, two coaches and a GM on the hot seat, and Chuba Hubbard's breakout.",
       "published": "2026-12-15T15:49:28Z",
       "url": "https://www.espn.com/nfl/story/_/id/50783365/week-15-seven-things-solak-thinks-packers-jets-chiefs"
-    },
-    {
-      "headline": "Who's catching 'em all? A look at the Pokémon craze that's taking over the NFL",
-      "summary": "A dozen NFL players share how they've turned a hobby into a passion and, in some cases, a money-making obsession.",
-      "published": "2026-12-15T11:33:55Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50781944/nfl-pokemon-trading-cards-collections-charizard-pikachu"
     }
   ],
   "league_week": 15,
@@ -1174,12 +1174,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly clear",
-        "tempF": 69,
-        "tempC": 21
+        "tempF": 68,
+        "tempC": 20
       },
       "moneyline": {
-        "away": "-660",
-        "home": "+482"
+        "away": "-640",
+        "home": "+471"
       },
       "detail": "12/17 - 8:15 PM EST",
       "final": false,
@@ -1222,7 +1222,7 @@
         "tempC": 4
       },
       "moneyline": {
-        "away": "-630",
+        "away": "-640",
         "home": "+466"
       },
       "detail": "12/19 - 5:00 PM EST",
@@ -1306,12 +1306,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 40,
-        "tempC": 4
+        "tempF": 41,
+        "tempC": 5
       },
       "moneyline": {
-        "away": "+600",
-        "home": "-880"
+        "away": "+596",
+        "home": "-870"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1354,8 +1354,8 @@
         "tempC": 12
       },
       "moneyline": {
-        "away": "-109",
-        "home": "-108"
+        "away": "-113",
+        "home": "-104"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1394,12 +1394,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 43,
-        "tempC": 6
+        "tempF": 44,
+        "tempC": 7
       },
       "moneyline": {
-        "away": "+128",
-        "home": "-152"
+        "away": "+127",
+        "home": "-150"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1443,7 +1443,7 @@
       },
       "moneyline": {
         "away": "+116",
-        "home": "-138"
+        "home": "-137"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1482,12 +1482,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 59,
-        "tempC": 15
+        "tempF": 61,
+        "tempC": 16
       },
       "moneyline": {
-        "away": "+281",
-        "home": "-351"
+        "away": "+261",
+        "home": "-322"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1530,8 +1530,8 @@
         "tempC": 8
       },
       "moneyline": {
-        "away": "+201",
-        "home": "-243"
+        "away": "+202",
+        "home": "-244"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1570,12 +1570,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 62,
-        "tempC": 17
+        "tempF": 59,
+        "tempC": 15
       },
       "moneyline": {
-        "away": "+131",
-        "home": "-155"
+        "away": "+127",
+        "home": "-151"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1618,8 +1618,8 @@
         "tempC": 22
       },
       "moneyline": {
-        "away": "-218",
-        "home": "+181"
+        "away": "-214",
+        "home": "+178"
       },
       "detail": "12/20 - 4:05 PM EST",
       "final": false,
@@ -1702,12 +1702,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 72,
-        "tempC": 22
+        "tempF": 73,
+        "tempC": 23
       },
       "moneyline": {
-        "away": "+157",
-        "home": "-187"
+        "away": "+159",
+        "home": "-190"
       },
       "detail": "12/20 - 4:25 PM EST",
       "final": false,
@@ -1746,12 +1746,12 @@
       "clock": null,
       "weather": {
         "text": "Partly cloudy",
-        "tempF": 35,
-        "tempC": 2
+        "tempF": 34,
+        "tempC": 1
       },
       "moneyline": {
-        "away": "+179",
-        "home": "-215"
+        "away": "+182",
+        "home": "-219"
       },
       "detail": "12/20 - 8:20 PM EST",
       "final": false,
@@ -1790,12 +1790,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 55,
-        "tempC": 13
+        "tempF": 53,
+        "tempC": 12
       },
       "moneyline": {
-        "away": "+461",
-        "home": "-630"
+        "away": "+459",
+        "home": "-620"
       },
       "detail": "12/21 - 8:15 PM EST",
       "final": false,
