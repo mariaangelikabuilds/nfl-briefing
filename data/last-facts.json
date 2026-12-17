@@ -1,5 +1,5 @@
 {
-  "now_perth": "Thu, 17 Dec, 1:21 pm",
+  "now_perth": "Fri, 18 Dec, 1:49 am",
   "bengals_next": {
     "id": "401873129",
     "week": 15,
@@ -13,8 +13,8 @@
       "tempC": 11
     },
     "moneyline": {
-      "away": "-194",
-      "home": "+162"
+      "away": "-197",
+      "home": "+165"
     },
     "detail": "12/20 - 1:00 PM EST",
     "final": false,
@@ -1179,7 +1179,7 @@
       },
       "moneyline": {
         "away": "-640",
-        "home": "+471"
+        "home": "+466"
       },
       "detail": "12/17 - 8:15 PM EST",
       "final": false,
@@ -1199,7 +1199,7 @@
         "winner": null,
         "record": "12-1"
       },
-      "line": "SF -10.5",
+      "line": "SF -10",
       "overUnder": 50.5,
       "venue": "SoFi Stadium",
       "city": "Inglewood",
@@ -1217,13 +1217,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Partly cloudy",
-        "tempF": 39,
-        "tempC": 4
+        "text": "Mostly clear",
+        "tempF": 38,
+        "tempC": 3
       },
       "moneyline": {
-        "away": "-640",
-        "home": "+466"
+        "away": "-650",
+        "home": "+475"
       },
       "detail": "12/19 - 5:00 PM EST",
       "final": false,
@@ -1244,7 +1244,7 @@
         "record": "8-5"
       },
       "line": "SEA -11.5",
-      "overUnder": 39.5,
+      "overUnder": 38.5,
       "venue": "Lincoln Financial Field",
       "city": "Philadelphia",
       "tv": [
@@ -1262,12 +1262,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 31,
+        "tempF": 30,
         "tempC": -1
       },
       "moneyline": {
-        "away": "+126",
-        "home": "-149"
+        "away": "+137",
+        "home": "-163"
       },
       "detail": "12/19 - 8:20 PM EST",
       "final": false,
@@ -1305,13 +1305,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 41,
-        "tempC": 5
+        "text": "Mostly cloudy",
+        "tempF": 40,
+        "tempC": 4
       },
       "moneyline": {
-        "away": "+596",
-        "home": "-870"
+        "away": "+600",
+        "home": "-880"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1393,13 +1393,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
+        "text": "Mostly sunny",
         "tempF": 44,
         "tempC": 7
       },
       "moneyline": {
-        "away": "+127",
-        "home": "-150"
+        "away": "+126",
+        "home": "-149"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1437,13 +1437,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly cloudy",
-        "tempF": 43,
-        "tempC": 6
+        "text": "Intermittent clouds",
+        "tempF": 44,
+        "tempC": 7
       },
       "moneyline": {
-        "away": "+116",
-        "home": "-137"
+        "away": "+115",
+        "home": "-136"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1482,12 +1482,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 61,
-        "tempC": 16
+        "tempF": 63,
+        "tempC": 17
       },
       "moneyline": {
-        "away": "+261",
-        "home": "-322"
+        "away": "+268",
+        "home": "-332"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1525,13 +1525,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Partly sunny",
-        "tempF": 47,
-        "tempC": 8
+        "text": "Mostly sunny",
+        "tempF": 45,
+        "tempC": 7
       },
       "moneyline": {
-        "away": "+202",
-        "home": "-244"
+        "away": "+210",
+        "home": "-254"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1574,7 +1574,7 @@
         "tempC": 15
       },
       "moneyline": {
-        "away": "+127",
+        "away": "+128",
         "home": "-151"
       },
       "detail": "12/20 - 1:00 PM EST",
@@ -1595,7 +1595,7 @@
         "winner": null,
         "record": "9-4"
       },
-      "line": "HOU -3",
+      "line": "HOU -2.5",
       "overUnder": 42.5,
       "venue": "Reliant Stadium",
       "city": "Houston",
@@ -1618,8 +1618,8 @@
         "tempC": 22
       },
       "moneyline": {
-        "away": "-214",
-        "home": "+178"
+        "away": "-234",
+        "home": "+194"
       },
       "detail": "12/20 - 4:05 PM EST",
       "final": false,
@@ -1639,7 +1639,7 @@
         "winner": null,
         "record": "4-9"
       },
-      "line": "NYJ -4.5",
+      "line": "NYJ -5.5",
       "overUnder": 43.5,
       "venue": "State Farm Stadium",
       "city": "Glendale",
@@ -1662,8 +1662,8 @@
         "tempC": 17
       },
       "moneyline": {
-        "away": "-323",
-        "home": "+261"
+        "away": "-310",
+        "home": "+252"
       },
       "detail": "12/20 - 4:25 PM EST",
       "final": false,
@@ -1706,8 +1706,8 @@
         "tempC": 23
       },
       "moneyline": {
-        "away": "+159",
-        "home": "-190"
+        "away": "+158",
+        "home": "-189"
       },
       "detail": "12/20 - 4:25 PM EST",
       "final": false,
@@ -1745,13 +1745,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Partly cloudy",
-        "tempF": 34,
-        "tempC": 1
+        "text": "Intermittent clouds",
+        "tempF": 32,
+        "tempC": 0
       },
       "moneyline": {
-        "away": "+182",
-        "home": "-219"
+        "away": "+179",
+        "home": "-215"
       },
       "detail": "12/20 - 8:20 PM EST",
       "final": false,
@@ -1790,12 +1790,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 53,
+        "tempF": 54,
         "tempC": 12
       },
       "moneyline": {
-        "away": "+459",
-        "home": "-620"
+        "away": "+426",
+        "home": "-568"
       },
       "detail": "12/21 - 8:15 PM EST",
       "final": false,
