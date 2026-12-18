@@ -1,5 +1,5 @@
 {
-  "now_perth": "Fri, 18 Dec, 12:48 pm",
+  "now_perth": "Sat, 19 Dec, 1:34 am",
   "bengals_next": {
     "id": "401873129",
     "week": 15,
@@ -8,12 +8,12 @@
     "state": "pre",
     "clock": null,
     "weather": {
-      "text": "Mostly sunny",
-      "tempF": 50,
-      "tempC": 10
+      "text": "Sunny",
+      "tempF": 51,
+      "tempC": 11
     },
     "moneyline": {
-      "away": "-189",
+      "away": "-188",
       "home": "+158"
     },
     "detail": "12/20 - 1:00 PM EST",
@@ -281,6 +281,24 @@
   },
   "news_bengals": [
     {
+      "headline": "Week 15 betting preview: Analysis, best bets, TD predictions for Sunday",
+      "summary": "Our experts offer picks for Sunday's games including bets involving a potential high-scoring game Bengals-Panthers matchup.",
+      "published": "2026-12-18T17:06:05Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games"
+    },
+    {
+      "headline": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
+      "published": "2026-12-18T13:16:46Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"
+    },
+    {
+      "headline": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+      "summary": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more. We have picks, predictions and more for 15 games this weekend.",
+      "published": "2026-12-18T17:06:03Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026"
+    },
+    {
       "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
       "summary": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
       "published": "2026-12-18T03:52:43Z",
@@ -305,31 +323,31 @@
       "url": "https://www.espn.com/video/clip/_/id/50810705/biggest-threat-bills-afc-bengals"
     },
     {
-      "headline": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
-      "published": "2026-12-16T17:12:25Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"
-    },
-    {
       "headline": "NFL Week 15 latest intel, buzz questions, news, fantasy tips: What we're hearing",
       "summary": "Will the Eagles really move on from Nick Sirianni? Which coordinators could get head coach interest? And could the Commanders jump the Giants?",
       "published": "2026-12-16T17:36:53Z",
       "url": "https://www.espn.com/nfl/story/_/id/50789628/week-15-buzz-fantasy-predictions-graziano-fowler-2026"
-    },
-    {
-      "headline": "2027 NFL mock draft: Yates predicts all 32 first-round picks, QB landing spots",
-      "summary": "With the College Football Playoff on deck, Field Yates is projecting which NFL draft prospects could go in Round 1 -- including four QBs in the top 10.",
-      "published": "2026-12-16T16:14:04Z",
-      "url": "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions"
-    },
-    {
-      "headline": "How Creed is taking over the Cincinnati Bengals' locker room",
-      "summary": "Before and after Cincinnati's big Week 14 win over Kansas City, hit songs from the band who rose to prominence in the mid 2000s served as the Bengals' soundtrack.",
-      "published": "2026-12-15T22:57:03Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50792345/cincinnati-bengals-creed-locker-room-anthem"
     }
   ],
   "news_opponent": [
+    {
+      "headline": "Pancakes, a broken helmet and the art of being a physical WR",
+      "summary": "Amon-Ra St. Brown and Cooper Kupp are elite pass catchers, and they're among a WR group that emphasizes physicality.",
+      "published": "2026-12-18T16:38:10Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50792452/amon-ra-st-brown-blocking-wide-receivers-cooper-kupp"
+    },
+    {
+      "headline": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
+      "published": "2026-12-18T13:16:46Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"
+    },
+    {
+      "headline": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+      "summary": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more. We have picks, predictions and more for 15 games this weekend.",
+      "published": "2026-12-18T17:06:03Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026"
+    },
     {
       "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
       "summary": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
@@ -355,28 +373,10 @@
       "url": "https://www.espn.com/video/clip/_/id/50802492/when-jaycee-horn-return-action"
     },
     {
-      "headline": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
-      "published": "2026-12-16T17:12:25Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"
-    },
-    {
       "headline": "NFL Week 15 latest intel, buzz questions, news, fantasy tips: What we're hearing",
       "summary": "Will the Eagles really move on from Nick Sirianni? Which coordinators could get head coach interest? And could the Commanders jump the Giants?",
       "published": "2026-12-16T17:36:53Z",
       "url": "https://www.espn.com/nfl/story/_/id/50789628/week-15-buzz-fantasy-predictions-graziano-fowler-2026"
-    },
-    {
-      "headline": "2027 NFL mock draft: Yates predicts all 32 first-round picks, QB landing spots",
-      "summary": "With the College Football Playoff on deck, Field Yates is projecting which NFL draft prospects could go in Round 1 -- including four QBs in the top 10.",
-      "published": "2026-12-16T16:14:04Z",
-      "url": "https://www.espn.com/nfl/draft2027/story/_/id/50792623/2027-nfl-mock-draft-yates-32-first-round-predictions"
-    },
-    {
-      "headline": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
-      "summary": "The 49ers are the only team that has clinched a playoff spot so far. Here's how seven more can get into the postseason in Week 15.",
-      "published": "2026-12-15T21:17:13Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15"
     }
   ],
   "league_week": 15,
@@ -1229,13 +1229,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly clear",
+        "text": "Intermittent clouds",
         "tempF": 38,
         "tempC": 3
       },
       "moneyline": {
-        "away": "-650",
-        "home": "+473"
+        "away": "-710",
+        "home": "+512"
       },
       "detail": "12/19 - 5:00 PM EST",
       "final": false,
@@ -1274,8 +1274,8 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 31,
-        "tempC": -1
+        "tempF": 32,
+        "tempC": 0
       },
       "moneyline": {
         "away": "+135",
@@ -1317,13 +1317,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly cloudy",
-        "tempF": 41,
-        "tempC": 5
+        "text": "Cloudy",
+        "tempF": 39,
+        "tempC": 4
       },
       "moneyline": {
-        "away": "+596",
-        "home": "-870"
+        "away": "+600",
+        "home": "-880"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1405,9 +1405,9 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly sunny",
-        "tempF": 44,
-        "tempC": 7
+        "text": "Partly sunny",
+        "tempF": 43,
+        "tempC": 6
       },
       "moneyline": {
         "away": "+128",
@@ -1449,8 +1449,8 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 45,
+        "text": "Mostly cloudy",
+        "tempF": 44,
         "tempC": 7
       },
       "moneyline": {
@@ -1493,13 +1493,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
+        "text": "Partly sunny",
         "tempF": 63,
         "tempC": 17
       },
       "moneyline": {
-        "away": "+265",
-        "home": "-328"
+        "away": "+246",
+        "home": "-303"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1542,8 +1542,8 @@
         "tempC": 7
       },
       "moneyline": {
-        "away": "+205",
-        "home": "-249"
+        "away": "+207",
+        "home": "-251"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1581,13 +1581,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly cloudy",
-        "tempF": 58,
+        "text": "Rain",
+        "tempF": 57,
         "tempC": 14
       },
       "moneyline": {
-        "away": "+144",
-        "home": "-171"
+        "away": "+167",
+        "home": "-200"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1607,8 +1607,8 @@
         "winner": null,
         "record": "9-4"
       },
-      "line": "HOU -3",
-      "overUnder": 41.5,
+      "line": "HOU -3.5",
+      "overUnder": 40.5,
       "venue": "Reliant Stadium",
       "city": "Houston",
       "tv": [
@@ -1625,13 +1625,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Sunny",
+        "text": "Mostly sunny",
         "tempF": 72,
         "tempC": 22
       },
       "moneyline": {
-        "away": "-236",
-        "home": "+196"
+        "away": "-241",
+        "home": "+200"
       },
       "detail": "12/20 - 4:05 PM EST",
       "final": false,
@@ -1674,7 +1674,7 @@
         "tempC": 16
       },
       "moneyline": {
-        "away": "-303",
+        "away": "-304",
         "home": "+247"
       },
       "detail": "12/20 - 4:25 PM EST",
@@ -1718,8 +1718,8 @@
         "tempC": 23
       },
       "moneyline": {
-        "away": "+174",
-        "home": "-208"
+        "away": "+176",
+        "home": "-211"
       },
       "detail": "12/20 - 4:25 PM EST",
       "final": false,
@@ -1757,13 +1757,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 32,
-        "tempC": 0
+        "text": "Mostly clear",
+        "tempF": 33,
+        "tempC": 1
       },
       "moneyline": {
-        "away": "+172",
-        "home": "-206"
+        "away": "+171",
+        "home": "-204"
       },
       "detail": "12/20 - 8:20 PM EST",
       "final": false,
@@ -1801,13 +1801,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 56,
-        "tempC": 13
+        "text": "Mostly cloudy",
+        "tempF": 53,
+        "tempC": 12
       },
       "moneyline": {
-        "away": "+444",
-        "home": "-597"
+        "away": "+446",
+        "home": "-599"
       },
       "detail": "12/21 - 8:15 PM EST",
       "final": false,

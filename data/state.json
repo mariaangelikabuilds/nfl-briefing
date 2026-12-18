@@ -211,6 +211,16 @@
     "401873124"
   ],
   "briefing": {
+    "league": {
+      "lines": [
+        "Bears at Bills is the week's headliner, Sun 20 Dec 9:20am Perth. Buffalo -3, total 56.5, both 11-2. Cold forecast, 31F.",
+        "Lions at Vikings on Sunday night, Mon 21 Dec 9:20am Perth. Both 10-3, Minnesota -4.5, total 44.5. NFC North and seeding on the line.",
+        "Steelers host Ravens Mon 21 Dec 2:00am Perth, PIT -2.5, total 39.5. Pittsburgh is 8-5 off a 27-9 loss at Jacksonville, Baltimore 4-9 on an eight-game skid.",
+        "Browns at Giants, Mon 21 Dec 2:00am Perth. Cleveland 8-5 after beating Atlanta 27-13, but New York is -3 at home with a 41.5 total.",
+        "San Francisco already moved to 13-1, beating the Chargers 31-21 Friday morning Perth time. Brock Purdy went 24/33 for 327 and 3 TD.",
+        "Jaguars at Texans, Mon 21 Dec 2:00am Perth. Jacksonville is 9-4 and still catching Houston -3, total 41.5."
+      ]
+    },
     "pregame": null,
     "pregame_for": "401873129",
     "postgame": {
@@ -223,17 +233,7 @@
       "division_meaning": "Bengals are 9-4 and alone on top of the AFC North at +86. Pittsburgh sits 8-4 with Jacksonville next, Cleveland 8-5 after beating Atlanta 27-13, Baltimore 4-9 on an eight-game slide.",
       "the_take": "Burrow called the contender talk hyperbole, and the box score backs him. Cincinnati out-gained KC by just 11 yards, 330 to 319. This was a turnover win, not a takeover."
     },
-    "postgame_for": "401873119",
-    "league": {
-      "lines": [
-        "Bears at Bills is the week's headliner, Sun 20 Dec 9:20am Perth. Buffalo -3, total 56.5, both 11-2. Cold forecast, 31F.",
-        "Lions at Vikings on Sunday night, Mon 21 Dec 9:20am Perth. Both 10-3, Minnesota -4.5, total 44.5. NFC North and seeding on the line.",
-        "Steelers host Ravens Mon 21 Dec 2:00am Perth, PIT -2.5, total 39.5. Pittsburgh is 8-5 off a 27-9 loss at Jacksonville, Baltimore 4-9 on an eight-game skid.",
-        "Browns at Giants, Mon 21 Dec 2:00am Perth. Cleveland 8-5 after beating Atlanta 27-13, but New York is -3 at home with a 41.5 total.",
-        "San Francisco already moved to 13-1, beating the Chargers 31-21 Friday morning Perth time. Brock Purdy went 24/33 for 327 and 3 TD.",
-        "Jaguars at Texans, Mon 21 Dec 2:00am Perth. Jacksonville is 9-4 and still catching Houston -3, total 41.5."
-      ]
-    }
+    "postgame_for": "401873119"
   },
   "written_at": "2026-12-18T04:48:01.976Z",
   "last_error": null
