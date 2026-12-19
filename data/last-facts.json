@@ -1,5 +1,5 @@
 {
-  "now_perth": "Sat, 19 Dec, 1:34 am",
+  "now_perth": "Sat, 19 Dec, 12:39 pm",
   "bengals_next": {
     "id": "401873129",
     "week": 15,
@@ -13,7 +13,7 @@
       "tempC": 11
     },
     "moneyline": {
-      "away": "-188",
+      "away": "-189",
       "home": "+158"
     },
     "detail": "12/20 - 1:00 PM EST",
@@ -100,7 +100,7 @@
     ],
     "kickoff_perth": "Mon, 14 Dec, 2:00 am"
   },
-  "write_pregame": false,
+  "write_pregame": true,
   "write_postgame": false,
   "division": {
     "name": "AFC North",
@@ -281,9 +281,27 @@
   },
   "news_bengals": [
     {
+      "headline": "Bengals RB Samaje Perine questionable with hip injury",
+      "summary": "Bengals running back Samaje Perine is questionable for Sunday's game against the Carolina Panthers because of a hip injury.",
+      "published": "2026-12-18T21:18:27Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury"
+    },
+    {
+      "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+      "summary": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
+      "published": "2026-12-18T19:16:22Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms"
+    },
+    {
+      "headline": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
+      "summary": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
+      "published": "2026-12-18T17:24:27Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs"
+    },
+    {
       "headline": "Week 15 betting preview: Analysis, best bets, TD predictions for Sunday",
-      "summary": "Our experts offer picks for Sunday's games including bets involving a potential high-scoring game Bengals-Panthers matchup.",
-      "published": "2026-12-18T17:06:05Z",
+      "summary": "Our experts offer picks for Sunday's games, including bets involving a potentially high-scoring Bengals-Panthers matchup.",
+      "published": "2026-12-18T17:30:27Z",
       "url": "https://www.espn.com/espn/betting/story/_/id/50811945/week-15-nfl-odds-touchdown-props-best-bets-sunday-games"
     },
     {
@@ -295,14 +313,8 @@
     {
       "headline": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
       "summary": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more. We have picks, predictions and more for 15 games this weekend.",
-      "published": "2026-12-18T17:06:03Z",
+      "published": "2026-12-18T18:38:59Z",
       "url": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026"
-    },
-    {
-      "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
-      "published": "2026-12-18T03:52:43Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms"
     },
     {
       "headline": "Tee Higgins looks to continue stellar season",
@@ -315,21 +327,21 @@
       "summary": "— Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates would be playing in the postseason.",
       "published": "2026-12-17T23:36:33Z",
       "url": "http://www.espn.com/nfl/preview?gameId=401873129"
-    },
-    {
-      "headline": "Stephen A.: Biggest threat to Bills in AFC is the Bengals",
-      "summary": "Stephen A.: Biggest threat to Bills in AFC is the Bengals",
-      "published": "2026-12-17T18:21:51Z",
-      "url": "https://www.espn.com/video/clip/_/id/50810705/biggest-threat-bills-afc-bengals"
-    },
-    {
-      "headline": "NFL Week 15 latest intel, buzz questions, news, fantasy tips: What we're hearing",
-      "summary": "Will the Eagles really move on from Nick Sirianni? Which coordinators could get head coach interest? And could the Commanders jump the Giants?",
-      "published": "2026-12-16T17:36:53Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50789628/week-15-buzz-fantasy-predictions-graziano-fowler-2026"
     }
   ],
   "news_opponent": [
+    {
+      "headline": "Chuba Hubbard credits Panthers' 'superstar character' for team's success",
+      "summary": "Chuba Hubbard credits Panthers' 'superstar character' for team's success",
+      "published": "2026-12-18T19:51:56Z",
+      "url": "https://www.espn.com/video/clip/_/id/50820210/chuba-hubbard-credits-panthers-superstar-character-team-success"
+    },
+    {
+      "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+      "summary": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
+      "published": "2026-12-18T19:16:22Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms"
+    },
     {
       "headline": "Pancakes, a broken helmet and the art of being a physical WR",
       "summary": "Amon-Ra St. Brown and Cooper Kupp are elite pass catchers, and they're among a WR group that emphasizes physicality.",
@@ -345,14 +357,8 @@
     {
       "headline": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
       "summary": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more. We have picks, predictions and more for 15 games this weekend.",
-      "published": "2026-12-18T17:06:03Z",
+      "published": "2026-12-18T18:38:59Z",
       "url": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026"
-    },
-    {
-      "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
-      "summary": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
-      "published": "2026-12-18T03:52:43Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms"
     },
     {
       "headline": "Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend",
@@ -371,12 +377,6 @@
       "summary": "Mike Kaye reports on Jaycee Horn's return to Panthers practice following a quad injury in Week 3.",
       "published": "2026-12-16T22:03:34Z",
       "url": "https://www.espn.com/video/clip/_/id/50802492/when-jaycee-horn-return-action"
-    },
-    {
-      "headline": "NFL Week 15 latest intel, buzz questions, news, fantasy tips: What we're hearing",
-      "summary": "Will the Eagles really move on from Nick Sirianni? Which coordinators could get head coach interest? And could the Commanders jump the Giants?",
-      "published": "2026-12-16T17:36:53Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50789628/week-15-buzz-fantasy-predictions-graziano-fowler-2026"
     }
   ],
   "league_week": 15,
@@ -1230,7 +1230,7 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 38,
+        "tempF": 37,
         "tempC": 3
       },
       "moneyline": {
@@ -1274,12 +1274,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 32,
-        "tempC": 0
+        "tempF": 31,
+        "tempC": -1
       },
       "moneyline": {
-        "away": "+135",
-        "home": "-160"
+        "away": "+145",
+        "home": "-172"
       },
       "detail": "12/19 - 8:20 PM EST",
       "final": false,
@@ -1318,12 +1318,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 39,
+        "tempF": 40,
         "tempC": 4
       },
       "moneyline": {
-        "away": "+600",
-        "home": "-880"
+        "away": "+650",
+        "home": "-980"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1343,7 +1343,7 @@
         "winner": null,
         "record": "1-12"
       },
-      "line": "GB -13.5",
+      "line": "GB -14",
       "overUnder": 42.5,
       "venue": "Lambeau Field",
       "city": "Green Bay",
@@ -1366,7 +1366,7 @@
         "tempC": 12
       },
       "moneyline": {
-        "away": "-116",
+        "away": "-117",
         "home": "-101"
       },
       "detail": "12/20 - 1:00 PM EST",
@@ -1406,11 +1406,11 @@
       "clock": null,
       "weather": {
         "text": "Partly sunny",
-        "tempF": 43,
-        "tempC": 6
+        "tempF": 44,
+        "tempC": 7
       },
       "moneyline": {
-        "away": "+128",
+        "away": "+127",
         "home": "-151"
       },
       "detail": "12/20 - 1:00 PM EST",
@@ -1450,12 +1450,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly cloudy",
-        "tempF": 44,
+        "tempF": 45,
         "tempC": 7
       },
       "moneyline": {
-        "away": "+116",
-        "home": "-137"
+        "away": "+117",
+        "home": "-138"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1498,8 +1498,8 @@
         "tempC": 17
       },
       "moneyline": {
-        "away": "+246",
-        "home": "-303"
+        "away": "+245",
+        "home": "-301"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1538,12 +1538,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly sunny",
-        "tempF": 45,
-        "tempC": 7
+        "tempF": 46,
+        "tempC": 8
       },
       "moneyline": {
-        "away": "+207",
-        "home": "-251"
+        "away": "+205",
+        "home": "-249"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1582,12 +1582,12 @@
       "clock": null,
       "weather": {
         "text": "Rain",
-        "tempF": 57,
-        "tempC": 14
+        "tempF": 56,
+        "tempC": 13
       },
       "moneyline": {
-        "away": "+167",
-        "home": "-200"
+        "away": "+172",
+        "home": "-205"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1630,8 +1630,8 @@
         "tempC": 22
       },
       "moneyline": {
-        "away": "-241",
-        "home": "+200"
+        "away": "-246",
+        "home": "+204"
       },
       "detail": "12/20 - 4:05 PM EST",
       "final": false,
@@ -1674,8 +1674,8 @@
         "tempC": 16
       },
       "moneyline": {
-        "away": "-304",
-        "home": "+247"
+        "away": "-306",
+        "home": "+249"
       },
       "detail": "12/20 - 4:25 PM EST",
       "final": false,
@@ -1758,12 +1758,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly clear",
-        "tempF": 33,
-        "tempC": 1
+        "tempF": 32,
+        "tempC": 0
       },
       "moneyline": {
-        "away": "+171",
-        "home": "-204"
+        "away": "+172",
+        "home": "-206"
       },
       "detail": "12/20 - 8:20 PM EST",
       "final": false,
@@ -1802,12 +1802,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly cloudy",
-        "tempF": 53,
+        "tempF": 54,
         "tempC": 12
       },
       "moneyline": {
         "away": "+446",
-        "home": "-599"
+        "home": "-600"
       },
       "detail": "12/21 - 8:15 PM EST",
       "final": false,
