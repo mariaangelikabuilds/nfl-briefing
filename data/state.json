@@ -211,6 +211,16 @@
     "401873124"
   ],
   "briefing": {
+    "league": {
+      "lines": [
+        "Bears at Bills, Sun 9:20 am Perth, is the game of the week. Both 11-2, Buffalo -3, total 56.5, 31F in Orchard Park.",
+        "Lions at Vikings on Sunday night, Mon 9:20 am Perth. Both 10-3, Minnesota -4.5, total 44.5. Winner takes the NFC North lead.",
+        "San Francisco is 13-1 after a 31-21 win at the Chargers, Purdy 24/33 for 327 and 3 TDs.",
+        "Ravens at Steelers, Pittsburgh -2.5, total 39.5. Baltimore is 4-9 on an eight-game skid; Pittsburgh lost 27-9 at Jacksonville.",
+        "Browns at Giants, New York -3, total 41.5. Cleveland is 8-5 and on a two-game run after beating Atlanta 27-13.",
+        "Jaguars at Texans, Houston -3.5 in the rain, total 40.5. Jacksonville is 9-4."
+      ]
+    },
     "pregame": {
       "matchup_read": "Bengals at Carolina, Mon 2:00 am Perth, sunny and 51F at Bank of America Stadium. Cincinnati is 9-4 and laying 3.5 with a 55.5 total. The Panthers are 7-6 and hung 52 on New Orleans last week.",
       "storylines": [
@@ -237,17 +247,7 @@
       "division_meaning": "Bengals are 9-4 and alone on top of the AFC North at +86. Pittsburgh sits 8-4 with Jacksonville next, Cleveland 8-5 after beating Atlanta 27-13, Baltimore 4-9 on an eight-game slide.",
       "the_take": "Burrow called the contender talk hyperbole, and the box score backs him. Cincinnati out-gained KC by just 11 yards, 330 to 319. This was a turnover win, not a takeover."
     },
-    "postgame_for": "401873119",
-    "league": {
-      "lines": [
-        "Bears at Bills, Sun 9:20 am Perth, is the game of the week. Both 11-2, Buffalo -3, total 56.5, 31F in Orchard Park.",
-        "Lions at Vikings on Sunday night, Mon 9:20 am Perth. Both 10-3, Minnesota -4.5, total 44.5. Winner takes the NFC North lead.",
-        "San Francisco is 13-1 after a 31-21 win at the Chargers, Purdy 24/33 for 327 and 3 TDs.",
-        "Ravens at Steelers, Pittsburgh -2.5, total 39.5. Baltimore is 4-9 on an eight-game skid; Pittsburgh lost 27-9 at Jacksonville.",
-        "Browns at Giants, New York -3, total 41.5. Cleveland is 8-5 and on a two-game run after beating Atlanta 27-13.",
-        "Jaguars at Texans, Houston -3.5 in the rain, total 40.5. Jacksonville is 9-4."
-      ]
-    }
+    "postgame_for": "401873119"
   },
   "written_at": "2026-12-19T04:39:12.606Z",
   "last_error": null

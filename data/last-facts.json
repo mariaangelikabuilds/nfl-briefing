@@ -1,5 +1,5 @@
 {
-  "now_perth": "Sat, 19 Dec, 12:39 pm",
+  "now_perth": "Sun, 20 Dec, 12:48 am",
   "bengals_next": {
     "id": "401873129",
     "week": 15,
@@ -13,8 +13,8 @@
       "tempC": 11
     },
     "moneyline": {
-      "away": "-189",
-      "home": "+158"
+      "away": "-185",
+      "home": "+156"
     },
     "detail": "12/20 - 1:00 PM EST",
     "final": false,
@@ -100,7 +100,7 @@
     ],
     "kickoff_perth": "Mon, 14 Dec, 2:00 am"
   },
-  "write_pregame": true,
+  "write_pregame": false,
   "write_postgame": false,
   "division": {
     "name": "AFC North",
@@ -281,6 +281,24 @@
   },
   "news_bengals": [
     {
+      "headline": "Patrick Mahomes, Josh Allen among NFL stars to never win a high school state title",
+      "summary": "Many NFL players hoisted a state championship trophy, but these stars surprisingly never achieved the feat.",
+      "published": "2026-12-19T16:10:46Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title"
+    },
+    {
+      "headline": "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+      "summary": "A touchdown for Matthew Golden? Fantasy potential for Cade Otton? And the Commanders taking control of the NFC East? Let's predict 15 things for Week 15.",
+      "published": "2026-12-19T11:46:24Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026"
+    },
+    {
+      "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 15.",
+      "published": "2026-12-19T11:53:38Z",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
+    {
       "headline": "Bengals RB Samaje Perine questionable with hip injury",
       "summary": "Bengals running back Samaje Perine is questionable for Sunday's game against the Carolina Panthers because of a hip injury.",
       "published": "2026-12-18T21:18:27Z",
@@ -309,27 +327,21 @@
       "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
       "published": "2026-12-18T13:16:46Z",
       "url": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"
-    },
-    {
-      "headline": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more. We have picks, predictions and more for 15 games this weekend.",
-      "published": "2026-12-18T18:38:59Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026"
-    },
-    {
-      "headline": "Tee Higgins looks to continue stellar season",
-      "summary": "Ben Baby reports on Tee Higgins having the best season of his career.",
-      "published": "2026-12-18T03:25:14Z",
-      "url": "https://www.espn.com/video/clip/_/id/50815009/tee-higgins-looks-continue-stellar-season"
-    },
-    {
-      "headline": "Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend",
-      "summary": "— Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates would be playing in the postseason.",
-      "published": "2026-12-17T23:36:33Z",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873129"
     }
   ],
   "news_opponent": [
+    {
+      "headline": "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+      "summary": "A touchdown for Matthew Golden? Fantasy potential for Cade Otton? And the Commanders taking control of the NFC East? Let's predict 15 things for Week 15.",
+      "published": "2026-12-19T11:46:24Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026"
+    },
+    {
+      "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 15.",
+      "published": "2026-12-19T11:53:38Z",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
     {
       "headline": "Chuba Hubbard credits Panthers' 'superstar character' for team's success",
       "summary": "Chuba Hubbard credits Panthers' 'superstar character' for team's success",
@@ -365,18 +377,6 @@
       "summary": "— Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates would be playing in the postseason.",
       "published": "2026-12-17T23:36:33Z",
       "url": "http://www.espn.com/nfl/preview?gameId=401873129"
-    },
-    {
-      "headline": "Panthers to face one of biggest challenges yet: Joe Burrow, Bengals",
-      "summary": "Carolina's coverage issues on pass defense could spell trouble against Cincinnati's explosive playmakers.",
-      "published": "2026-12-17T17:53:48Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50808236/carolina-panthers-defense-challenge-bengals-week-15"
-    },
-    {
-      "headline": "When will Jaycee Horn return to action?",
-      "summary": "Mike Kaye reports on Jaycee Horn's return to Panthers practice following a quad injury in Week 3.",
-      "published": "2026-12-16T22:03:34Z",
-      "url": "https://www.espn.com/video/clip/_/id/50802492/when-jaycee-horn-return-action"
     }
   ],
   "league_week": 15,
@@ -1229,13 +1229,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
+        "text": "Mostly cloudy",
         "tempF": 37,
         "tempC": 3
       },
       "moneyline": {
-        "away": "-710",
-        "home": "+512"
+        "away": "-780",
+        "home": "+550"
       },
       "detail": "12/19 - 5:00 PM EST",
       "final": false,
@@ -1256,7 +1256,7 @@
         "record": "8-5"
       },
       "line": "SEA -11.5",
-      "overUnder": 38.5,
+      "overUnder": 39.5,
       "venue": "Lincoln Financial Field",
       "city": "Philadelphia",
       "tv": [
@@ -1278,8 +1278,8 @@
         "tempC": -1
       },
       "moneyline": {
-        "away": "+145",
-        "home": "-172"
+        "away": "+146",
+        "home": "-174"
       },
       "detail": "12/19 - 8:20 PM EST",
       "final": false,
@@ -1317,13 +1317,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
-        "tempF": 40,
-        "tempC": 4
+        "text": "Flurries",
+        "tempF": 38,
+        "tempC": 3
       },
       "moneyline": {
-        "away": "+650",
-        "home": "-980"
+        "away": "+630",
+        "home": "-940"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1362,12 +1362,12 @@
       "clock": null,
       "weather": {
         "text": "Sunny",
-        "tempF": 54,
-        "tempC": 12
+        "tempF": 55,
+        "tempC": 13
       },
       "moneyline": {
-        "away": "-117",
-        "home": "-101"
+        "away": "-118",
+        "home": "+100"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1449,13 +1449,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly cloudy",
+        "text": "Cloudy",
         "tempF": 45,
         "tempC": 7
       },
       "moneyline": {
-        "away": "+117",
-        "home": "-138"
+        "away": "+119",
+        "home": "-141"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1542,8 +1542,8 @@
         "tempC": 8
       },
       "moneyline": {
-        "away": "+205",
-        "home": "-249"
+        "away": "+211",
+        "home": "-256"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1581,13 +1581,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Rain",
-        "tempF": 56,
-        "tempC": 13
+        "text": "Cloudy",
+        "tempF": 60,
+        "tempC": 16
       },
       "moneyline": {
         "away": "+172",
-        "home": "-205"
+        "home": "-206"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1608,7 +1608,7 @@
         "record": "9-4"
       },
       "line": "HOU -3.5",
-      "overUnder": 40.5,
+      "overUnder": 39.5,
       "venue": "Reliant Stadium",
       "city": "Houston",
       "tv": [
@@ -1625,13 +1625,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly sunny",
+        "text": "Sunny",
         "tempF": 72,
         "tempC": 22
       },
       "moneyline": {
-        "away": "-246",
-        "home": "+204"
+        "away": "-239",
+        "home": "+198"
       },
       "detail": "12/20 - 4:05 PM EST",
       "final": false,
@@ -1713,13 +1713,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 73,
-        "tempC": 23
+        "text": "Mostly sunny",
+        "tempF": 70,
+        "tempC": 21
       },
       "moneyline": {
-        "away": "+176",
-        "home": "-211"
+        "away": "+173",
+        "home": "-207"
       },
       "detail": "12/20 - 4:25 PM EST",
       "final": false,
@@ -1757,13 +1757,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly clear",
-        "tempF": 32,
-        "tempC": 0
+        "text": "Intermittent clouds",
+        "tempF": 33,
+        "tempC": 1
       },
       "moneyline": {
-        "away": "+172",
-        "home": "-206"
+        "away": "+173",
+        "home": "-207"
       },
       "detail": "12/20 - 8:20 PM EST",
       "final": false,
@@ -1802,12 +1802,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly cloudy",
-        "tempF": 54,
-        "tempC": 12
+        "tempF": 51,
+        "tempC": 11
       },
       "moneyline": {
-        "away": "+446",
-        "home": "-600"
+        "away": "+443",
+        "home": "-595"
       },
       "detail": "12/21 - 8:15 PM EST",
       "final": false,
