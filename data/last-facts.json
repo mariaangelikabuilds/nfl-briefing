@@ -1,5 +1,5 @@
 {
-  "now_perth": "Sun, 20 Dec, 12:28 pm",
+  "now_perth": "Mon, 21 Dec, 1:04 am",
   "bengals_next": {
     "id": "401873129",
     "week": 15,
@@ -9,12 +9,12 @@
     "clock": null,
     "weather": {
       "text": "Sunny",
-      "tempF": 50,
-      "tempC": 10
+      "tempF": 49,
+      "tempC": 9
     },
     "moneyline": {
-      "away": "-171",
-      "home": "+144"
+      "away": "-174",
+      "home": "+146"
     },
     "detail": "12/20 - 1:00 PM EST",
     "final": false,
@@ -35,7 +35,7 @@
       "record": "9-4"
     },
     "line": "CIN -3",
-    "overUnder": 55.5,
+    "overUnder": 56.5,
     "venue": "Bank of America Stadium",
     "city": "Charlotte",
     "tv": [
@@ -281,6 +281,18 @@
   },
   "news_bengals": [
     {
+      "headline": "Giants lineman CJ Okoye brings big coat energy to NFL Week 15 arrivals",
+      "summary": "NFL players set the tone in Week 15 by arriving in style.",
+      "published": "2026-12-20T16:41:44Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15"
+    },
+    {
+      "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 15.",
+      "published": "2026-12-20T11:00:14Z",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
+    {
       "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
       "summary": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
       "published": "2026-12-20T01:17:55Z",
@@ -311,25 +323,25 @@
       "url": "https://www.espn.com/nfl/story/_/id/50821092/nfl-stars-high-school-state-title"
     },
     {
-      "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
-      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 15.",
-      "published": "2026-12-19T11:53:38Z",
-      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
-    },
-    {
       "headline": "Bengals RB Samaje Perine questionable with hip injury",
       "summary": "Bengals running back Samaje Perine is questionable for Sunday's game against the Carolina Panthers because of a hip injury.",
       "published": "2026-12-18T21:18:27Z",
       "url": "https://www.espn.com/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury"
-    },
-    {
-      "headline": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
-      "summary": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
-      "published": "2026-12-18T17:24:27Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs"
     }
   ],
   "news_opponent": [
+    {
+      "headline": "Giants lineman CJ Okoye brings big coat energy to NFL Week 15 arrivals",
+      "summary": "NFL players set the tone in Week 15 by arriving in style.",
+      "published": "2026-12-20T16:41:44Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15"
+    },
+    {
+      "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
+      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 15.",
+      "published": "2026-12-20T11:00:14Z",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
     {
       "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
       "summary": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
@@ -349,12 +361,6 @@
       "url": "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026"
     },
     {
-      "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
-      "summary": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 15.",
-      "published": "2026-12-19T11:53:38Z",
-      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
-    },
-    {
       "headline": "Chuba Hubbard credits Panthers' 'superstar character' for team's success",
       "summary": "Chuba Hubbard credits Panthers' 'superstar character' for team's success",
       "published": "2026-12-18T19:51:56Z",
@@ -371,12 +377,6 @@
       "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
       "published": "2026-12-18T13:16:46Z",
       "url": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals"
-    },
-    {
-      "headline": "Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend",
-      "summary": "— Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates would be playing in the postseason.",
-      "published": "2026-12-17T23:36:33Z",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873129"
     }
   ],
   "league_week": 15,
@@ -1222,47 +1222,6 @@
       "kickoff_perth": "Fri, 18 Dec, 9:15 am"
     },
     {
-      "id": "401873126",
-      "week": 15,
-      "kickoff": "2026-12-20T01:20Z",
-      "timeValid": true,
-      "state": "in",
-      "clock": "2:30 Q4",
-      "weather": {
-        "text": "38",
-        "tempF": 31,
-        "tempC": -1
-      },
-      "moneyline": null,
-      "detail": "2:30 - 4th",
-      "final": false,
-      "home": {
-        "id": "2",
-        "abbr": "BUF",
-        "name": "Buffalo Bills",
-        "score": null,
-        "winner": null,
-        "record": "11-2"
-      },
-      "away": {
-        "id": "3",
-        "abbr": "CHI",
-        "name": "Chicago Bears",
-        "score": null,
-        "winner": null,
-        "record": "11-2"
-      },
-      "line": null,
-      "overUnder": null,
-      "venue": "Highmark Stadium",
-      "city": "Orchard Park",
-      "tv": [
-        "CBS"
-      ],
-      "leaders": [],
-      "kickoff_perth": "Sun, 20 Dec, 9:20 am"
-    },
-    {
       "id": "401873125",
       "week": 15,
       "kickoff": "2026-12-19T22:00Z",
@@ -1319,6 +1278,62 @@
       "kickoff_perth": "Sun, 20 Dec, 6:00 am"
     },
     {
+      "id": "401873126",
+      "week": 15,
+      "kickoff": "2026-12-20T01:20Z",
+      "timeValid": true,
+      "state": "post",
+      "clock": null,
+      "weather": null,
+      "moneyline": null,
+      "detail": "Final",
+      "final": true,
+      "home": {
+        "id": "2",
+        "abbr": "BUF",
+        "name": "Buffalo Bills",
+        "score": 34,
+        "winner": true,
+        "record": "12-2"
+      },
+      "away": {
+        "id": "3",
+        "abbr": "CHI",
+        "name": "Chicago Bears",
+        "score": 28,
+        "winner": false,
+        "record": "11-3"
+      },
+      "line": null,
+      "overUnder": null,
+      "venue": "Highmark Stadium",
+      "city": "Orchard Park",
+      "tv": [
+        "CBS"
+      ],
+      "leaders": [
+        {
+          "stat": "passingYards",
+          "line": "26/36, 391 YDS, 1 TD",
+          "player": "Caleb Williams",
+          "team": null
+        },
+        {
+          "stat": "rushingYards",
+          "line": "20 CAR, 115 YDS",
+          "player": "James Cook III",
+          "team": null
+        },
+        {
+          "stat": "receivingYards",
+          "line": "5 REC, 130 YDS, 1 TD",
+          "player": "Khalil Shakir",
+          "team": null
+        }
+      ],
+      "kickoff_perth": "Sun, 20 Dec, 9:20 am"
+    },
+    {
       "id": "401873133",
       "week": 15,
       "kickoff": "2026-12-20T18:00Z",
@@ -1326,13 +1341,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Flurries",
-        "tempF": 36,
-        "tempC": 2
+        "text": "Rain and snow",
+        "tempF": 38,
+        "tempC": 3
       },
       "moneyline": {
-        "away": "+630",
-        "home": "-940"
+        "away": "+660",
+        "home": "-1020"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1353,7 +1368,7 @@
         "record": "1-12"
       },
       "line": "GB -13.5",
-      "overUnder": 43.5,
+      "overUnder": 45.5,
       "venue": "Lambeau Field",
       "city": "Green Bay",
       "tv": [
@@ -1371,12 +1386,12 @@
       "clock": null,
       "weather": {
         "text": "Sunny",
-        "tempF": 54,
-        "tempC": 12
+        "tempF": 55,
+        "tempC": 13
       },
       "moneyline": {
-        "away": "-105",
-        "home": "-113"
+        "away": "+106",
+        "home": "-125"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1397,7 +1412,7 @@
         "record": "4-9"
       },
       "line": "TEN -1.5",
-      "overUnder": 47.5,
+      "overUnder": 46.5,
       "venue": "Nissan Stadium",
       "city": "Nashville",
       "tv": [
@@ -1414,13 +1429,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Partly sunny",
-        "tempF": 44,
-        "tempC": 7
+        "text": "Mostly sunny",
+        "tempF": 43,
+        "tempC": 6
       },
       "moneyline": {
-        "away": "+124",
-        "home": "-146"
+        "away": "+122",
+        "home": "-144"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1441,7 +1456,7 @@
         "record": "8-5"
       },
       "line": "NYG -2.5",
-      "overUnder": 41.5,
+      "overUnder": 40.5,
       "venue": "MetLife Stadium",
       "city": "East Rutherford",
       "tv": [
@@ -1458,13 +1473,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
+        "text": "Mostly cloudy",
         "tempF": 44,
         "tempC": 7
       },
       "moneyline": {
-        "away": "+119",
-        "home": "-141"
+        "away": "+120",
+        "home": "-142"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1485,7 +1500,7 @@
         "record": "4-9"
       },
       "line": "PIT -2.5",
-      "overUnder": 40.5,
+      "overUnder": 39.5,
       "venue": "Acrisure Stadium",
       "city": "Pittsburgh",
       "tv": [
@@ -1503,12 +1518,12 @@
       "clock": null,
       "weather": {
         "text": "Partly sunny",
-        "tempF": 64,
-        "tempC": 18
+        "tempF": 62,
+        "tempC": 17
       },
       "moneyline": {
-        "away": "+260",
-        "home": "-322"
+        "away": "+255",
+        "home": "-315"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1528,8 +1543,8 @@
         "winner": null,
         "record": "3-10"
       },
-      "line": "TB -7",
-      "overUnder": 42.5,
+      "line": "TB -6.5",
+      "overUnder": 43.5,
       "venue": "Raymond James Stadium",
       "city": "Tampa",
       "tv": [
@@ -1547,12 +1562,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly sunny",
-        "tempF": 47,
-        "tempC": 8
+        "tempF": 44,
+        "tempC": 7
       },
       "moneyline": {
-        "away": "+208",
-        "home": "-252"
+        "away": "+244",
+        "home": "-300"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1573,7 +1588,7 @@
         "record": "3-10"
       },
       "line": "WSH -5.5",
-      "overUnder": 41.5,
+      "overUnder": 43.5,
       "venue": "Northwest Stadium",
       "city": "Landover",
       "tv": [
@@ -1590,13 +1605,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
+        "text": "Showers",
         "tempF": 60,
         "tempC": 16
       },
       "moneyline": {
-        "away": "+175",
-        "home": "-210"
+        "away": "+172",
+        "home": "-206"
       },
       "detail": "12/20 - 1:00 PM EST",
       "final": false,
@@ -1616,7 +1631,7 @@
         "winner": null,
         "record": "9-4"
       },
-      "line": "HOU -4.5",
+      "line": "HOU -3.5",
       "overUnder": 40.5,
       "venue": "Reliant Stadium",
       "city": "Houston",
@@ -1635,12 +1650,12 @@
       "clock": null,
       "weather": {
         "text": "Sunny",
-        "tempF": 71,
-        "tempC": 22
+        "tempF": 69,
+        "tempC": 21
       },
       "moneyline": {
-        "away": "-217",
-        "home": "+181"
+        "away": "-219",
+        "home": "+183"
       },
       "detail": "12/20 - 4:05 PM EST",
       "final": false,
@@ -1661,7 +1676,7 @@
         "record": "4-9"
       },
       "line": "NYJ -4.5",
-      "overUnder": 43.5,
+      "overUnder": 42.5,
       "venue": "State Farm Stadium",
       "city": "Glendale",
       "tv": [
@@ -1679,12 +1694,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly sunny",
-        "tempF": 61,
+        "tempF": 60,
         "tempC": 16
       },
       "moneyline": {
-        "away": "-299",
-        "home": "+243"
+        "away": "-293",
+        "home": "+239"
       },
       "detail": "12/20 - 4:25 PM EST",
       "final": false,
@@ -1704,8 +1719,8 @@
         "winner": null,
         "record": "10-3"
       },
-      "line": "DEN -7",
-      "overUnder": 45.5,
+      "line": "DEN -6.5",
+      "overUnder": 44.5,
       "venue": "Allegiant Stadium",
       "city": "Las Vegas",
       "tv": [
@@ -1723,12 +1738,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly sunny",
-        "tempF": 70,
+        "tempF": 69,
         "tempC": 21
       },
       "moneyline": {
-        "away": "+182",
-        "home": "-218"
+        "away": "+180",
+        "home": "-217"
       },
       "detail": "12/20 - 4:25 PM EST",
       "final": false,
@@ -1766,13 +1781,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 32,
-        "tempC": 0
+        "text": "Mostly cloudy",
+        "tempF": 33,
+        "tempC": 1
       },
       "moneyline": {
-        "away": "+171",
-        "home": "-205"
+        "away": "+153",
+        "home": "-182"
       },
       "detail": "12/20 - 8:20 PM EST",
       "final": false,
@@ -1792,8 +1807,8 @@
         "winner": null,
         "record": "10-3"
       },
-      "line": "MIN -4.5",
-      "overUnder": 44.5,
+      "line": "MIN -3.5",
+      "overUnder": 45.5,
       "venue": "U.S. Bank Stadium",
       "city": "Minneapolis",
       "tv": [
@@ -1811,12 +1826,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly cloudy",
-        "tempF": 52,
-        "tempC": 11
+        "tempF": 54,
+        "tempC": 12
       },
       "moneyline": {
-        "away": "+444",
-        "home": "-596"
+        "away": "+437",
+        "home": "-584"
       },
       "detail": "12/21 - 8:15 PM EST",
       "final": false,
@@ -1837,7 +1852,7 @@
         "record": "7-6"
       },
       "line": "KC -10.5",
-      "overUnder": 37.5,
+      "overUnder": 36.5,
       "venue": "Arrowhead Stadium",
       "city": "Kansas City",
       "tv": [

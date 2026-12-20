@@ -209,7 +209,8 @@
     "401873122",
     "401873123",
     "401873124",
-    "401873125"
+    "401873125",
+    "401873126"
   ],
   "briefing": {
     "pregame": {
@@ -241,15 +242,15 @@
     "postgame_for": "401873119",
     "league": {
       "lines": [
-        "Bears at Bills is live at Highmark, 2:30 left in the fourth, both sides 11-2. Winner takes the inside track on the AFC and NFC top seeds.",
-        "Lions at Vikings closes Sunday night, Mon 9:20 am Perth. Both 10-3, Minnesota favoured by 4.5, total 44.5.",
-        "Steelers host the Ravens at Mon 2:00 am Perth, PIT -2.5, total 40.5. Pittsburgh is 8-5 off a 27-9 loss in Jacksonville, Baltimore 4-9 and on an eight-game slide.",
-        "Browns at Giants, Mon 2:00 am Perth, NYG -2.5. Cleveland is 8-5 and winners of two straight after beating Atlanta 27-13.",
-        "Jaguars at Texans, Mon 2:00 am Perth, with Houston favoured 4.5 despite Jacksonville sitting 9-4.",
-        "San Francisco is 13-1 after a 31-21 win at the Chargers. Brock Purdy went 24/33 for 327 yards and 3 TD."
+        "Steelers host the Ravens at 2:00 am Perth as 2.5-point favourites with a 39.5 total. Pittsburgh is 8-5 off a 27-9 loss in Jacksonville. Baltimore is 4-9 and has lost eight straight.",
+        "Browns at Giants, also 2:00 am, NYG -2.5 and a 40.5 total. Cleveland is 8-5 after beating Atlanta 27-13 and sits one back of Cincinnati in the North.",
+        "Lions at Vikings on NBC, 9:20 am Perth Monday. Both 10-3, Minnesota -3.5, total 45.5. Winner takes the NFC North lead on the field.",
+        "Bills beat the Bears 34-28 to go 12-2. Caleb Williams threw for 391 yards. San Francisco is 13-1 after a 31-21 win at the Chargers.",
+        "Jaguars, 9-4, head to Houston as 3.5-point dogs with a 40.5 total. The Texans are 5-8 after losing 22-19 in overtime at Washington.",
+        "Chiefs host the Patriots Tuesday 9:15 am Perth, KC -10.5, total 36.5. Kansas City is 9-4 after losing in Cincinnati."
       ]
     }
   },
-  "written_at": "2026-12-20T04:28:25.453Z",
+  "written_at": "2026-12-20T17:04:14.277Z",
   "last_error": null
 }
