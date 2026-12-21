@@ -225,6 +225,16 @@
     "401873138"
   ],
   "briefing": {
+    "league": {
+      "lines": [
+        "San Francisco is 13-1 after beating the Chargers 31-21. They go to Arrowhead on Mon, 28 Dec, 5:25 am as SF -2.5 against the 9-4 Chiefs.",
+        "Buffalo beat Chicago 34-28 to go 12-2. Next up at Denver on Sat, 26 Dec, 5:30 am, BUF -3, total 49.5, both 11-3 and 12-2.",
+        "Detroit won at Minnesota 27-24 behind Jahmyr Gibbs, 26 car, 133 yds, 2 TD. Lions 11-3, Vikings 10-4.",
+        "Indianapolis lost 20-14 at Tennessee and sits 4-10. Stephen Holder's take, per the headline, is the Colts have a lot of work to do.",
+        "Jacksonville is 10-4 after a 16-10 win in Houston. C.J. Stroud threw two picks.",
+        "Christmas Day on Netflix: Packers at Bears, Sat, 26 Dec, 2:00 am, CHI -4.5, total 48.5."
+      ]
+    },
     "pregame": null,
     "pregame_for": "401873145",
     "postgame": {
@@ -237,17 +247,7 @@
       "division_meaning": "Still first at 9-5. Pittsburgh tied Baltimore 13-13 and sits 8-5-1, Cleveland lost to the Giants and is 8-6, Baltimore 4-9-1. Cincinnati's +61 differential is the best in the North.",
       "the_take": "A 45-20 loss on the road doesn't cost them the lead, but 0-3 in the red zone is the thing to fix. Ben Baby's piece asking what went wrong frames the last few weeks, not just this one."
     },
-    "postgame_for": "401873129",
-    "league": {
-      "lines": [
-        "San Francisco is 13-1 after beating the Chargers 31-21. They go to Arrowhead on Mon, 28 Dec, 5:25 am as SF -2.5 against the 9-4 Chiefs.",
-        "Buffalo beat Chicago 34-28 to go 12-2. Next up at Denver on Sat, 26 Dec, 5:30 am, BUF -3, total 49.5, both 11-3 and 12-2.",
-        "Detroit won at Minnesota 27-24 behind Jahmyr Gibbs, 26 car, 133 yds, 2 TD. Lions 11-3, Vikings 10-4.",
-        "Indianapolis lost 20-14 at Tennessee and sits 4-10. Stephen Holder's take, per the headline, is the Colts have a lot of work to do.",
-        "Jacksonville is 10-4 after a 16-10 win in Houston. C.J. Stroud threw two picks.",
-        "Christmas Day on Netflix: Packers at Bears, Sat, 26 Dec, 2:00 am, CHI -4.5, total 48.5."
-      ]
-    }
+    "postgame_for": "401873129"
   },
   "written_at": "2026-12-21T04:54:28.877Z",
   "last_error": null
