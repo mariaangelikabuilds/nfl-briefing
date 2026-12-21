@@ -210,47 +210,45 @@
     "401873123",
     "401873124",
     "401873125",
-    "401873126"
+    "401873126",
+    "401873127",
+    "401873128",
+    "401873129",
+    "401873130",
+    "401873131",
+    "401873132",
+    "401873133",
+    "401873134",
+    "401873135",
+    "401873136",
+    "401873137",
+    "401873138"
   ],
   "briefing": {
-    "pregame": {
-      "matchup_read": "Bengals at Carolina, Mon 2:00 am Perth, sunny and 51F at Bank of America Stadium. Cincinnati is 9-4 and laying 3.5 with a 55.5 total. The Panthers are 7-6 and hung 52 on New Orleans last week.",
-      "storylines": [
-        "Carolina can wrap up the NFC South this weekend, per an ESPN preview headline, so this is their biggest game of the year, not a spot start.",
-        "An ESPN headline frames Carolina's coverage issues as trouble against Cincinnati's playmakers. Jaycee Horn's return from a Week 3 quad injury is a separate ESPN report.",
-        "Samaje Perine is questionable with a hip injury per ESPN. Tee Higgins is having the best season of his career, per Ben Baby.",
-        "Chuba Hubbard ran 31 times for 174 yards and 3 TDs against the Saints. Cincinnati held KC to 85 rushing yards on 24 carries."
-      ],
-      "watch_for": [
-        "Cincinnati's penalty count. They took 8 for 75 against KC and still won on the back of 34:32 possession.",
-        "Chase Brown's workload with Perine questionable. Brown had 17 carries for 80 yards and a score last week.",
-        "Whether Burrow attacks downfield. He went 20/31 for 217 with no touchdowns in the win over Kansas City."
-      ],
-      "the_call": "Bengals win but do not cover. Carolina playing for a division title at home, plus Hubbard's 174-yard week, says this stays inside 3.5. Take the Panthers with the points and the over 55.5."
-    },
-    "pregame_for": "401873129",
+    "pregame": null,
+    "pregame_for": "401873145",
     "postgame": {
-      "what_decided_it": "Cincinnati won the margins. Mahomes threw two picks, Kansas City lost a fumble, and the Bengals added a defensive touchdown. 34:32 of possession and 130 rushing yards did the rest in a 30-20 win.",
+      "what_decided_it": "Carolina ran it how they wanted and never got off the field. Panthers went 9-14 on third down, 2-2 on fourth, 3-3 in the red zone. Cincinnati got three red zone trips and scored on none of them.",
       "standouts": [
-        ": Chase Brown, 17 carries, 80 yards, 1 TD, plus Joe Burrow's 6 carries for 20 and a rushing score.",
-        ": Burrow 20/31, 217 yards, no touchdowns, no picks. Clean, not spectacular, and enough.",
-        ": Ja'Marr Chase 7 rec, 80 yards. Travis Kelce went for 7 rec, 100 yards and a TD the other way."
+        "Ja'Marr Chase: 9 rec, 121 yds, 1 TD. Tee Higgins: 6 rec, 96 yds, 1 TD. The ball moved, 369 yards worth, it just stopped near the goal line.",
+        "Joe Burrow 22/37, 257 yds, 2 TD, 1 INT. Chase Brown ran 13 for 88 at a clean clip. Not enough against 500 Carolina yards.",
+        "Bryce Young 23/31, 340 yds, 4 TD. Tetairoa McMillan 5 rec, 171 yds, 2 TD. Chuba Hubbard 19 car, 100 yds, 2 TD."
       ],
-      "division_meaning": "Bengals are 9-4 and alone on top of the AFC North at +86. Pittsburgh sits 8-4 with Jacksonville next, Cleveland 8-5 after beating Atlanta 27-13, Baltimore 4-9 on an eight-game slide.",
-      "the_take": "Burrow called the contender talk hyperbole, and the box score backs him. Cincinnati out-gained KC by just 11 yards, 330 to 319. This was a turnover win, not a takeover."
+      "division_meaning": "Still first at 9-5. Pittsburgh tied Baltimore 13-13 and sits 8-5-1, Cleveland lost to the Giants and is 8-6, Baltimore 4-9-1. Cincinnati's +61 differential is the best in the North.",
+      "the_take": "A 45-20 loss on the road doesn't cost them the lead, but 0-3 in the red zone is the thing to fix. Ben Baby's piece asking what went wrong frames the last few weeks, not just this one."
     },
-    "postgame_for": "401873119",
+    "postgame_for": "401873129",
     "league": {
       "lines": [
-        "Steelers host the Ravens at 2:00 am Perth as 2.5-point favourites with a 39.5 total. Pittsburgh is 8-5 off a 27-9 loss in Jacksonville. Baltimore is 4-9 and has lost eight straight.",
-        "Browns at Giants, also 2:00 am, NYG -2.5 and a 40.5 total. Cleveland is 8-5 after beating Atlanta 27-13 and sits one back of Cincinnati in the North.",
-        "Lions at Vikings on NBC, 9:20 am Perth Monday. Both 10-3, Minnesota -3.5, total 45.5. Winner takes the NFC North lead on the field.",
-        "Bills beat the Bears 34-28 to go 12-2. Caleb Williams threw for 391 yards. San Francisco is 13-1 after a 31-21 win at the Chargers.",
-        "Jaguars, 9-4, head to Houston as 3.5-point dogs with a 40.5 total. The Texans are 5-8 after losing 22-19 in overtime at Washington.",
-        "Chiefs host the Patriots Tuesday 9:15 am Perth, KC -10.5, total 36.5. Kansas City is 9-4 after losing in Cincinnati."
+        "San Francisco is 13-1 after beating the Chargers 31-21. They go to Arrowhead on Mon, 28 Dec, 5:25 am as SF -2.5 against the 9-4 Chiefs.",
+        "Buffalo beat Chicago 34-28 to go 12-2. Next up at Denver on Sat, 26 Dec, 5:30 am, BUF -3, total 49.5, both 11-3 and 12-2.",
+        "Detroit won at Minnesota 27-24 behind Jahmyr Gibbs, 26 car, 133 yds, 2 TD. Lions 11-3, Vikings 10-4.",
+        "Indianapolis lost 20-14 at Tennessee and sits 4-10. Stephen Holder's take, per the headline, is the Colts have a lot of work to do.",
+        "Jacksonville is 10-4 after a 16-10 win in Houston. C.J. Stroud threw two picks.",
+        "Christmas Day on Netflix: Packers at Bears, Sat, 26 Dec, 2:00 am, CHI -4.5, total 48.5."
       ]
     }
   },
-  "written_at": "2026-12-20T17:04:14.277Z",
+  "written_at": "2026-12-21T04:54:28.877Z",
   "last_error": null
 }
