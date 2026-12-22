@@ -1,5 +1,5 @@
 {
-  "now_perth": "Tue, 22 Dec, 4:57 am",
+  "now_perth": "Tue, 22 Dec, 2:11 pm",
   "bengals_next": {
     "id": "401873145",
     "week": 16,
@@ -9,12 +9,12 @@
     "clock": null,
     "weather": {
       "text": "Cloudy",
-      "tempF": 43,
-      "tempC": 6
+      "tempF": 45,
+      "tempC": 7
     },
     "moneyline": {
-      "away": "-377",
-      "home": "+300"
+      "away": "-322",
+      "home": "+261"
     },
     "detail": "12/26 - 4:30 PM EST",
     "final": false,
@@ -289,6 +289,12 @@
   },
   "news_bengals": [
     {
+      "headline": "Denim and Santa suits: Kelce brothers headline NFL Week 15 arrivals",
+      "summary": "NFL players set the tone in Week 15 by arriving in style.",
+      "published": "2026-12-22T00:29:11Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15"
+    },
+    {
       "headline": "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
       "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 16.",
       "published": "2026-12-21T16:11:48Z",
@@ -329,15 +335,15 @@
       "summary": "A flurry of points in the second half of two games on Saturday night had an enormous impact on sportsbooks.",
       "published": "2026-12-21T02:51:23Z",
       "url": "https://www.espn.com/espn/betting/story/_/id/49466506/nfl-betting-buzz-odds-updates-line-moves-spreads"
-    },
-    {
-      "headline": "Panthers resurface Bengals' Ja'Marr Chase quote, headline NFL Week 15 trolls",
-      "summary": "The trolls came out in bunches during Week 15 of the NFL season, led by the Carolina Panthers.",
-      "published": "2026-12-21T01:55:19Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50842743/nfl-week-15-trolls"
     }
   ],
   "news_opponent": [
+    {
+      "headline": "Denim and Santa suits: Kelce brothers headline NFL Week 15 arrivals",
+      "summary": "NFL players set the tone in Week 15 by arriving in style.",
+      "published": "2026-12-22T00:29:11Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15"
+    },
     {
       "headline": "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
       "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 16.",
@@ -367,12 +373,6 @@
       "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
       "published": "2026-12-21T02:10:16Z",
       "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald"
-    },
-    {
-      "headline": "Think pink: Lions CB Khalil Dorsey brings bold style to Week 15 arrivals",
-      "summary": "NFL players set the tone in Week 15 by arriving in style.",
-      "published": "2026-12-21T00:29:33Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15"
     },
     {
       "headline": "Titans hold off a late Colts rally for a 20-14 win and rare AFC South sweep of division rival",
@@ -1178,44 +1178,56 @@
       "week": 15,
       "kickoff": "2026-12-22T01:15Z",
       "timeValid": true,
-      "state": "pre",
+      "state": "post",
       "clock": null,
-      "weather": {
-        "text": "Cloudy",
-        "tempF": 54,
-        "tempC": 12
-      },
-      "moneyline": {
-        "away": "+464",
-        "home": "-630"
-      },
-      "detail": "12/21 - 8:15 PM EST",
-      "final": false,
+      "weather": null,
+      "moneyline": null,
+      "detail": "Final",
+      "final": true,
       "home": {
         "id": "12",
         "abbr": "KC",
         "name": "Kansas City Chiefs",
-        "score": null,
-        "winner": null,
-        "record": "9-4"
+        "score": 20,
+        "winner": false,
+        "record": "9-5"
       },
       "away": {
         "id": "17",
         "abbr": "NE",
         "name": "New England Patriots",
-        "score": null,
-        "winner": null,
-        "record": "7-6"
+        "score": 23,
+        "winner": true,
+        "record": "8-6"
       },
-      "line": "KC -10.5",
-      "overUnder": 36.5,
+      "line": null,
+      "overUnder": null,
       "venue": "Arrowhead Stadium",
       "city": "Kansas City",
       "tv": [
         "ESPN",
         "ABC"
       ],
-      "leaders": [],
+      "leaders": [
+        {
+          "stat": "passingYards",
+          "line": "23/36, 255 YDS, 2 TD",
+          "player": "Tommy DeVito",
+          "team": null
+        },
+        {
+          "stat": "rushingYards",
+          "line": "25 CAR, 113 YDS, 2 TD",
+          "player": "Kenneth Walker III",
+          "team": null
+        },
+        {
+          "stat": "receivingYards",
+          "line": "3 REC, 75 YDS, 1 TD",
+          "player": "Eli Raridon",
+          "team": null
+        }
+      ],
       "kickoff_perth": "Tue, 22 Dec, 9:15 am"
     },
     {
@@ -1227,12 +1239,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 61,
+        "tempF": 60,
         "tempC": 16
       },
       "moneyline": {
-        "away": "-321",
-        "home": "+260"
+        "away": "-354",
+        "home": "+283"
       },
       "detail": "12/24 - 8:15 PM EST",
       "final": false,
@@ -1271,12 +1283,12 @@
       "clock": null,
       "weather": {
         "text": "Sunny",
-        "tempF": 31,
-        "tempC": -1
+        "tempF": 32,
+        "tempC": 0
       },
       "moneyline": {
-        "away": "+157",
-        "home": "-187"
+        "away": "+158",
+        "home": "-188"
       },
       "detail": "12/25 - 1:00 PM EST",
       "final": false,
@@ -1319,7 +1331,7 @@
         "tempC": 10
       },
       "moneyline": {
-        "away": "-173",
+        "away": "-174",
         "home": "+146"
       },
       "detail": "12/25 - 4:30 PM EST",
@@ -1341,7 +1353,7 @@
         "record": "12-2"
       },
       "line": "BUF -3",
-      "overUnder": 52.5,
+      "overUnder": 51.5,
       "venue": "Empower Field at Mile High",
       "city": "Denver",
       "tv": [
@@ -1359,12 +1371,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly cloudy",
-        "tempF": 45,
-        "tempC": 7
+        "tempF": 47,
+        "tempC": 8
       },
       "moneyline": {
-        "away": "+172",
-        "home": "-205"
+        "away": "+163",
+        "home": "-195"
       },
       "detail": "12/25 - 8:15 PM EST",
       "final": false,
@@ -1403,12 +1415,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly clear",
-        "tempF": 28,
-        "tempC": -2
+        "tempF": 31,
+        "tempC": -1
       },
       "moneyline": {
-        "away": "+261",
-        "home": "-322"
+        "away": "+252",
+        "home": "-310"
       },
       "detail": "12/26 - 8:00 PM EST",
       "final": false,
@@ -1451,8 +1463,8 @@
         "tempC": 11
       },
       "moneyline": {
-        "away": "-158",
-        "home": "+134"
+        "away": "-156",
+        "home": "+131"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1491,7 +1503,7 @@
       "clock": null,
       "weather": {
         "text": "Partly sunny",
-        "tempF": 73,
+        "tempF": 74,
         "tempC": 23
       },
       "moneyline": {
@@ -1539,8 +1551,8 @@
         "tempC": 16
       },
       "moneyline": {
-        "away": "+220",
-        "home": "-268"
+        "away": "+217",
+        "home": "-264"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1560,7 +1572,7 @@
         "winner": null,
         "record": "4-10"
       },
-      "line": "NO -6",
+      "line": "NO -6.5",
       "overUnder": 44.5,
       "venue": "Caesars Superdome",
       "city": "New Orleans",
@@ -1583,8 +1595,8 @@
         "tempC": 8
       },
       "moneyline": {
-        "away": "+134",
-        "home": "-159"
+        "away": "+110",
+        "home": "-130"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1602,9 +1614,9 @@
         "name": "New England Patriots",
         "score": null,
         "winner": null,
-        "record": "7-6"
+        "record": "8-6"
       },
-      "line": "NYJ -3",
+      "line": "NYJ -2.5",
       "overUnder": 40.5,
       "venue": "MetLife Stadium",
       "city": "East Rutherford",
@@ -1623,12 +1635,12 @@
       "clock": null,
       "weather": {
         "text": "Showers",
-        "tempF": 41,
-        "tempC": 5
+        "tempF": 42,
+        "tempC": 6
       },
       "moneyline": {
-        "away": "-150",
-        "home": "+127"
+        "away": "-154",
+        "home": "+130"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1649,7 +1661,7 @@
         "record": "8-6"
       },
       "line": "CAR -3",
-      "overUnder": 43.5,
+      "overUnder": 42.5,
       "venue": "Acrisure Stadium",
       "city": "Pittsburgh",
       "tv": [
@@ -1671,8 +1683,8 @@
         "tempC": 7
       },
       "moneyline": {
-        "away": "+117",
-        "home": "-139"
+        "away": "+123",
+        "home": "-146"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1692,7 +1704,7 @@
         "winner": null,
         "record": "8-6"
       },
-      "line": "BAL -2.5",
+      "line": "BAL -3",
       "overUnder": 40.5,
       "venue": "M&T Bank Stadium",
       "city": "Baltimore",
@@ -1715,8 +1727,8 @@
         "tempC": 14
       },
       "moneyline": {
-        "away": "+133",
-        "home": "-157"
+        "away": "+132",
+        "home": "-156"
       },
       "detail": "12/27 - 4:05 PM EST",
       "final": false,
@@ -1755,12 +1767,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 45,
-        "tempC": 7
+        "tempF": 47,
+        "tempC": 8
       },
       "moneyline": {
-        "away": "-155",
-        "home": "+131"
+        "away": "-167",
+        "home": "+140"
       },
       "detail": "12/27 - 4:25 PM EST",
       "final": false,
@@ -1770,7 +1782,7 @@
         "name": "Kansas City Chiefs",
         "score": null,
         "winner": null,
-        "record": "9-4"
+        "record": "9-5"
       },
       "away": {
         "id": "25",
@@ -1803,8 +1815,8 @@
         "tempC": 9
       },
       "moneyline": {
-        "away": "-208",
-        "home": "+173"
+        "away": "-205",
+        "home": "+172"
       },
       "detail": "12/27 - 8:20 PM EST",
       "final": false,
@@ -1824,7 +1836,7 @@
         "winner": null,
         "record": "10-4"
       },
-      "line": "JAX -4.5",
+      "line": "JAX -3.5",
       "overUnder": 53.5,
       "venue": "AT&T Stadium",
       "city": "Arlington",
@@ -1847,8 +1859,8 @@
         "tempC": 1
       },
       "moneyline": {
-        "away": "+225",
-        "home": "-274"
+        "away": "+227",
+        "home": "-276"
       },
       "detail": "12/28 - 8:15 PM EST",
       "final": false,
@@ -1869,7 +1881,7 @@
         "record": "8-5-1"
       },
       "line": "DET -6",
-      "overUnder": 49.5,
+      "overUnder": 48.5,
       "venue": "Ford Field",
       "city": "Detroit",
       "tv": [
