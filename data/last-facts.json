@@ -1,5 +1,5 @@
 {
-  "now_perth": "Wed, 23 Dec, 1:32 pm",
+  "now_perth": "Thu, 24 Dec, 2:52 am",
   "bengals_next": {
     "id": "401873145",
     "week": 16,
@@ -9,11 +9,11 @@
     "clock": null,
     "weather": {
       "text": "Cloudy",
-      "tempF": 47,
-      "tempC": 8
+      "tempF": 45,
+      "tempC": 7
     },
     "moneyline": {
-      "away": "-324",
+      "away": "-325",
       "home": "+262"
     },
     "detail": "12/26 - 4:30 PM EST",
@@ -289,6 +289,12 @@
   },
   "news_bengals": [
     {
+      "headline": "Best NFL players at 107 different skills: Top QB, WR, CB, more in specific traits",
+      "summary": "We named the NFL's best players in 107 specific skill areas. Where do Jordan Love, Darnell Washington, Fred Warner and others really stand out?",
+      "published": "2026-12-23T16:44:27Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50860461/best-nfl-players-107-different-skills-top-traits-stats-2026"
+    },
+    {
       "headline": "How renting a theater has become a Bengals holiday tradition",
       "summary": "Offensive tackle Orlando Brown rents a theater and plays holiday classics to bond with his teammates.",
       "published": "2026-12-23T02:02:40Z",
@@ -297,7 +303,7 @@
     {
       "headline": "Taylor defends leaving Bengals starters in blowout despite RB Brown's injury",
       "summary": "Bengals coach Zac Taylor defended his decision to leave his starters in the lopsided loss to the Panthers, during which Chase Brown sustained an ankle injury.",
-      "published": "2026-12-23T01:25:20Z",
+      "published": "2026-12-23T11:48:07Z",
       "url": "https://www.espn.com/nfl/story/_/id/50861307/taylor-defends-leaving-bengals-starters-blowout-injury"
     },
     {
@@ -329,15 +335,15 @@
       "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 ahead of Week 16, and Chargers-Dolphins will impact the No. 1 pick race.",
       "published": "2026-12-22T15:05:16Z",
       "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
-    },
-    {
-      "headline": "Denim and Santa suits: Kelce brothers headline NFL Week 15 arrivals",
-      "summary": "NFL players set the tone in Week 15 by arriving in style.",
-      "published": "2026-12-22T00:29:11Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15"
     }
   ],
   "news_opponent": [
+    {
+      "headline": "Best NFL players at 107 different skills: Top QB, WR, CB, more in specific traits",
+      "summary": "We named the NFL's best players in 107 specific skill areas. Where do Jordan Love, Darnell Washington, Fred Warner and others really stand out?",
+      "published": "2026-12-23T16:44:27Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50860461/best-nfl-players-107-different-skills-top-traits-stats-2026"
+    },
     {
       "headline": "Colts' CJ Allen, Grover Stewart to IR, done for season",
       "summary": "Colts linebacker CJ Allen and nose tackle Grover Stewart have been placed on injured reserve and are done for the season.",
@@ -379,12 +385,6 @@
       "summary": "Stephen Holder shares his reaction to the Colts' Sunday loss to the Titans.",
       "published": "2026-12-21T01:31:17Z",
       "url": "https://www.espn.com/video/clip/_/id/50843858/colts-lot-work-do-week-15-loss"
-    },
-    {
-      "headline": "How active NFL players continue to redefine all-time sack list",
-      "summary": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
-      "published": "2026-12-21T02:10:16Z",
-      "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald"
     }
   ],
   "league_week": 16,
@@ -1238,13 +1238,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Rain",
-        "tempF": 59,
-        "tempC": 15
+        "text": "Cloudy",
+        "tempF": 60,
+        "tempC": 16
       },
       "moneyline": {
-        "away": "-364",
-        "home": "+291"
+        "away": "-361",
+        "home": "+289"
       },
       "detail": "12/24 - 8:15 PM EST",
       "final": false,
@@ -1282,13 +1282,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Sunny",
-        "tempF": 32,
-        "tempC": 0
+        "text": "Mostly sunny",
+        "tempF": 31,
+        "tempC": -1
       },
       "moneyline": {
-        "away": "+153",
-        "home": "-182"
+        "away": "+148",
+        "home": "-176"
       },
       "detail": "12/25 - 1:00 PM EST",
       "final": false,
@@ -1327,12 +1327,12 @@
       "clock": null,
       "weather": {
         "text": "Partly sunny",
-        "tempF": 50,
-        "tempC": 10
+        "tempF": 53,
+        "tempC": 12
       },
       "moneyline": {
-        "away": "-180",
-        "home": "+151"
+        "away": "-175",
+        "home": "+147"
       },
       "detail": "12/25 - 4:30 PM EST",
       "final": false,
@@ -1375,8 +1375,8 @@
         "tempC": 8
       },
       "moneyline": {
-        "away": "+161",
-        "home": "-192"
+        "away": "+160",
+        "home": "-191"
       },
       "detail": "12/25 - 8:15 PM EST",
       "final": false,
@@ -1415,12 +1415,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly clear",
-        "tempF": 24,
-        "tempC": -4
+        "tempF": 22,
+        "tempC": -6
       },
       "moneyline": {
-        "away": "+259",
-        "home": "-320"
+        "away": "+255",
+        "home": "-314"
       },
       "detail": "12/26 - 8:00 PM EST",
       "final": false,
@@ -1458,13 +1458,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Partly sunny",
-        "tempF": 49,
-        "tempC": 9
+        "text": "Cloudy",
+        "tempF": 46,
+        "tempC": 8
       },
       "moneyline": {
-        "away": "-149",
-        "home": "+126"
+        "away": "-151",
+        "home": "+128"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1502,13 +1502,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 77,
-        "tempC": 25
+        "text": "Thunderstorms",
+        "tempF": 78,
+        "tempC": 26
       },
       "moneyline": {
-        "away": "-199",
-        "home": "+167"
+        "away": "-207",
+        "home": "+173"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1547,12 +1547,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 61,
+        "tempF": 60,
         "tempC": 16
       },
       "moneyline": {
-        "away": "+227",
-        "home": "-277"
+        "away": "+224",
+        "home": "-273"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1590,13 +1590,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly cloudy",
-        "tempF": 47,
+        "text": "Cloudy",
+        "tempF": 46,
         "tempC": 8
       },
       "moneyline": {
         "away": "+107",
-        "home": "-127"
+        "home": "-126"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1634,13 +1634,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly cloudy",
-        "tempF": 43,
-        "tempC": 6
+        "text": "Cloudy",
+        "tempF": 45,
+        "tempC": 7
       },
       "moneyline": {
-        "away": "-153",
-        "home": "+129"
+        "away": "-149",
+        "home": "+126"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1661,7 +1661,7 @@
         "record": "8-6"
       },
       "line": "CAR -3",
-      "overUnder": 43.5,
+      "overUnder": 42.5,
       "venue": "Acrisure Stadium",
       "city": "Pittsburgh",
       "tv": [
@@ -1678,13 +1678,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly cloudy",
-        "tempF": 48,
-        "tempC": 9
+        "text": "Cloudy",
+        "tempF": 47,
+        "tempC": 8
       },
       "moneyline": {
-        "away": "+123",
-        "home": "-146"
+        "away": "+132",
+        "home": "-156"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1722,7 +1722,7 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly sunny",
+        "text": "Sunny",
         "tempF": 56,
         "tempC": 13
       },
@@ -1748,7 +1748,7 @@
         "winner": null,
         "record": "3-11"
       },
-      "line": "LV -2.5",
+      "line": "LV -3",
       "overUnder": 51.5,
       "venue": "Allegiant Stadium",
       "city": "Las Vegas",
@@ -1766,13 +1766,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
+        "text": "Partly sunny",
         "tempF": 46,
         "tempC": 8
       },
       "moneyline": {
         "away": "-181",
-        "home": "+152"
+        "home": "+151"
       },
       "detail": "12/27 - 4:25 PM EST",
       "final": false,
@@ -1811,12 +1811,12 @@
       "clock": null,
       "weather": {
         "text": "Clear",
-        "tempF": 52,
-        "tempC": 11
+        "tempF": 49,
+        "tempC": 9
       },
       "moneyline": {
-        "away": "-209",
-        "home": "+175"
+        "away": "-205",
+        "home": "+171"
       },
       "detail": "12/27 - 8:20 PM EST",
       "final": false,
@@ -1854,13 +1854,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 34,
-        "tempC": 1
+        "text": "Cloudy",
+        "tempF": 37,
+        "tempC": 3
       },
       "moneyline": {
-        "away": "+199",
-        "home": "-240"
+        "away": "+212",
+        "home": "-257"
       },
       "detail": "12/28 - 8:15 PM EST",
       "final": false,
@@ -1880,7 +1880,7 @@
         "winner": null,
         "record": "8-5-1"
       },
-      "line": "DET -5.5",
+      "line": "DET -6",
       "overUnder": 50.5,
       "venue": "Ford Field",
       "city": "Detroit",
