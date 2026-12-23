@@ -1,5 +1,5 @@
 {
-  "now_perth": "Wed, 23 Dec, 2:59 am",
+  "now_perth": "Wed, 23 Dec, 1:32 pm",
   "bengals_next": {
     "id": "401873145",
     "week": 16,
@@ -9,12 +9,12 @@
     "clock": null,
     "weather": {
       "text": "Cloudy",
-      "tempF": 45,
-      "tempC": 7
+      "tempF": 47,
+      "tempC": 8
     },
     "moneyline": {
-      "away": "-329",
-      "home": "+266"
+      "away": "-324",
+      "home": "+262"
     },
     "detail": "12/26 - 4:30 PM EST",
     "final": false,
@@ -289,6 +289,30 @@
   },
   "news_bengals": [
     {
+      "headline": "How renting a theater has become a Bengals holiday tradition",
+      "summary": "Offensive tackle Orlando Brown rents a theater and plays holiday classics to bond with his teammates.",
+      "published": "2026-12-23T02:02:40Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50860455/bengals-orlando-brown-movies-holiday-spirit"
+    },
+    {
+      "headline": "Taylor defends leaving Bengals starters in blowout despite RB Brown's injury",
+      "summary": "Bengals coach Zac Taylor defended his decision to leave his starters in the lopsided loss to the Panthers, during which Chase Brown sustained an ankle injury.",
+      "published": "2026-12-23T01:25:20Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50861307/taylor-defends-leaving-bengals-starters-blowout-injury"
+    },
+    {
+      "headline": "Nick Allegretti, Dalton Risner reflect on memorable gifts from QBs",
+      "summary": "Nick Allegretti, Dalton Risner reflect on memorable gifts from QBs",
+      "published": "2026-12-22T19:51:02Z",
+      "url": "https://www.espn.com/video/clip/_/id/50860783/nick-allegretti-dalton-risner-reflect-memorable-gifts-qbs"
+    },
+    {
+      "headline": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
+      "summary": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
+      "published": "2026-12-22T20:08:48Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs"
+    },
+    {
       "headline": "Source: Bengals RB Chase Brown has ankle sprain, status in real doubt vs. Colts",
       "summary": "Bengals RB Chase Brown suffered an ankle sprain that puts his availability for the game vs. the Colts in real doubt, sources told NFL Network's Ian Rapoport",
       "published": "2026-12-22T17:28:04Z",
@@ -311,37 +335,13 @@
       "summary": "NFL players set the tone in Week 15 by arriving in style.",
       "published": "2026-12-22T00:29:11Z",
       "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15"
-    },
-    {
-      "headline": "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
-      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 16.",
-      "published": "2026-12-21T16:11:48Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50845192/2026-nfl-week-16-schedule-odds-point-spreads-totals"
-    },
-    {
-      "headline": "Can any NFL team beat the 49ers in the playoffs? Sizing up 12 contenders",
-      "summary": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
-      "published": "2026-12-21T16:53:00Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50838870/week-15-playoffs-beat-49ers-super-bowl-contenders-barnwell"
-    },
-    {
-      "headline": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
-      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
-      "published": "2026-12-21T05:40:18Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026"
-    },
-    {
-      "headline": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
-      "summary": "Check here for top moments and TDs from Week 15.",
-      "published": "2026-12-21T04:34:50Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026"
     }
   ],
   "news_opponent": [
     {
       "headline": "Colts' CJ Allen, Grover Stewart to IR, done for season",
-      "summary": "Colts linebacker CJ Allen and nose tackle Grover Stewart are being placed on injured reserve and are done for the season.",
-      "published": "2026-12-22T16:45:40Z",
+      "summary": "Colts linebacker CJ Allen and nose tackle Grover Stewart have been placed on injured reserve and are done for the season.",
+      "published": "2026-12-22T18:56:21Z",
       "url": "https://www.espn.com/nfl/story/_/id/50859041/colts-cj-allen-grover-stewart-ir-done-season"
     },
     {
@@ -1239,12 +1239,12 @@
       "clock": null,
       "weather": {
         "text": "Rain",
-        "tempF": 61,
-        "tempC": 16
+        "tempF": 59,
+        "tempC": 15
       },
       "moneyline": {
-        "away": "-354",
-        "home": "+284"
+        "away": "-364",
+        "home": "+291"
       },
       "detail": "12/24 - 8:15 PM EST",
       "final": false,
@@ -1283,12 +1283,12 @@
       "clock": null,
       "weather": {
         "text": "Sunny",
-        "tempF": 31,
-        "tempC": -1
+        "tempF": 32,
+        "tempC": 0
       },
       "moneyline": {
-        "away": "+158",
-        "home": "-189"
+        "away": "+153",
+        "home": "-182"
       },
       "detail": "12/25 - 1:00 PM EST",
       "final": false,
@@ -1371,7 +1371,7 @@
       "clock": null,
       "weather": {
         "text": "Mostly cloudy",
-        "tempF": 47,
+        "tempF": 46,
         "tempC": 8
       },
       "moneyline": {
@@ -1415,12 +1415,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly clear",
-        "tempF": 26,
-        "tempC": -3
+        "tempF": 24,
+        "tempC": -4
       },
       "moneyline": {
-        "away": "+257",
-        "home": "-317"
+        "away": "+259",
+        "home": "-320"
       },
       "detail": "12/26 - 8:00 PM EST",
       "final": false,
@@ -1459,12 +1459,12 @@
       "clock": null,
       "weather": {
         "text": "Partly sunny",
-        "tempF": 51,
-        "tempC": 11
+        "tempF": 49,
+        "tempC": 9
       },
       "moneyline": {
-        "away": "-150",
-        "home": "+127"
+        "away": "-149",
+        "home": "+126"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1503,12 +1503,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 74,
-        "tempC": 23
+        "tempF": 77,
+        "tempC": 25
       },
       "moneyline": {
-        "away": "-217",
-        "home": "+181"
+        "away": "-199",
+        "home": "+167"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1551,8 +1551,8 @@
         "tempC": 16
       },
       "moneyline": {
-        "away": "+224",
-        "home": "-273"
+        "away": "+227",
+        "home": "-277"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1572,7 +1572,7 @@
         "winner": null,
         "record": "4-10"
       },
-      "line": "NO -6.5",
+      "line": "NO -6",
       "overUnder": 44.5,
       "venue": "Caesars Superdome",
       "city": "New Orleans",
@@ -1591,12 +1591,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly cloudy",
-        "tempF": 48,
-        "tempC": 9
+        "tempF": 47,
+        "tempC": 8
       },
       "moneyline": {
-        "away": "+111",
-        "home": "-132"
+        "away": "+107",
+        "home": "-127"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1635,12 +1635,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly cloudy",
-        "tempF": 45,
-        "tempC": 7
+        "tempF": 43,
+        "tempC": 6
       },
       "moneyline": {
-        "away": "-152",
-        "home": "+128"
+        "away": "-153",
+        "home": "+129"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1661,7 +1661,7 @@
         "record": "8-6"
       },
       "line": "CAR -3",
-      "overUnder": 42.5,
+      "overUnder": 43.5,
       "venue": "Acrisure Stadium",
       "city": "Pittsburgh",
       "tv": [
@@ -1684,7 +1684,7 @@
       },
       "moneyline": {
         "away": "+123",
-        "home": "-145"
+        "home": "-146"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1727,8 +1727,8 @@
         "tempC": 13
       },
       "moneyline": {
-        "away": "+130",
-        "home": "-154"
+        "away": "+127",
+        "home": "-150"
       },
       "detail": "12/27 - 4:05 PM EST",
       "final": false,
@@ -1771,8 +1771,8 @@
         "tempC": 8
       },
       "moneyline": {
-        "away": "-173",
-        "home": "+145"
+        "away": "-181",
+        "home": "+152"
       },
       "detail": "12/27 - 4:25 PM EST",
       "final": false,
@@ -1811,12 +1811,12 @@
       "clock": null,
       "weather": {
         "text": "Clear",
-        "tempF": 53,
-        "tempC": 12
+        "tempF": 52,
+        "tempC": 11
       },
       "moneyline": {
         "away": "-209",
-        "home": "+174"
+        "home": "+175"
       },
       "detail": "12/27 - 8:20 PM EST",
       "final": false,
@@ -1855,12 +1855,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 33,
+        "tempF": 34,
         "tempC": 1
       },
       "moneyline": {
-        "away": "+207",
-        "home": "-250"
+        "away": "+199",
+        "home": "-240"
       },
       "detail": "12/28 - 8:15 PM EST",
       "final": false,
