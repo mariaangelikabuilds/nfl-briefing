@@ -1,5 +1,5 @@
 {
-  "now_perth": "Thu, 24 Dec, 1:37 pm",
+  "now_perth": "Fri, 25 Dec, 2:32 am",
   "bengals_next": {
     "id": "401873145",
     "week": 16,
@@ -13,8 +13,8 @@
       "tempC": 8
     },
     "moneyline": {
-      "away": "-351",
-      "home": "+281"
+      "away": "-384",
+      "home": "+305"
     },
     "detail": "12/26 - 4:30 PM EST",
     "final": false,
@@ -289,16 +289,28 @@
   },
   "news_bengals": [
     {
-      "headline": "Joe Burrow gives Christmas gift to offensive linemen centuries in the making",
-      "summary": "The Cincinnati Bengals QB had previously given samurai swords and fossils to his protectors.",
-      "published": "2026-12-24T00:01:00Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50869068/joe-burrow-crystals-bengals-gift"
+      "headline": "Antonio Brown, putting troubles behind him, tries stand-up comedy",
+      "summary": "Weekend debut at Harvard Square club draws raucous crowd and call-in from Bill Belichick",
+      "published": "2026-12-24T14:43:15Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50868984/antonio-brown-felony-bankrupt-stand-comedy-belichick"
+    },
+    {
+      "headline": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
+      "summary": "Get ready for Bills-Broncos, 49ers-Chiefs and more. We have picks, predictions and more for the 16 games this week -- including three Christmas Day matchups.",
+      "published": "2026-12-24T11:35:19Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026"
     },
     {
       "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
       "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
-      "published": "2026-12-23T19:05:25Z",
+      "published": "2026-12-24T11:10:04Z",
       "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
+    },
+    {
+      "headline": "Joe Burrow gives Christmas gift to offensive linemen centuries in the making",
+      "summary": "The Cincinnati Bengals QB had previously given samurai swords and fossils to his protectors.",
+      "published": "2026-12-24T00:01:00Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50869068/joe-burrow-crystals-bengals-gift"
     },
     {
       "headline": "Best NFL players at 107 different skills: Top QB, WR, CB, more in specific traits",
@@ -323,21 +335,15 @@
       "summary": "Nick Allegretti, Dalton Risner reflect on memorable gifts from QBs",
       "published": "2026-12-22T19:51:02Z",
       "url": "https://www.espn.com/video/clip/_/id/50860783/nick-allegretti-dalton-risner-reflect-memorable-gifts-qbs"
-    },
-    {
-      "headline": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
-      "summary": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
-      "published": "2026-12-22T20:08:48Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs"
-    },
-    {
-      "headline": "Source: Bengals RB Chase Brown has ankle sprain, status in real doubt vs. Colts",
-      "summary": "Bengals RB Chase Brown suffered an ankle sprain that puts his availability for the game vs. the Colts in real doubt, sources told NFL Network's Ian Rapoport",
-      "published": "2026-12-22T17:28:04Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50858667/source-bengals-rb-chase-brown-ankle-sprain"
     }
   ],
   "news_opponent": [
+    {
+      "headline": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
+      "summary": "Get ready for Bills-Broncos, 49ers-Chiefs and more. We have picks, predictions and more for the 16 games this week -- including three Christmas Day matchups.",
+      "published": "2026-12-24T11:35:19Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026"
+    },
     {
       "headline": "Best NFL players at 107 different skills: Top QB, WR, CB, more in specific traits",
       "summary": "We named the NFL's best players in 107 specific skill areas. Where do Jordan Love, Darnell Washington, Fred Warner and others really stand out?",
@@ -379,12 +385,6 @@
       "summary": "Check here for top moments and TDs from Week 15.",
       "published": "2026-12-21T04:34:50Z",
       "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026"
-    },
-    {
-      "headline": "Colts have a lot of work to do after Week 15 loss",
-      "summary": "Stephen Holder shares his reaction to the Colts' Sunday loss to the Titans.",
-      "published": "2026-12-21T01:31:17Z",
-      "url": "https://www.espn.com/video/clip/_/id/50843858/colts-lot-work-do-week-15-loss"
     }
   ],
   "league_week": 16,
@@ -1238,13 +1238,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
+        "text": "Rain",
         "tempF": 58,
         "tempC": 14
       },
       "moneyline": {
-        "away": "-325",
-        "home": "+262"
+        "away": "-298",
+        "home": "+243"
       },
       "detail": "12/24 - 8:15 PM EST",
       "final": false,
@@ -1264,7 +1264,7 @@
         "winner": null,
         "record": "5-9"
       },
-      "line": "HOU -7",
+      "line": "HOU -6.5",
       "overUnder": 35.5,
       "venue": "Lincoln Financial Field",
       "city": "Philadelphia",
@@ -1283,7 +1283,7 @@
       "clock": null,
       "weather": {
         "text": "Mostly sunny",
-        "tempF": 31,
+        "tempF": 30,
         "tempC": -1
       },
       "moneyline": {
@@ -1370,8 +1370,8 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Rain",
-        "tempF": 47,
+        "text": "Showers",
+        "tempF": 46,
         "tempC": 8
       },
       "moneyline": {
@@ -1397,7 +1397,7 @@
         "record": "8-6"
       },
       "line": "SEA -3.5",
-      "overUnder": 40.5,
+      "overUnder": 38.5,
       "venue": "Lumen Field",
       "city": "Seattle",
       "tv": [
@@ -1414,13 +1414,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly clear",
-        "tempF": 24,
-        "tempC": -4
+        "text": "Clear",
+        "tempF": 22,
+        "tempC": -6
       },
       "moneyline": {
-        "away": "+272",
-        "home": "-338"
+        "away": "+265",
+        "home": "-328"
       },
       "detail": "12/26 - 8:00 PM EST",
       "final": false,
@@ -1463,8 +1463,8 @@
         "tempC": 7
       },
       "moneyline": {
-        "away": "-149",
-        "home": "+126"
+        "away": "-153",
+        "home": "+129"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1502,13 +1502,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Thunderstorms",
-        "tempF": 78,
-        "tempC": 26
+        "text": "Showers",
+        "tempF": 77,
+        "tempC": 25
       },
       "moneyline": {
-        "away": "-211",
-        "home": "+176"
+        "away": "-210",
+        "home": "+175"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1529,7 +1529,7 @@
         "record": "2-12"
       },
       "line": "LAC -4.5",
-      "overUnder": 41.5,
+      "overUnder": 42.5,
       "venue": "Hard Rock Stadium",
       "city": "Miami Gardens",
       "tv": [
@@ -1546,9 +1546,9 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 59,
-        "tempC": 15
+        "text": "Partly sunny",
+        "tempF": 58,
+        "tempC": 14
       },
       "moneyline": {
         "away": "+227",
@@ -1591,12 +1591,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 48,
-        "tempC": 9
+        "tempF": 47,
+        "tempC": 8
       },
       "moneyline": {
-        "away": "+119",
-        "home": "-141"
+        "away": "+125",
+        "home": "-148"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1616,7 +1616,7 @@
         "winner": null,
         "record": "8-6"
       },
-      "line": "NYJ -2.5",
+      "line": "NYJ -3",
       "overUnder": 41.5,
       "venue": "MetLife Stadium",
       "city": "East Rutherford",
@@ -1634,13 +1634,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
-        "tempF": 45,
+        "text": "Showers",
+        "tempF": 44,
         "tempC": 7
       },
       "moneyline": {
-        "away": "-157",
-        "home": "+132"
+        "away": "-151",
+        "home": "+128"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1678,13 +1678,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
-        "tempF": 47,
-        "tempC": 8
+        "text": "Rain",
+        "tempF": 44,
+        "tempC": 7
       },
       "moneyline": {
-        "away": "+131",
-        "home": "-155"
+        "away": "+126",
+        "home": "-149"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1723,12 +1723,12 @@
       "clock": null,
       "weather": {
         "text": "Sunny",
-        "tempF": 56,
-        "tempC": 13
+        "tempF": 57,
+        "tempC": 14
       },
       "moneyline": {
-        "away": "+132",
-        "home": "-157"
+        "away": "+129",
+        "home": "-153"
       },
       "detail": "12/27 - 4:05 PM EST",
       "final": false,
@@ -1767,12 +1767,12 @@
       "clock": null,
       "weather": {
         "text": "Partly sunny",
-        "tempF": 50,
-        "tempC": 10
+        "tempF": 47,
+        "tempC": 8
       },
       "moneyline": {
-        "away": "-177",
-        "home": "+149"
+        "away": "-182",
+        "home": "+152"
       },
       "detail": "12/27 - 4:25 PM EST",
       "final": false,
@@ -1815,8 +1815,8 @@
         "tempC": 11
       },
       "moneyline": {
-        "away": "-202",
-        "home": "+169"
+        "away": "-204",
+        "home": "+171"
       },
       "detail": "12/27 - 8:20 PM EST",
       "final": false,
@@ -1855,12 +1855,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 32,
-        "tempC": 0
+        "tempF": 28,
+        "tempC": -2
       },
       "moneyline": {
-        "away": "+215",
-        "home": "-261"
+        "away": "+227",
+        "home": "-277"
       },
       "detail": "12/28 - 8:15 PM EST",
       "final": false,
