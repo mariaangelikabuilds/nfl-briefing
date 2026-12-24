@@ -1,5 +1,5 @@
 {
-  "now_perth": "Thu, 24 Dec, 2:52 am",
+  "now_perth": "Thu, 24 Dec, 1:37 pm",
   "bengals_next": {
     "id": "401873145",
     "week": 16,
@@ -9,12 +9,12 @@
     "clock": null,
     "weather": {
       "text": "Cloudy",
-      "tempF": 45,
-      "tempC": 7
+      "tempF": 46,
+      "tempC": 8
     },
     "moneyline": {
-      "away": "-325",
-      "home": "+262"
+      "away": "-351",
+      "home": "+281"
     },
     "detail": "12/26 - 4:30 PM EST",
     "final": false,
@@ -34,7 +34,7 @@
       "winner": null,
       "record": "9-5"
     },
-    "line": "CIN -7",
+    "line": "CIN -7.5",
     "overUnder": 53.5,
     "venue": "Lucas Oil Stadium",
     "city": "Indianapolis",
@@ -289,6 +289,18 @@
   },
   "news_bengals": [
     {
+      "headline": "Joe Burrow gives Christmas gift to offensive linemen centuries in the making",
+      "summary": "The Cincinnati Bengals QB had previously given samurai swords and fossils to his protectors.",
+      "published": "2026-12-24T00:01:00Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50869068/joe-burrow-crystals-bengals-gift"
+    },
+    {
+      "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+      "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
+      "published": "2026-12-23T19:05:25Z",
+      "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
+    },
+    {
       "headline": "Best NFL players at 107 different skills: Top QB, WR, CB, more in specific traits",
       "summary": "We named the NFL's best players in 107 specific skill areas. Where do Jordan Love, Darnell Washington, Fred Warner and others really stand out?",
       "published": "2026-12-23T16:44:27Z",
@@ -323,18 +335,6 @@
       "summary": "Bengals RB Chase Brown suffered an ankle sprain that puts his availability for the game vs. the Colts in real doubt, sources told NFL Network's Ian Rapoport",
       "published": "2026-12-22T17:28:04Z",
       "url": "https://www.espn.com/nfl/story/_/id/50858667/source-bengals-rb-chase-brown-ankle-sprain"
-    },
-    {
-      "headline": "NFL Power Rankings: Stacking 32 teams for Week 16, plus offseason wish lists",
-      "summary": "How does every NFL team stack up heading into Week 16? We made our 1-32 ranking and picked the No. 1 thing on each team's offseason wish list.",
-      "published": "2026-12-22T15:28:24Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50850166/nfl-power-rankings-week-16-offseason-signings-trades-draft"
-    },
-    {
-      "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 15",
-      "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 ahead of Week 16, and Chargers-Dolphins will impact the No. 1 pick race.",
-      "published": "2026-12-22T15:05:16Z",
-      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
     }
   ],
   "news_opponent": [
@@ -1239,12 +1239,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 60,
-        "tempC": 16
+        "tempF": 58,
+        "tempC": 14
       },
       "moneyline": {
-        "away": "-361",
-        "home": "+289"
+        "away": "-325",
+        "home": "+262"
       },
       "detail": "12/24 - 8:15 PM EST",
       "final": false,
@@ -1265,7 +1265,7 @@
         "record": "5-9"
       },
       "line": "HOU -7",
-      "overUnder": 36.5,
+      "overUnder": 35.5,
       "venue": "Lincoln Financial Field",
       "city": "Philadelphia",
       "tv": [
@@ -1287,8 +1287,8 @@
         "tempC": -1
       },
       "moneyline": {
-        "away": "+148",
-        "home": "-176"
+        "away": "+145",
+        "home": "-172"
       },
       "detail": "12/25 - 1:00 PM EST",
       "final": false,
@@ -1331,8 +1331,8 @@
         "tempC": 12
       },
       "moneyline": {
-        "away": "-175",
-        "home": "+147"
+        "away": "-176",
+        "home": "+148"
       },
       "detail": "12/25 - 4:30 PM EST",
       "final": false,
@@ -1370,13 +1370,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly cloudy",
-        "tempF": 46,
+        "text": "Rain",
+        "tempF": 47,
         "tempC": 8
       },
       "moneyline": {
-        "away": "+160",
-        "home": "-191"
+        "away": "+174",
+        "home": "-208"
       },
       "detail": "12/25 - 8:15 PM EST",
       "final": false,
@@ -1415,12 +1415,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly clear",
-        "tempF": 22,
-        "tempC": -6
+        "tempF": 24,
+        "tempC": -4
       },
       "moneyline": {
-        "away": "+255",
-        "home": "-314"
+        "away": "+272",
+        "home": "-338"
       },
       "detail": "12/26 - 8:00 PM EST",
       "final": false,
@@ -1459,12 +1459,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 46,
-        "tempC": 8
+        "tempF": 45,
+        "tempC": 7
       },
       "moneyline": {
-        "away": "-151",
-        "home": "+128"
+        "away": "-149",
+        "home": "+126"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1507,8 +1507,8 @@
         "tempC": 26
       },
       "moneyline": {
-        "away": "-207",
-        "home": "+173"
+        "away": "-211",
+        "home": "+176"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1547,12 +1547,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 60,
-        "tempC": 16
+        "tempF": 59,
+        "tempC": 15
       },
       "moneyline": {
-        "away": "+224",
-        "home": "-273"
+        "away": "+227",
+        "home": "-277"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1572,7 +1572,7 @@
         "winner": null,
         "record": "4-10"
       },
-      "line": "NO -6",
+      "line": "NO -6.5",
       "overUnder": 44.5,
       "venue": "Caesars Superdome",
       "city": "New Orleans",
@@ -1591,12 +1591,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 46,
-        "tempC": 8
+        "tempF": 48,
+        "tempC": 9
       },
       "moneyline": {
-        "away": "+107",
-        "home": "-126"
+        "away": "+119",
+        "home": "-141"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1616,8 +1616,8 @@
         "winner": null,
         "record": "8-6"
       },
-      "line": "NYJ -1.5",
-      "overUnder": 40.5,
+      "line": "NYJ -2.5",
+      "overUnder": 41.5,
       "venue": "MetLife Stadium",
       "city": "East Rutherford",
       "tv": [
@@ -1639,8 +1639,8 @@
         "tempC": 7
       },
       "moneyline": {
-        "away": "-149",
-        "home": "+126"
+        "away": "-157",
+        "home": "+132"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1683,8 +1683,8 @@
         "tempC": 8
       },
       "moneyline": {
-        "away": "+132",
-        "home": "-156"
+        "away": "+131",
+        "home": "-155"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1705,7 +1705,7 @@
         "record": "8-6"
       },
       "line": "BAL -3",
-      "overUnder": 40.5,
+      "overUnder": 41.5,
       "venue": "M&T Bank Stadium",
       "city": "Baltimore",
       "tv": [
@@ -1727,8 +1727,8 @@
         "tempC": 13
       },
       "moneyline": {
-        "away": "+127",
-        "home": "-150"
+        "away": "+132",
+        "home": "-157"
       },
       "detail": "12/27 - 4:05 PM EST",
       "final": false,
@@ -1767,12 +1767,12 @@
       "clock": null,
       "weather": {
         "text": "Partly sunny",
-        "tempF": 46,
-        "tempC": 8
+        "tempF": 50,
+        "tempC": 10
       },
       "moneyline": {
-        "away": "-181",
-        "home": "+151"
+        "away": "-177",
+        "home": "+149"
       },
       "detail": "12/27 - 4:25 PM EST",
       "final": false,
@@ -1793,7 +1793,7 @@
         "record": "13-1"
       },
       "line": "SF -3",
-      "overUnder": 46.5,
+      "overUnder": 47.5,
       "venue": "Arrowhead Stadium",
       "city": "Kansas City",
       "tv": [
@@ -1811,12 +1811,12 @@
       "clock": null,
       "weather": {
         "text": "Clear",
-        "tempF": 49,
-        "tempC": 9
+        "tempF": 51,
+        "tempC": 11
       },
       "moneyline": {
-        "away": "-205",
-        "home": "+171"
+        "away": "-202",
+        "home": "+169"
       },
       "detail": "12/27 - 8:20 PM EST",
       "final": false,
@@ -1855,12 +1855,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 37,
-        "tempC": 3
+        "tempF": 32,
+        "tempC": 0
       },
       "moneyline": {
-        "away": "+212",
-        "home": "-257"
+        "away": "+215",
+        "home": "-261"
       },
       "detail": "12/28 - 8:15 PM EST",
       "final": false,
