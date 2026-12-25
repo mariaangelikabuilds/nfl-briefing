@@ -227,6 +227,16 @@
     "401873140"
   ],
   "briefing": {
+    "league": {
+      "lines": [
+        "Christmas slate on Netflix: Packers at Bears, 2:00 am Perth Saturday, CHI -3, total 47.5. Bills at Broncos follows at 5:30 am, BUF -3, total 52.5, with Buffalo 12-2 and Denver 11-3.",
+        "Rams at Seahawks Saturday 9:15 am Perth, SEA -3.5 and a total of just 38.5. Both at 9-5 and 8-6 in a tight NFC West.",
+        "49ers at Chiefs Monday 5:25 am Perth. San Francisco is 13-1 after beating the Chargers 31-21, Kansas City 9-5 after losing 23-20 at home to New England. SF -3.",
+        "AFC North elsewhere: Panthers at Steelers with CAR -3 in Pittsburgh, and Browns at Ravens with BAL -3. Pittsburgh is 8-5-1 after a 13-13 overtime draw with Baltimore.",
+        "Texans beat the Eagles 17-13 on Thursday. Philadelphia falls to 4-11, Houston to 6-9.",
+        "Jaguars at Cowboys Monday 9:20 am Perth, JAX -3.5, total 54.5. Jacksonville is 10-4 after a 16-10 win in Houston."
+      ]
+    },
     "pregame": {
       "matchup_read": "Bengals at Colts, Sunday 5:30 am Perth, Lucas Oil, CIN -7.5 and a total of 53.5. Cincinnati is 9-5 off a 45-20 beating in Charlotte. Indianapolis is 4-10 and coming off a 20-14 loss in Tennessee.",
       "storylines": [
@@ -253,17 +263,7 @@
       "division_meaning": "Still first at 9-5. Pittsburgh tied Baltimore 13-13 and sits 8-5-1, Cleveland lost to the Giants and is 8-6, Baltimore 4-9-1. Cincinnati's +61 differential is the best in the North.",
       "the_take": "A 45-20 loss on the road doesn't cost them the lead, but 0-3 in the red zone is the thing to fix. Ben Baby's piece asking what went wrong frames the last few weeks, not just this one."
     },
-    "postgame_for": "401873129",
-    "league": {
-      "lines": [
-        "Christmas slate on Netflix: Packers at Bears, 2:00 am Perth Saturday, CHI -3, total 47.5. Bills at Broncos follows at 5:30 am, BUF -3, total 52.5, with Buffalo 12-2 and Denver 11-3.",
-        "Rams at Seahawks Saturday 9:15 am Perth, SEA -3.5 and a total of just 38.5. Both at 9-5 and 8-6 in a tight NFC West.",
-        "49ers at Chiefs Monday 5:25 am Perth. San Francisco is 13-1 after beating the Chargers 31-21, Kansas City 9-5 after losing 23-20 at home to New England. SF -3.",
-        "AFC North elsewhere: Panthers at Steelers with CAR -3 in Pittsburgh, and Browns at Ravens with BAL -3. Pittsburgh is 8-5-1 after a 13-13 overtime draw with Baltimore.",
-        "Texans beat the Eagles 17-13 on Thursday. Philadelphia falls to 4-11, Houston to 6-9.",
-        "Jaguars at Cowboys Monday 9:20 am Perth, JAX -3.5, total 54.5. Jacksonville is 10-4 after a 16-10 win in Houston."
-      ]
-    }
+    "postgame_for": "401873129"
   },
   "written_at": "2026-12-25T05:25:04.253Z",
   "last_error": null
