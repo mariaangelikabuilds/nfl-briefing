@@ -1,5 +1,5 @@
 {
-  "now_perth": "Fri, 25 Dec, 2:32 am",
+  "now_perth": "Fri, 25 Dec, 1:25 pm",
   "bengals_next": {
     "id": "401873145",
     "week": 16,
@@ -13,8 +13,8 @@
       "tempC": 8
     },
     "moneyline": {
-      "away": "-384",
-      "home": "+305"
+      "away": "-396",
+      "home": "+313"
     },
     "detail": "12/26 - 4:30 PM EST",
     "final": false,
@@ -100,7 +100,7 @@
     ],
     "kickoff_perth": "Mon, 21 Dec, 2:00 am"
   },
-  "write_pregame": false,
+  "write_pregame": true,
   "write_postgame": false,
   "division": {
     "name": "AFC North",
@@ -289,6 +289,36 @@
   },
   "news_bengals": [
     {
+      "headline": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
+      "summary": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
+      "published": "2026-12-25T03:04:19Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms"
+    },
+    {
+      "headline": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
+      "summary": "NFL players set the tone in Week 16 by arriving in style.",
+      "published": "2026-12-24T23:59:07Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
+    },
+    {
+      "headline": "Is Saturday a statement game for Brown?",
+      "summary": "Ben Baby on why the Colts' matchup is a big game for RB Chase Brown.",
+      "published": "2026-12-24T22:17:04Z",
+      "url": "https://www.espn.com/video/clip/_/id/50875205/is-saturday-statement-game-brown"
+    },
+    {
+      "headline": "Bengals' Chase Brown (ankle) questionable but trending toward playing vs. Colts",
+      "summary": "Bengals running back Chase Brown (ankle) is questionable but trending toward playing Sunday vs. the Colts after being a full participant at practice on Wednesday.",
+      "published": "2026-12-24T21:24:39Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50874917/bengals-rb-chase-brown-ankle-questionable-vs-colts"
+    },
+    {
+      "headline": "Bengals see Week 16 matchup against Colts as the start of their playoff drive",
+      "summary": "— The Cincinnati Bengals certainly understand how critical this week's game at Indianapolis could be.",
+      "published": "2026-12-24T19:01:33Z",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873145"
+    },
+    {
       "headline": "Antonio Brown, putting troubles behind him, tries stand-up comedy",
       "summary": "Weekend debut at Harvard Square club draws raucous crowd and call-in from Bill Belichick",
       "published": "2026-12-24T14:43:15Z",
@@ -305,39 +335,27 @@
       "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
       "published": "2026-12-24T11:10:04Z",
       "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
-    },
-    {
-      "headline": "Joe Burrow gives Christmas gift to offensive linemen centuries in the making",
-      "summary": "The Cincinnati Bengals QB had previously given samurai swords and fossils to his protectors.",
-      "published": "2026-12-24T00:01:00Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50869068/joe-burrow-crystals-bengals-gift"
-    },
-    {
-      "headline": "Best NFL players at 107 different skills: Top QB, WR, CB, more in specific traits",
-      "summary": "We named the NFL's best players in 107 specific skill areas. Where do Jordan Love, Darnell Washington, Fred Warner and others really stand out?",
-      "published": "2026-12-23T16:44:27Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50860461/best-nfl-players-107-different-skills-top-traits-stats-2026"
-    },
-    {
-      "headline": "How renting a theater has become a Bengals holiday tradition",
-      "summary": "Offensive tackle Orlando Brown rents a theater and plays holiday classics to bond with his teammates.",
-      "published": "2026-12-23T02:02:40Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50860455/bengals-orlando-brown-movies-holiday-spirit"
-    },
-    {
-      "headline": "Taylor defends leaving Bengals starters in blowout despite RB Brown's injury",
-      "summary": "Bengals coach Zac Taylor defended his decision to leave his starters in the lopsided loss to the Panthers, during which Chase Brown sustained an ankle injury.",
-      "published": "2026-12-23T11:48:07Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50861307/taylor-defends-leaving-bengals-starters-blowout-injury"
-    },
-    {
-      "headline": "Nick Allegretti, Dalton Risner reflect on memorable gifts from QBs",
-      "summary": "Nick Allegretti, Dalton Risner reflect on memorable gifts from QBs",
-      "published": "2026-12-22T19:51:02Z",
-      "url": "https://www.espn.com/video/clip/_/id/50860783/nick-allegretti-dalton-risner-reflect-memorable-gifts-qbs"
     }
   ],
   "news_opponent": [
+    {
+      "headline": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
+      "summary": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
+      "published": "2026-12-25T03:04:19Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms"
+    },
+    {
+      "headline": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
+      "summary": "NFL players set the tone in Week 16 by arriving in style.",
+      "published": "2026-12-24T23:59:07Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
+    },
+    {
+      "headline": "Bengals see Week 16 matchup against Colts as the start of their playoff drive",
+      "summary": "— The Cincinnati Bengals certainly understand how critical this week's game at Indianapolis could be.",
+      "published": "2026-12-24T19:01:33Z",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873145"
+    },
     {
       "headline": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
       "summary": "Get ready for Bills-Broncos, 49ers-Chiefs and more. We have picks, predictions and more for the 16 games this week -- including three Christmas Day matchups.",
@@ -367,24 +385,6 @@
       "summary": "NFL players set the tone in Week 15 by arriving in style.",
       "published": "2026-12-22T00:29:11Z",
       "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15"
-    },
-    {
-      "headline": "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
-      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 16.",
-      "published": "2026-12-21T16:11:48Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50845192/2026-nfl-week-16-schedule-odds-point-spreads-totals"
-    },
-    {
-      "headline": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
-      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
-      "published": "2026-12-21T05:40:18Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026"
-    },
-    {
-      "headline": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
-      "summary": "Check here for top moments and TDs from Week 15.",
-      "published": "2026-12-21T04:34:50Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026"
     }
   ],
   "league_week": 16,
@@ -1235,43 +1235,55 @@
       "week": 16,
       "kickoff": "2026-12-25T01:15Z",
       "timeValid": true,
-      "state": "pre",
+      "state": "post",
       "clock": null,
-      "weather": {
-        "text": "Rain",
-        "tempF": 58,
-        "tempC": 14
-      },
-      "moneyline": {
-        "away": "-298",
-        "home": "+243"
-      },
-      "detail": "12/24 - 8:15 PM EST",
-      "final": false,
+      "weather": null,
+      "moneyline": null,
+      "detail": "Final",
+      "final": true,
       "home": {
         "id": "21",
         "abbr": "PHI",
         "name": "Philadelphia Eagles",
-        "score": null,
-        "winner": null,
-        "record": "4-10"
+        "score": 13,
+        "winner": false,
+        "record": "4-11"
       },
       "away": {
         "id": "34",
         "abbr": "HOU",
         "name": "Houston Texans",
-        "score": null,
-        "winner": null,
-        "record": "5-9"
+        "score": 17,
+        "winner": true,
+        "record": "6-9"
       },
-      "line": "HOU -6.5",
-      "overUnder": 35.5,
+      "line": null,
+      "overUnder": null,
       "venue": "Lincoln Financial Field",
       "city": "Philadelphia",
       "tv": [
         "Prime Video"
       ],
-      "leaders": [],
+      "leaders": [
+        {
+          "stat": "passingYards",
+          "line": "14/26, 119 YDS",
+          "player": "Tanner McKee",
+          "team": null
+        },
+        {
+          "stat": "rushingYards",
+          "line": "12 CAR, 69 YDS, 1 TD",
+          "player": "Tank Bigsby",
+          "team": null
+        },
+        {
+          "stat": "receivingYards",
+          "line": "6 REC, 66 YDS, 1 TD",
+          "player": "Marvin Harrison Jr.",
+          "team": null
+        }
+      ],
       "kickoff_perth": "Fri, 25 Dec, 9:15 am"
     },
     {
@@ -1287,8 +1299,8 @@
         "tempC": -1
       },
       "moneyline": {
-        "away": "+145",
-        "home": "-172"
+        "away": "+143",
+        "home": "-170"
       },
       "detail": "12/25 - 1:00 PM EST",
       "final": false,
@@ -1308,8 +1320,8 @@
         "winner": null,
         "record": "8-6"
       },
-      "line": "CHI -3.5",
-      "overUnder": 48.5,
+      "line": "CHI -3",
+      "overUnder": 47.5,
       "venue": "Soldier Field",
       "city": "Chicago",
       "tv": [
@@ -1327,12 +1339,12 @@
       "clock": null,
       "weather": {
         "text": "Partly sunny",
-        "tempF": 53,
-        "tempC": 12
+        "tempF": 52,
+        "tempC": 11
       },
       "moneyline": {
-        "away": "-176",
-        "home": "+148"
+        "away": "-178",
+        "home": "+149"
       },
       "detail": "12/25 - 4:30 PM EST",
       "final": false,
@@ -1370,13 +1382,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Showers",
+        "text": "Partly cloudy",
         "tempF": 46,
         "tempC": 8
       },
       "moneyline": {
-        "away": "+174",
-        "home": "-208"
+        "away": "+173",
+        "home": "-207"
       },
       "detail": "12/25 - 8:15 PM EST",
       "final": false,
@@ -1415,7 +1427,7 @@
       "clock": null,
       "weather": {
         "text": "Clear",
-        "tempF": 22,
+        "tempF": 21,
         "tempC": -6
       },
       "moneyline": {
@@ -1459,11 +1471,11 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 45,
-        "tempC": 7
+        "tempF": 47,
+        "tempC": 8
       },
       "moneyline": {
-        "away": "-153",
+        "away": "-152",
         "home": "+129"
       },
       "detail": "12/27 - 1:00 PM EST",
@@ -1503,11 +1515,11 @@
       "clock": null,
       "weather": {
         "text": "Showers",
-        "tempF": 77,
-        "tempC": 25
+        "tempF": 76,
+        "tempC": 24
       },
       "moneyline": {
-        "away": "-210",
+        "away": "-209",
         "home": "+175"
       },
       "detail": "12/27 - 1:00 PM EST",
@@ -1551,8 +1563,8 @@
         "tempC": 14
       },
       "moneyline": {
-        "away": "+227",
-        "home": "-277"
+        "away": "+233",
+        "home": "-285"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1595,8 +1607,8 @@
         "tempC": 8
       },
       "moneyline": {
-        "away": "+125",
-        "home": "-148"
+        "away": "+126",
+        "home": "-149"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1635,12 +1647,12 @@
       "clock": null,
       "weather": {
         "text": "Showers",
-        "tempF": 44,
+        "tempF": 45,
         "tempC": 7
       },
       "moneyline": {
-        "away": "-151",
-        "home": "+128"
+        "away": "-149",
+        "home": "+126"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1679,12 +1691,12 @@
       "clock": null,
       "weather": {
         "text": "Rain",
-        "tempF": 44,
+        "tempF": 45,
         "tempC": 7
       },
       "moneyline": {
-        "away": "+126",
-        "home": "-149"
+        "away": "+135",
+        "home": "-160"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1727,8 +1739,8 @@
         "tempC": 14
       },
       "moneyline": {
-        "away": "+129",
-        "home": "-153"
+        "away": "+130",
+        "home": "-154"
       },
       "detail": "12/27 - 4:05 PM EST",
       "final": false,
@@ -1767,12 +1779,12 @@
       "clock": null,
       "weather": {
         "text": "Partly sunny",
-        "tempF": 47,
-        "tempC": 8
+        "tempF": 50,
+        "tempC": 10
       },
       "moneyline": {
-        "away": "-182",
-        "home": "+152"
+        "away": "-177",
+        "home": "+149"
       },
       "detail": "12/27 - 4:25 PM EST",
       "final": false,
@@ -1811,12 +1823,12 @@
       "clock": null,
       "weather": {
         "text": "Clear",
-        "tempF": 51,
-        "tempC": 11
+        "tempF": 50,
+        "tempC": 10
       },
       "moneyline": {
         "away": "-204",
-        "home": "+171"
+        "home": "+170"
       },
       "detail": "12/27 - 8:20 PM EST",
       "final": false,
@@ -1859,8 +1871,8 @@
         "tempC": -2
       },
       "moneyline": {
-        "away": "+227",
-        "home": "-277"
+        "away": "+224",
+        "home": "-273"
       },
       "detail": "12/28 - 8:15 PM EST",
       "final": false,
