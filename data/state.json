@@ -224,19 +224,12 @@
     "401873137",
     "401873138",
     "401873139",
-    "401873140"
+    "401873140",
+    "401873141",
+    "401873142",
+    "401873143"
   ],
   "briefing": {
-    "league": {
-      "lines": [
-        "Christmas slate on Netflix: Packers at Bears, 2:00 am Perth Saturday, CHI -3, total 47.5. Bills at Broncos follows at 5:30 am, BUF -3, total 52.5, with Buffalo 12-2 and Denver 11-3.",
-        "Rams at Seahawks Saturday 9:15 am Perth, SEA -3.5 and a total of just 38.5. Both at 9-5 and 8-6 in a tight NFC West.",
-        "49ers at Chiefs Monday 5:25 am Perth. San Francisco is 13-1 after beating the Chargers 31-21, Kansas City 9-5 after losing 23-20 at home to New England. SF -3.",
-        "AFC North elsewhere: Panthers at Steelers with CAR -3 in Pittsburgh, and Browns at Ravens with BAL -3. Pittsburgh is 8-5-1 after a 13-13 overtime draw with Baltimore.",
-        "Texans beat the Eagles 17-13 on Thursday. Philadelphia falls to 4-11, Houston to 6-9.",
-        "Jaguars at Cowboys Monday 9:20 am Perth, JAX -3.5, total 54.5. Jacksonville is 10-4 after a 16-10 win in Houston."
-      ]
-    },
     "pregame": {
       "matchup_read": "Bengals at Colts, Sunday 5:30 am Perth, Lucas Oil, CIN -7.5 and a total of 53.5. Cincinnati is 9-5 off a 45-20 beating in Charlotte. Indianapolis is 4-10 and coming off a 20-14 loss in Tennessee.",
       "storylines": [
@@ -263,8 +256,18 @@
       "division_meaning": "Still first at 9-5. Pittsburgh tied Baltimore 13-13 and sits 8-5-1, Cleveland lost to the Giants and is 8-6, Baltimore 4-9-1. Cincinnati's +61 differential is the best in the North.",
       "the_take": "A 45-20 loss on the road doesn't cost them the lead, but 0-3 in the red zone is the thing to fix. Ben Baby's piece asking what went wrong frames the last few weeks, not just this one."
     },
-    "postgame_for": "401873129"
+    "postgame_for": "401873129",
+    "league": {
+      "lines": [
+        "Bills won at Denver 24-20 on Christmas. Buffalo is 13-2, Denver 11-4. Pat Bryant went 10 rec, 131 yds, 1 TD in the loss.",
+        "Bears beat Green Bay 21-19 to go 12-3. Jordan Love threw 2 TD and 2 INT on 21/37, 270 yds. Packers slide to 8-7.",
+        "Browns at Ravens, Mon 28 Dec, 2:00 am Perth. BAL -3, total 41.5. Cleveland 8-6, Baltimore 4-9-1.",
+        "Panthers at Steelers, Mon 28 Dec, 2:00 am Perth. CAR -2.5, total 42.5. Pittsburgh sits 8-5-1 after the 13-13 OT tie with Baltimore.",
+        "49ers at Chiefs, Mon 28 Dec, 5:25 am Perth. SF -2.5, total 46.5. San Francisco is 13-1, Kansas City 9-5 after losing 23-20 to New England.",
+        "Seahawks beat the Rams 20-13 to reach 10-5. Stafford went 24/41, 191 yds, 2 INT. Jaxon Smith-Njigba had 9 rec, 121 yds, 1 TD."
+      ]
+    }
   },
-  "written_at": "2026-12-25T05:25:04.253Z",
+  "written_at": "2026-12-26T05:21:14.718Z",
   "last_error": null
 }

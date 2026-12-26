@@ -1,5 +1,5 @@
 {
-  "now_perth": "Sat, 26 Dec, 2:33 am",
+  "now_perth": "Sat, 26 Dec, 1:21 pm",
   "bengals_next": {
     "id": "401873145",
     "week": 16,
@@ -13,8 +13,8 @@
       "tempC": 8
     },
     "moneyline": {
-      "away": "-407",
-      "home": "+321"
+      "away": "-431",
+      "home": "+337"
     },
     "detail": "12/26 - 4:30 PM EST",
     "final": false,
@@ -289,22 +289,34 @@
   },
   "news_bengals": [
     {
-      "headline": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
-      "summary": "NFL players set the tone in Week 16 by arriving in style.",
-      "published": "2026-12-25T17:17:41Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
-    },
-    {
-      "headline": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
-      "summary": "Get ready for Bills-Broncos, 49ers-Chiefs and more. We have picks, predictions and more for 15 remaining games this week -- including three Christmas Day matchups.",
-      "published": "2026-12-25T11:46:47Z",
+      "headline": "NFL Week 16 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+      "summary": "Get ready for 49ers-Chiefs, Giants-Lions, Panthers-Steelers and more. We have picks, predictions and more for 12 remaining games this week.",
+      "published": "2026-12-26T03:38:28Z",
       "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026"
     },
     {
       "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
       "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
-      "published": "2026-12-25T11:38:18Z",
+      "published": "2026-12-26T03:22:06Z",
       "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
+    },
+    {
+      "headline": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
+      "summary": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
+      "published": "2026-12-26T01:58:35Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms"
+    },
+    {
+      "headline": "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+      "summary": "NFL players set the tone in Week 16 by arriving in style.",
+      "published": "2026-12-25T23:39:44Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
+    },
+    {
+      "headline": "Will Joe Burrow play on Saturday?",
+      "summary": "Ben Baby provides an update to Joe Burrow's injury status.",
+      "published": "2026-12-25T19:33:23Z",
+      "url": "https://www.espn.com/video/clip/_/id/50879339/will-joe-burrow-play-saturday"
     },
     {
       "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
@@ -319,48 +331,36 @@
       "url": "https://www.espn.com/nfl/story/_/id/50860995/nfl-holiday-gift-exchanges-christmas-presents"
     },
     {
-      "headline": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
-      "summary": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
-      "published": "2026-12-25T03:04:19Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms"
-    },
-    {
       "headline": "Is Saturday a statement game for Brown?",
       "summary": "Ben Baby on why the Colts' matchup is a big game for RB Chase Brown.",
       "published": "2026-12-24T22:17:04Z",
       "url": "https://www.espn.com/video/clip/_/id/50875205/is-saturday-statement-game-brown"
-    },
-    {
-      "headline": "Bengals' Chase Brown (ankle) questionable but trending toward playing vs. Colts",
-      "summary": "Bengals running back Chase Brown (ankle) is questionable but trending toward playing Sunday vs. the Colts after being a full participant at practice on Wednesday.",
-      "published": "2026-12-24T21:24:39Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50874917/bengals-rb-chase-brown-ankle-questionable-vs-colts"
     }
   ],
   "news_opponent": [
     {
-      "headline": "Cold weather, bold fashion: Will Anderson Jr. leads NFL Week 16 arrivals",
-      "summary": "NFL players set the tone in Week 16 by arriving in style.",
-      "published": "2026-12-25T17:17:41Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
+      "headline": "NFL Week 16 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+      "summary": "Get ready for 49ers-Chiefs, Giants-Lions, Panthers-Steelers and more. We have picks, predictions and more for 12 remaining games this week.",
+      "published": "2026-12-26T03:38:28Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026"
     },
     {
-      "headline": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds",
-      "summary": "Get ready for Bills-Broncos, 49ers-Chiefs and more. We have picks, predictions and more for 15 remaining games this week -- including three Christmas Day matchups.",
-      "published": "2026-12-25T11:46:47Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026"
+      "headline": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
+      "summary": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
+      "published": "2026-12-26T01:58:35Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms"
+    },
+    {
+      "headline": "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+      "summary": "NFL players set the tone in Week 16 by arriving in style.",
+      "published": "2026-12-25T23:39:44Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
     },
     {
       "headline": "NFL holiday gift exchanges: The rules, best gifts and quarterbacks who spend big",
       "summary": "Whether playing it for fun or sentiment, NFL gift exchanges can mean a lot to a locker room.",
       "published": "2026-12-25T11:00:08Z",
       "url": "https://www.espn.com/nfl/story/_/id/50860995/nfl-holiday-gift-exchanges-christmas-presents"
-    },
-    {
-      "headline": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
-      "summary": "Here's a look at what each NFL team is wearing in Week 16, led by the Chicago Bears debuting their Rivalries look.",
-      "published": "2026-12-25T03:04:19Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50860890/nfl-week-16-uniforms"
     },
     {
       "headline": "Bengals see Week 16 matchup against Colts as the start of their playoff drive",
@@ -1291,31 +1291,27 @@
       "week": 16,
       "kickoff": "2026-12-25T18:00Z",
       "timeValid": true,
-      "state": "in",
-      "clock": "6:57 Q1",
-      "weather": {
-        "text": "1",
-        "tempF": 29,
-        "tempC": -2
-      },
+      "state": "post",
+      "clock": null,
+      "weather": null,
       "moneyline": null,
-      "detail": "6:57 - 1st",
-      "final": false,
+      "detail": "Final",
+      "final": true,
       "home": {
         "id": "3",
         "abbr": "CHI",
         "name": "Chicago Bears",
-        "score": null,
-        "winner": null,
-        "record": "11-3"
+        "score": 21,
+        "winner": true,
+        "record": "12-3"
       },
       "away": {
         "id": "9",
         "abbr": "GB",
         "name": "Green Bay Packers",
-        "score": null,
-        "winner": null,
-        "record": "8-6"
+        "score": 19,
+        "winner": false,
+        "record": "8-7"
       },
       "line": null,
       "overUnder": null,
@@ -1324,7 +1320,26 @@
       "tv": [
         "Netflix"
       ],
-      "leaders": [],
+      "leaders": [
+        {
+          "stat": "passingYards",
+          "line": "21/37, 270 YDS, 2 TD, 2 INT",
+          "player": "Jordan Love",
+          "team": null
+        },
+        {
+          "stat": "rushingYards",
+          "line": "19 CAR, 63 YDS, 2 TD",
+          "player": "D'Andre Swift",
+          "team": null
+        },
+        {
+          "stat": "receivingYards",
+          "line": "6 REC, 105 YDS, 1 TD",
+          "player": "Savion Williams",
+          "team": null
+        }
+      ],
       "kickoff_perth": "Sat, 26 Dec, 2:00 am"
     },
     {
@@ -1332,43 +1347,55 @@
       "week": 16,
       "kickoff": "2026-12-25T21:30Z",
       "timeValid": true,
-      "state": "pre",
+      "state": "post",
       "clock": null,
-      "weather": {
-        "text": "Partly sunny",
-        "tempF": 51,
-        "tempC": 11
-      },
-      "moneyline": {
-        "away": "-169",
-        "home": "+142"
-      },
-      "detail": "12/25 - 4:30 PM EST",
-      "final": false,
+      "weather": null,
+      "moneyline": null,
+      "detail": "Final",
+      "final": true,
       "home": {
         "id": "7",
         "abbr": "DEN",
         "name": "Denver Broncos",
-        "score": null,
-        "winner": null,
-        "record": "11-3"
+        "score": 20,
+        "winner": false,
+        "record": "11-4"
       },
       "away": {
         "id": "2",
         "abbr": "BUF",
         "name": "Buffalo Bills",
-        "score": null,
-        "winner": null,
-        "record": "12-2"
+        "score": 24,
+        "winner": true,
+        "record": "13-2"
       },
-      "line": "BUF -3",
-      "overUnder": 53.5,
+      "line": null,
+      "overUnder": null,
       "venue": "Empower Field at Mile High",
       "city": "Denver",
       "tv": [
         "Netflix"
       ],
-      "leaders": [],
+      "leaders": [
+        {
+          "stat": "passingYards",
+          "line": "28/46, 311 YDS, 1 TD",
+          "player": "Bo Nix",
+          "team": null
+        },
+        {
+          "stat": "rushingYards",
+          "line": "16 CAR, 56 YDS",
+          "player": "James Cook III",
+          "team": null
+        },
+        {
+          "stat": "receivingYards",
+          "line": "10 REC, 131 YDS, 1 TD",
+          "player": "Pat Bryant",
+          "team": null
+        }
+      ],
       "kickoff_perth": "Sat, 26 Dec, 5:30 am"
     },
     {
@@ -1376,43 +1403,55 @@
       "week": 16,
       "kickoff": "2026-12-26T01:15Z",
       "timeValid": true,
-      "state": "pre",
+      "state": "post",
       "clock": null,
-      "weather": {
-        "text": "Partly cloudy",
-        "tempF": 45,
-        "tempC": 7
-      },
-      "moneyline": {
-        "away": "+165",
-        "home": "-197"
-      },
-      "detail": "12/25 - 8:15 PM EST",
-      "final": false,
+      "weather": null,
+      "moneyline": null,
+      "detail": "Final",
+      "final": true,
       "home": {
         "id": "26",
         "abbr": "SEA",
         "name": "Seattle Seahawks",
-        "score": null,
-        "winner": null,
-        "record": "9-5"
+        "score": 20,
+        "winner": true,
+        "record": "10-5"
       },
       "away": {
         "id": "14",
         "abbr": "LAR",
         "name": "Los Angeles Rams",
-        "score": null,
-        "winner": null,
-        "record": "8-6"
+        "score": 13,
+        "winner": false,
+        "record": "8-7"
       },
-      "line": "SEA -3.5",
-      "overUnder": 38.5,
+      "line": null,
+      "overUnder": null,
       "venue": "Lumen Field",
       "city": "Seattle",
       "tv": [
         "Fox"
       ],
-      "leaders": [],
+      "leaders": [
+        {
+          "stat": "passingYards",
+          "line": "24/41, 191 YDS, 2 INT",
+          "player": "Matthew Stafford",
+          "team": null
+        },
+        {
+          "stat": "rushingYards",
+          "line": "24 CAR, 113 YDS",
+          "player": "Emanuel Wilson",
+          "team": null
+        },
+        {
+          "stat": "receivingYards",
+          "line": "9 REC, 121 YDS, 1 TD",
+          "player": "Jaxon Smith-Njigba",
+          "team": null
+        }
+      ],
       "kickoff_perth": "Sat, 26 Dec, 9:15 am"
     },
     {
@@ -1424,12 +1463,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly clear",
-        "tempF": 21,
-        "tempC": -6
+        "tempF": 23,
+        "tempC": -5
       },
       "moneyline": {
-        "away": "+265",
-        "home": "-328"
+        "away": "+267",
+        "home": "-331"
       },
       "detail": "12/26 - 8:00 PM EST",
       "final": false,
@@ -1468,12 +1507,12 @@
       "clock": null,
       "weather": {
         "text": "Showers",
-        "tempF": 45,
-        "tempC": 7
+        "tempF": 43,
+        "tempC": 6
       },
       "moneyline": {
-        "away": "-152",
-        "home": "+128"
+        "away": "-172",
+        "home": "+144"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1494,7 +1533,7 @@
         "record": "5-9"
       },
       "line": "TB -3",
-      "overUnder": 42.5,
+      "overUnder": 41.5,
       "venue": "Mercedes-Benz Stadium",
       "city": "Atlanta",
       "tv": [
@@ -1512,12 +1551,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 77,
-        "tempC": 25
+        "tempF": 76,
+        "tempC": 24
       },
       "moneyline": {
-        "away": "-209",
-        "home": "+174"
+        "away": "-213",
+        "home": "+178"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1560,8 +1599,8 @@
         "tempC": 14
       },
       "moneyline": {
-        "away": "+233",
-        "home": "-285"
+        "away": "+224",
+        "home": "-273"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1600,12 +1639,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 46,
+        "tempF": 47,
         "tempC": 8
       },
       "moneyline": {
-        "away": "+126",
-        "home": "-149"
+        "away": "+127",
+        "home": "-150"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1643,9 +1682,9 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Showers",
-        "tempF": 47,
-        "tempC": 8
+        "text": "Cloudy",
+        "tempF": 48,
+        "tempC": 9
       },
       "moneyline": {
         "away": "-150",
@@ -1669,7 +1708,7 @@
         "winner": null,
         "record": "8-6"
       },
-      "line": "CAR -3",
+      "line": "CAR -2.5",
       "overUnder": 42.5,
       "venue": "Acrisure Stadium",
       "city": "Pittsburgh",
@@ -1687,13 +1726,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Rain",
-        "tempF": 44,
+        "text": "Cloudy",
+        "tempF": 45,
         "tempC": 7
       },
       "moneyline": {
-        "away": "+136",
-        "home": "-162"
+        "away": "+133",
+        "home": "-157"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -1732,12 +1771,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly sunny",
-        "tempF": 58,
+        "tempF": 57,
         "tempC": 14
       },
       "moneyline": {
-        "away": "+129",
-        "home": "-153"
+        "away": "+132",
+        "home": "-156"
       },
       "detail": "12/27 - 4:05 PM EST",
       "final": false,
@@ -1780,8 +1819,8 @@
         "tempC": 8
       },
       "moneyline": {
-        "away": "-177",
-        "home": "+149"
+        "away": "-157",
+        "home": "+132"
       },
       "detail": "12/27 - 4:25 PM EST",
       "final": false,
@@ -1801,8 +1840,8 @@
         "winner": null,
         "record": "13-1"
       },
-      "line": "SF -3",
-      "overUnder": 47.5,
+      "line": "SF -2.5",
+      "overUnder": 46.5,
       "venue": "Arrowhead Stadium",
       "city": "Kansas City",
       "tv": [
