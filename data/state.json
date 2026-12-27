@@ -232,6 +232,16 @@
     "401873147"
   ],
   "briefing": {
+    "league": {
+      "lines": [
+        "Bills won in Denver 24-20 and sit 13-2. Buffalo is the AFC's standard right now. Broncos drop to 11-4.",
+        "49ers at Chiefs, Mon 28 Dec 5:25am Perth. SF is 13-1 and still a 2.5-point road dog at Arrowhead, total 46.5.",
+        "Bears beat Green Bay 21-19 to reach 12-3. They host 11-3 Detroit in Week 17, CHI -3.5, total 52.5.",
+        "Browns at Ravens, Mon 28 Dec 2:00am Perth, BAL -3. Cleveland chasing a sweep of eliminated Baltimore, per ESPN's preview.",
+        "Panthers at Steelers, Mon 28 Dec 2:00am Perth, CAR -3. Pittsburgh at 8-5-1 are home underdogs.",
+        "Washington won in Minnesota 17-10. Vikings slip to 10-5, Commanders to 7-7-1."
+      ]
+    },
     "pregame": null,
     "pregame_for": "401873156",
     "postgame": {
@@ -244,17 +254,7 @@
       "division_meaning": "Bengals are 10-5 atop the AFC North at plus 79, a clear game up on Pittsburgh at 8-5-1 and Cleveland at 8-6. Baltimore is 4-9-1. Next up is the Ravens at Paycor, Fri 1 Jan 9:15am Perth, CIN -7.",
       "the_take": "The run game carried this one: 189 yards on 33 carries at 5.7 a pop, with Burrow averaging 4.4 yards an attempt. Worth watching whether that is a plan or a one-week look."
     },
-    "postgame_for": "401873145",
-    "league": {
-      "lines": [
-        "Bills won in Denver 24-20 and sit 13-2. Buffalo is the AFC's standard right now. Broncos drop to 11-4.",
-        "49ers at Chiefs, Mon 28 Dec 5:25am Perth. SF is 13-1 and still a 2.5-point road dog at Arrowhead, total 46.5.",
-        "Bears beat Green Bay 21-19 to reach 12-3. They host 11-3 Detroit in Week 17, CHI -3.5, total 52.5.",
-        "Browns at Ravens, Mon 28 Dec 2:00am Perth, BAL -3. Cleveland chasing a sweep of eliminated Baltimore, per ESPN's preview.",
-        "Panthers at Steelers, Mon 28 Dec 2:00am Perth, CAR -3. Pittsburgh at 8-5-1 are home underdogs.",
-        "Washington won in Minnesota 17-10. Vikings slip to 10-5, Commanders to 7-7-1."
-      ]
-    }
+    "postgame_for": "401873145"
   },
   "written_at": "2026-12-27T05:07:45.716Z",
   "last_error": null

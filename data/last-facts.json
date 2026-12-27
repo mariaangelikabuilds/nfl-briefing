@@ -1,5 +1,5 @@
 {
-  "now_perth": "Sun, 27 Dec, 1:07 pm",
+  "now_perth": "Mon, 28 Dec, 1:55 am",
   "bengals_next": {
     "id": "401873156",
     "week": 17,
@@ -8,9 +8,9 @@
     "state": "pre",
     "clock": null,
     "weather": {
-      "text": "Mostly clear",
-      "tempF": 39,
-      "tempC": 4
+      "text": "Cloudy",
+      "tempF": 36,
+      "tempC": 2
     },
     "moneyline": {
       "away": "+271",
@@ -101,7 +101,7 @@
     "kickoff_perth": "Sun, 27 Dec, 5:30 am"
   },
   "write_pregame": false,
-  "write_postgame": true,
+  "write_postgame": false,
   "division": {
     "name": "AFC North",
     "rows": [
@@ -289,9 +289,39 @@
   },
   "news_bengals": [
     {
+      "headline": "Cold weather, bold fashion: Geno Smith leads NFL Week 16 arrivals",
+      "summary": "NFL players set the tone in Week 16 by arriving in style.",
+      "published": "2026-12-27T16:34:31Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
+    },
+    {
+      "headline": "Star QBs face looming questions as NFL braces for potentially historic offseason",
+      "summary": "The upcoming offseason could be the busiest in NFL history in terms of quarterback movement.",
+      "published": "2026-12-27T16:48:56Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs"
+    },
+    {
+      "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+      "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
+      "published": "2026-12-27T13:20:33Z",
+      "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
+    },
+    {
+      "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
+      "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 16, and Chargers-Dolphins will impact the No. 1 pick race.",
+      "published": "2026-12-27T13:21:35Z",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
+    {
+      "headline": "Can the Bengals stay consistent after win vs. Colts?",
+      "summary": "Ben Baby reports on whether the Bengals can stay consistent for the rest of the season after their blowout win against the Colts.",
+      "published": "2026-12-27T05:50:51Z",
+      "url": "https://www.espn.com/video/clip/_/id/50889498/can-bengals-stay-consistent-win-vs-colts"
+    },
+    {
       "headline": "NFL Week 16: Big takeaways, questions and fantasy spin from Saturday games",
-      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday.",
-      "published": "2026-12-27T04:49:20Z",
+      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of both games Saturday.",
+      "published": "2026-12-27T05:05:38Z",
       "url": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026"
     },
     {
@@ -305,62 +335,38 @@
       "summary": "Samaje Perine rushed for a career-high 137 yards and had two total touchdowns to help key the Bengals' 41-23 win over the Colts on Saturday.",
       "published": "2026-12-27T03:46:05Z",
       "url": "https://www.espn.com/nfl/story/_/id/50888491/samaje-perine-sparks-bengals-win-career-performance"
-    },
-    {
-      "headline": "Perine's strong running gives AFC North-leading Bengals boost in crucial 41-23 victory over Colts",
-      "summary": "— When the Cincinnati Bengals needed a boost Saturday night, Samaje Perine provided a jolt of energy.",
-      "published": "2026-12-27T01:42:32Z",
-      "url": "http://www.espn.com/nfl/recap?gameId=401873145"
-    },
-    {
-      "headline": "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
-      "summary": "NFL players set the tone in Week 16 by arriving in style.",
-      "published": "2026-12-26T19:59:29Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
-    },
-    {
-      "headline": "Cincinnati Bengals vs. Indianapolis Colts: Game Highlights",
-      "summary": "Cincinnati Bengals vs. Indianapolis Colts: Game Highlights",
-      "published": "2026-12-27T00:46:53Z",
-      "url": "https://www.espn.com/video/clip/_/id/50887739/game-highlights"
-    },
-    {
-      "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-      "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
-      "published": "2026-12-27T00:45:06Z",
-      "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
-    },
-    {
-      "headline": "Bengals lose Shemar Stewart, Dax Hill to injuries in Saturday's game vs. Colt",
-      "summary": "Bengals defensive end Shemar Stewart went down with a left knee injury and cornerback Dax Hill left with a concussion in Saturday's game against the Colts.",
-      "published": "2026-12-27T00:47:11Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50887446/bengals-shemar-stewart-exits-colts-left-knee-injury"
     }
   ],
   "news_opponent": [
     {
-      "headline": "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+      "headline": "Cold weather, bold fashion: Geno Smith leads NFL Week 16 arrivals",
       "summary": "NFL players set the tone in Week 16 by arriving in style.",
-      "published": "2026-12-26T19:59:29Z",
+      "published": "2026-12-27T16:34:31Z",
       "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
+    },
+    {
+      "headline": "Star QBs face looming questions as NFL braces for potentially historic offseason",
+      "summary": "The upcoming offseason could be the busiest in NFL history in terms of quarterback movement.",
+      "published": "2026-12-27T16:48:56Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs"
+    },
+    {
+      "headline": "NFL Week 16 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+      "summary": "Get ready for 49ers-Chiefs, Giants-Lions, Panthers-Steelers and more. We have picks, predictions and more for 10 remaining games this week.",
+      "published": "2026-12-27T13:24:07Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026"
+    },
+    {
+      "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
+      "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 16, and Chargers-Dolphins will impact the No. 1 pick race.",
+      "published": "2026-12-27T13:21:35Z",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
     },
     {
       "headline": "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
       "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 16.",
       "published": "2026-12-26T17:55:41Z",
       "url": "https://www.espn.com/espn/betting/story/_/id/50845192/2026-nfl-week-16-schedule-odds-point-spreads-totals"
-    },
-    {
-      "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
-      "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 16, and Chargers-Dolphins will impact the No. 1 pick race.",
-      "published": "2026-12-26T13:20:13Z",
-      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
-    },
-    {
-      "headline": "NFL Week 16 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-      "summary": "Get ready for 49ers-Chiefs, Giants-Lions, Panthers-Steelers and more. We have picks, predictions and more for 12 remaining games this week.",
-      "published": "2026-12-26T03:38:28Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026"
     },
     {
       "headline": "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
@@ -379,12 +385,6 @@
       "summary": "Whether playing it for fun or sentiment, NFL gift exchanges can mean a lot to a locker room.",
       "published": "2026-12-25T11:00:08Z",
       "url": "https://www.espn.com/nfl/story/_/id/50860995/nfl-holiday-gift-exchanges-christmas-presents"
-    },
-    {
-      "headline": "Roles are reversed as the playoff-chasing Browns try to complete a sweep of the eliminated Ravens",
-      "summary": "If Cleveland's win over Baltimore back in Week 6 felt like some major fluke at the time, the weeks since then have put that notion to rest.",
-      "published": "2026-12-24T21:25:33Z",
-      "url": "http://www.espn.com/nfl/preview?gameId=401873149"
     }
   ],
   "league_week": 17,
@@ -678,12 +678,12 @@
       "clock": null,
       "weather": {
         "text": "Showers",
-        "tempF": 39,
-        "tempC": 4
+        "tempF": 43,
+        "tempC": 6
       },
       "moneyline": {
-        "away": "-177",
-        "home": "+149"
+        "away": "-178",
+        "home": "+150"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -703,7 +703,7 @@
         "winner": null,
         "record": "5-9"
       },
-      "line": "TB -3.5",
+      "line": "TB -3",
       "overUnder": 40.5,
       "venue": "Mercedes-Benz Stadium",
       "city": "Atlanta",
@@ -721,13 +721,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
+        "text": "Showers",
         "tempF": 75,
         "tempC": 24
       },
       "moneyline": {
-        "away": "-211",
-        "home": "+176"
+        "away": "-226",
+        "home": "+188"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -766,12 +766,12 @@
       "clock": null,
       "weather": {
         "text": "Partly sunny",
-        "tempF": 56,
-        "tempC": 13
+        "tempF": 58,
+        "tempC": 14
       },
       "moneyline": {
-        "away": "+278",
-        "home": "-346"
+        "away": "+298",
+        "home": "-374"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -791,7 +791,7 @@
         "winner": null,
         "record": "4-10"
       },
-      "line": "NO -7",
+      "line": "NO -7.5",
       "overUnder": 44.5,
       "venue": "Caesars Superdome",
       "city": "New Orleans",
@@ -810,12 +810,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 47,
-        "tempC": 8
+        "tempF": 43,
+        "tempC": 6
       },
       "moneyline": {
-        "away": "+117",
-        "home": "-139"
+        "away": "+109",
+        "home": "-129"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -836,7 +836,7 @@
         "record": "8-6"
       },
       "line": "NYJ -2.5",
-      "overUnder": 40.5,
+      "overUnder": 41.5,
       "venue": "MetLife Stadium",
       "city": "East Rutherford",
       "tv": [
@@ -853,13 +853,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
-        "tempF": 46,
+        "text": "Showers",
+        "tempF": 47,
         "tempC": 8
       },
       "moneyline": {
-        "away": "-154",
-        "home": "+130"
+        "away": "-177",
+        "home": "+149"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -902,8 +902,8 @@
         "tempC": 7
       },
       "moneyline": {
-        "away": "+130",
-        "home": "-154"
+        "away": "+125",
+        "home": "-148"
       },
       "detail": "12/27 - 1:00 PM EST",
       "final": false,
@@ -924,7 +924,7 @@
         "record": "8-6"
       },
       "line": "BAL -3",
-      "overUnder": 41.5,
+      "overUnder": 42.5,
       "venue": "M&T Bank Stadium",
       "city": "Baltimore",
       "tv": [
@@ -946,8 +946,8 @@
         "tempC": 13
       },
       "moneyline": {
-        "away": "+134",
-        "home": "-158"
+        "away": "+135",
+        "home": "-159"
       },
       "detail": "12/27 - 4:05 PM EST",
       "final": false,
@@ -968,7 +968,7 @@
         "record": "3-11"
       },
       "line": "LV -3",
-      "overUnder": 51.5,
+      "overUnder": 52.5,
       "venue": "Allegiant Stadium",
       "city": "Las Vegas",
       "tv": [
@@ -986,12 +986,12 @@
       "clock": null,
       "weather": {
         "text": "Partly sunny",
-        "tempF": 47,
-        "tempC": 8
+        "tempF": 48,
+        "tempC": 9
       },
       "moneyline": {
-        "away": "-155",
-        "home": "+131"
+        "away": "-143",
+        "home": "+121"
       },
       "detail": "12/27 - 4:25 PM EST",
       "final": false,
@@ -1012,7 +1012,7 @@
         "record": "13-1"
       },
       "line": "SF -2.5",
-      "overUnder": 46.5,
+      "overUnder": 47.5,
       "venue": "Arrowhead Stadium",
       "city": "Kansas City",
       "tv": [
@@ -1034,8 +1034,8 @@
         "tempC": 11
       },
       "moneyline": {
-        "away": "-181",
-        "home": "+152"
+        "away": "-177",
+        "home": "+149"
       },
       "detail": "12/27 - 8:20 PM EST",
       "final": false,
@@ -1055,8 +1055,8 @@
         "winner": null,
         "record": "10-4"
       },
-      "line": "JAX -3.5",
-      "overUnder": 54.5,
+      "line": "JAX -3",
+      "overUnder": 55.5,
       "venue": "AT&T Stadium",
       "city": "Arlington",
       "tv": [
@@ -1073,13 +1073,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly clear",
+        "text": "Partly cloudy",
         "tempF": 36,
         "tempC": 2
       },
       "moneyline": {
-        "away": "+230",
-        "home": "-281"
+        "away": "+236",
+        "home": "-289"
       },
       "detail": "12/28 - 8:15 PM EST",
       "final": false,
@@ -1118,13 +1118,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Sunny",
-        "tempF": 60,
-        "tempC": 16
+        "text": "Mostly sunny",
+        "tempF": 66,
+        "tempC": 19
       },
       "moneyline": {
-        "away": "OFF",
-        "home": "-424"
+        "away": "+311",
+        "home": "-393"
       },
       "detail": "1/2 - 4:30 PM EST",
       "final": false,
@@ -1162,13 +1162,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Clear",
-        "tempF": 62,
-        "tempC": 17
+        "text": "Mostly clear",
+        "tempF": 60,
+        "tempC": 16
       },
       "moneyline": {
-        "away": "-439",
-        "home": "+343"
+        "away": "-446",
+        "home": "+348"
       },
       "detail": "1/2 - 8:00 PM EST",
       "final": false,
@@ -1206,13 +1206,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Hazy sunshine",
-        "tempF": 53,
-        "tempC": 12
+        "text": "Partly sunny",
+        "tempF": 52,
+        "tempC": 11
       },
       "moneyline": {
-        "away": "-101",
-        "home": "-117"
+        "away": "+100",
+        "home": "-118"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1250,13 +1250,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
-        "tempF": 43,
-        "tempC": 6
+        "text": "Sunny",
+        "tempF": 41,
+        "tempC": 5
       },
       "moneyline": {
-        "away": "+238",
-        "home": "-292"
+        "away": "+234",
+        "home": "-287"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1295,12 +1295,12 @@
       "clock": null,
       "weather": {
         "text": "Sunny",
-        "tempF": 58,
-        "tempC": 14
+        "tempF": 60,
+        "tempC": 16
       },
       "moneyline": {
-        "away": "+121",
-        "home": "-143"
+        "away": "+115",
+        "home": "-135"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1338,13 +1338,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 54,
+        "text": "Hazy sunshine",
+        "tempF": 53,
         "tempC": 12
       },
       "moneyline": {
-        "away": "-138",
-        "home": "+116"
+        "away": "-139",
+        "home": "+118"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1382,12 +1382,12 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
-        "tempF": 73,
-        "tempC": 23
+        "text": "Intermittent clouds",
+        "tempF": 69,
+        "tempC": 21
       },
       "moneyline": {
-        "away": "-1560",
+        "away": "-1580",
         "home": "+900"
       },
       "detail": "1/3 - 1:00 PM EST",
@@ -1426,13 +1426,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 44,
-        "tempC": 7
+        "text": "Sunny",
+        "tempF": 43,
+        "tempC": 6
       },
       "moneyline": {
-        "away": "OFF",
-        "home": "OFF"
+        "away": "-169",
+        "home": "+143"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1452,8 +1452,8 @@
         "winner": null,
         "record": "10-5"
       },
-      "line": "MIN -3.5",
-      "overUnder": 42.5,
+      "line": "MIN -3",
+      "overUnder": 41.5,
       "venue": "MetLife Stadium",
       "city": "East Rutherford",
       "tv": [
@@ -1471,8 +1471,8 @@
       "clock": null,
       "weather": {
         "text": "Sunny",
-        "tempF": 69,
-        "tempC": 21
+        "tempF": 63,
+        "tempC": 17
       },
       "moneyline": {
         "away": "-189",
@@ -1514,13 +1514,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Partly sunny",
-        "tempF": 48,
+        "text": "Sunny",
+        "tempF": 49,
         "tempC": 9
       },
       "moneyline": {
-        "away": "-197",
-        "home": "+165"
+        "away": "-193",
+        "home": "+162"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1558,9 +1558,9 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Sunny",
-        "tempF": 58,
-        "tempC": 14
+        "text": "Partly sunny",
+        "tempF": 55,
+        "tempC": 13
       },
       "moneyline": {
         "away": "-165",
@@ -1602,13 +1602,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
+        "text": "Mostly cloudy",
         "tempF": 43,
         "tempC": 6
       },
       "moneyline": {
         "away": "+152",
-        "home": "-180"
+        "home": "-181"
       },
       "detail": "1/3 - 4:25 PM EST",
       "final": false,
@@ -1646,9 +1646,9 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
-        "tempF": 59,
-        "tempC": 15
+        "text": "Rain",
+        "tempF": 57,
+        "tempC": 14
       },
       "moneyline": {
         "away": "+900",
@@ -1690,13 +1690,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 33,
+        "text": "Clear",
+        "tempF": 34,
         "tempC": 1
       },
       "moneyline": {
-        "away": "-163",
-        "home": "+137"
+        "away": "-160",
+        "home": "+135"
       },
       "detail": "1/3 - 8:20 PM EST",
       "final": false,
@@ -1735,8 +1735,8 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 38,
-        "tempC": 3
+        "tempF": 39,
+        "tempC": 4
       },
       "moneyline": {
         "away": "+182",
