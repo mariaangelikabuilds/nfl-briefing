@@ -227,47 +227,35 @@
     "401873140",
     "401873141",
     "401873142",
-    "401873143"
+    "401873143",
+    "401873145",
+    "401873147"
   ],
   "briefing": {
+    "pregame": null,
+    "pregame_for": "401873156",
+    "postgame": {
+      "what_decided_it": "Cincinnati lost the yardage battle 299 to 383 and won by 18 because of turnovers. Indy coughed it up five times, four of them Richardson picks. Burrow turned short fields into points: 5-of-6 in the red zone.",
+      "standouts": [
+        " Samaje Perine: 20 carries, 137 yards, 1 TD, plus 3 catches for 29 yards and a receiving score. Career-high rushing night per ESPN.",
+        "Joe Burrow: 17-of-23, 117 yards, 4 TD, 0 INT. Only 4.4 yards per pass, but the offense never gave it back.",
+        "Ja'Marr Chase: 5 catches, 30 yards, 1 TD. Quiet volume, still found the end zone."
+      ],
+      "division_meaning": "Bengals are 10-5 atop the AFC North at plus 79, a clear game up on Pittsburgh at 8-5-1 and Cleveland at 8-6. Baltimore is 4-9-1. Next up is the Ravens at Paycor, Fri 1 Jan 9:15am Perth, CIN -7.",
+      "the_take": "The run game carried this one: 189 yards on 33 carries at 5.7 a pop, with Burrow averaging 4.4 yards an attempt. Worth watching whether that is a plan or a one-week look."
+    },
+    "postgame_for": "401873145",
     "league": {
       "lines": [
-        "Bills won at Denver 24-20 on Christmas. Buffalo is 13-2, Denver 11-4. Pat Bryant went 10 rec, 131 yds, 1 TD in the loss.",
-        "Bears beat Green Bay 21-19 to go 12-3. Jordan Love threw 2 TD and 2 INT on 21/37, 270 yds. Packers slide to 8-7.",
-        "Browns at Ravens, Mon 28 Dec, 2:00 am Perth. BAL -3, total 41.5. Cleveland 8-6, Baltimore 4-9-1.",
-        "Panthers at Steelers, Mon 28 Dec, 2:00 am Perth. CAR -2.5, total 42.5. Pittsburgh sits 8-5-1 after the 13-13 OT tie with Baltimore.",
-        "49ers at Chiefs, Mon 28 Dec, 5:25 am Perth. SF -2.5, total 46.5. San Francisco is 13-1, Kansas City 9-5 after losing 23-20 to New England.",
-        "Seahawks beat the Rams 20-13 to reach 10-5. Stafford went 24/41, 191 yds, 2 INT. Jaxon Smith-Njigba had 9 rec, 121 yds, 1 TD."
+        "Bills won in Denver 24-20 and sit 13-2. Buffalo is the AFC's standard right now. Broncos drop to 11-4.",
+        "49ers at Chiefs, Mon 28 Dec 5:25am Perth. SF is 13-1 and still a 2.5-point road dog at Arrowhead, total 46.5.",
+        "Bears beat Green Bay 21-19 to reach 12-3. They host 11-3 Detroit in Week 17, CHI -3.5, total 52.5.",
+        "Browns at Ravens, Mon 28 Dec 2:00am Perth, BAL -3. Cleveland chasing a sweep of eliminated Baltimore, per ESPN's preview.",
+        "Panthers at Steelers, Mon 28 Dec 2:00am Perth, CAR -3. Pittsburgh at 8-5-1 are home underdogs.",
+        "Washington won in Minnesota 17-10. Vikings slip to 10-5, Commanders to 7-7-1."
       ]
-    },
-    "pregame": {
-      "matchup_read": "Bengals at Colts, Sunday 5:30 am Perth, Lucas Oil, CIN -7.5 and a total of 53.5. Cincinnati is 9-5 off a 45-20 beating in Charlotte. Indianapolis is 4-10 and coming off a 20-14 loss in Tennessee.",
-      "storylines": [
-        "ESPN's preview frames this as the start of Cincinnati's playoff drive. The Bengals lead the AFC North at 9-5 but carry an L1.",
-        "Chase Brown (ankle) is questionable but trending toward playing after a full Wednesday practice, per ESPN. Ben Baby called it a statement game for him.",
-        "Colts lost LB CJ Allen and NT Grover Stewart to injured reserve for the season.",
-        "Carolina hung 500 yards and 7.6 per play on this defense. That number travels until Cincinnati proves otherwise."
-      ],
-      "watch_for": [
-        "Red zone. Cincinnati went 0-3 inside the 20 against Carolina while the Panthers went 3-3.",
-        "Third down defense. Carolina converted 9 of 14 and held the ball 32:54.",
-        "Whether Brown gets a full load. He had 13 carries for 88 yards in Charlotte on an ankle."
-      ],
-      "the_call": "Bengals win but do not cover. 7.5 is a lot to lay with a defense that just gave up 45 points, even against a 4-10 team at home. Take the points and the under on 53.5."
-    },
-    "pregame_for": "401873145",
-    "postgame": {
-      "what_decided_it": "Carolina ran it how they wanted and never got off the field. Panthers went 9-14 on third down, 2-2 on fourth, 3-3 in the red zone. Cincinnati got three red zone trips and scored on none of them.",
-      "standouts": [
-        "Ja'Marr Chase: 9 rec, 121 yds, 1 TD. Tee Higgins: 6 rec, 96 yds, 1 TD. The ball moved, 369 yards worth, it just stopped near the goal line.",
-        "Joe Burrow 22/37, 257 yds, 2 TD, 1 INT. Chase Brown ran 13 for 88 at a clean clip. Not enough against 500 Carolina yards.",
-        "Bryce Young 23/31, 340 yds, 4 TD. Tetairoa McMillan 5 rec, 171 yds, 2 TD. Chuba Hubbard 19 car, 100 yds, 2 TD."
-      ],
-      "division_meaning": "Still first at 9-5. Pittsburgh tied Baltimore 13-13 and sits 8-5-1, Cleveland lost to the Giants and is 8-6, Baltimore 4-9-1. Cincinnati's +61 differential is the best in the North.",
-      "the_take": "A 45-20 loss on the road doesn't cost them the lead, but 0-3 in the red zone is the thing to fix. Ben Baby's piece asking what went wrong frames the last few weeks, not just this one."
-    },
-    "postgame_for": "401873129"
+    }
   },
-  "written_at": "2026-12-26T05:21:14.718Z",
+  "written_at": "2026-12-27T05:07:45.716Z",
   "last_error": null
 }
