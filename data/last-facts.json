@@ -1,5 +1,5 @@
 {
-  "now_perth": "Tue, 29 Dec, 2:40 pm",
+  "now_perth": "Wed, 30 Dec, 3:47 am",
   "bengals_next": {
     "id": "401873156",
     "week": 17,
@@ -8,13 +8,13 @@
     "state": "pre",
     "clock": null,
     "weather": {
-      "text": "Intermittent clouds",
+      "text": "Mostly clear",
       "tempF": 34,
       "tempC": 1
     },
     "moneyline": {
-      "away": "+360",
-      "home": "-464"
+      "away": "+361",
+      "home": "-466"
     },
     "detail": "12/31 - 8:15 PM EST",
     "final": false,
@@ -289,10 +289,28 @@
   },
   "news_bengals": [
     {
+      "headline": "NFL Week 17 playoff picture: Clinching scenarios for postseason spots, divisions",
+      "summary": "It's possible all 14 playoff spots could be secured in Week 17, as well as the 1-seeds in both conferences. Here's how it could all happen.",
+      "published": "2026-12-29T19:19:07Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50910070/nfl-playoff-picture-2026-clinching-scenarios-week-17"
+    },
+    {
       "headline": "Live tracking 2026 NFL playoff picture after Week 16: Bracket, seeds, draft order",
       "summary": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
-      "published": "2026-12-29T04:31:58Z",
+      "published": "2026-12-29T11:42:15Z",
       "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
+    },
+    {
+      "headline": "NFL Power Rankings: Stacking all 32 teams for Week 17, plus the best rookies",
+      "summary": "How does every NFL team stack up with two weeks left? We made our 1-32 ranking and picked each roster's best rookie this season.",
+      "published": "2026-12-29T15:52:36Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+    },
+    {
+      "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 16",
+      "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 16, with the Dolphins taking a big step toward the No. 1 pick.",
+      "published": "2026-12-29T11:43:03Z",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
     },
     {
       "headline": "Joe Burrow details pregame run-in with giant American flag before Bengals-Colts",
@@ -309,35 +327,29 @@
     {
       "headline": "Week 17 odds for every game: Bears early favorites over Lions",
       "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 17.",
-      "published": "2026-12-28T19:19:34Z",
+      "published": "2026-12-29T15:18:17Z",
       "url": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals"
     },
     {
       "headline": "Early bets for Week 17: 3 totals and 1 spread to take now",
       "summary": "Which Week 17 lines offered immediate value once odds came out? Here are the games we're jumping on now.",
-      "published": "2026-12-28T17:33:06Z",
+      "published": "2026-12-29T15:27:14Z",
       "url": "https://www.espn.com/espn/betting/story/_/id/50900891/nfl-week-17-betting-odds-props-early-picks-predictions"
-    },
-    {
-      "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
-      "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 in Week 16, with the Dolphins taking a big step toward the No. 1 pick.",
-      "published": "2026-12-28T11:00:14Z",
-      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
-    },
-    {
-      "headline": "NFL Week 16: Big takeaways, questions and fantasy spin from every weekend game",
-      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out this weekend's games.",
-      "published": "2026-12-28T05:49:21Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026"
-    },
-    {
-      "headline": "What are the longest field goals in NFL history?",
-      "summary": "Timely field goals can change game trajectories in a dramatic fashion. Check out the longest field goals in NFL history now.",
-      "published": "2026-12-28T05:05:37Z",
-      "url": "https://www.espn.com/nfl/story/_/id/40994229/what-longest-field-goals-nfl-history"
     }
   ],
   "news_opponent": [
+    {
+      "headline": "NFL Power Rankings: Stacking all 32 teams for Week 17, plus the best rookies",
+      "summary": "How does every NFL team stack up with two weeks left? We made our 1-32 ranking and picked each roster's best rookie this season.",
+      "published": "2026-12-29T15:52:36Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+    },
+    {
+      "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 16",
+      "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 16, with the Dolphins taking a big step toward the No. 1 pick.",
+      "published": "2026-12-29T11:43:03Z",
+      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
+    },
     {
       "headline": "Ravens shut down Lamar Jackson for the season",
       "summary": "Jamison Hensley breaks down the situation regarding Lamar Jackson's return to football and contract negotiations.",
@@ -359,32 +371,20 @@
     {
       "headline": "Week 17 odds for every game: Bears early favorites over Lions",
       "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 17.",
-      "published": "2026-12-28T19:19:34Z",
+      "published": "2026-12-29T15:18:17Z",
       "url": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals"
     },
     {
       "headline": "Early bets for Week 17: 3 totals and 1 spread to take now",
       "summary": "Which Week 17 lines offered immediate value once odds came out? Here are the games we're jumping on now.",
-      "published": "2026-12-28T17:33:06Z",
+      "published": "2026-12-29T15:27:14Z",
       "url": "https://www.espn.com/espn/betting/story/_/id/50900891/nfl-week-17-betting-odds-props-early-picks-predictions"
-    },
-    {
-      "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
-      "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 in Week 16, with the Dolphins taking a big step toward the No. 1 pick.",
-      "published": "2026-12-28T11:00:14Z",
-      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
     },
     {
       "headline": "New York Giants' Nigerian lineman Okoye credits John Harbaugh for his NFL growth",
       "summary": "CJ Okoye has credited John Harbaugh's New York Giants coaching staff for helping him learn from his mistakes and become the first homegrown African NFL IPP graduate to get a sack in a regular season game.",
       "published": "2026-12-28T09:00:58Z",
       "url": "https://www.espn.com/espn/story/_/id/50898916/new-york-giantsnigerian-lineman-cj-okoye-john-harbaugh-nfl"
-    },
-    {
-      "headline": "NFL Week 16: Big takeaways, questions and fantasy spin from every weekend game",
-      "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out this weekend's games.",
-      "published": "2026-12-28T05:49:21Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026"
     }
   ],
   "league_week": 17,
@@ -1238,13 +1238,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 63,
-        "tempC": 17
+        "text": "Sunny",
+        "tempF": 67,
+        "tempC": 19
       },
       "moneyline": {
-        "away": "+248",
-        "home": "-305"
+        "away": "+236",
+        "home": "-289"
       },
       "detail": "1/2 - 4:30 PM EST",
       "final": false,
@@ -1264,7 +1264,7 @@
         "winner": null,
         "record": "7-7-1"
       },
-      "line": "JAX -7",
+      "line": "JAX -6.5",
       "overUnder": 45.5,
       "venue": "EverBank Stadium",
       "city": "Jacksonville",
@@ -1282,13 +1282,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly clear",
+        "text": "Intermittent clouds",
         "tempF": 61,
         "tempC": 16
       },
       "moneyline": {
-        "away": "-336",
-        "home": "+271"
+        "away": "-385",
+        "home": "+306"
       },
       "detail": "1/2 - 8:00 PM EST",
       "final": false,
@@ -1308,7 +1308,7 @@
         "winner": null,
         "record": "10-5"
       },
-      "line": "KC -7",
+      "line": "KC -7.5",
       "overUnder": 43.5,
       "venue": "SoFi Stadium",
       "city": "Inglewood",
@@ -1326,9 +1326,9 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly sunny",
-        "tempF": 53,
-        "tempC": 12
+        "text": "Hazy sunshine",
+        "tempF": 55,
+        "tempC": 13
       },
       "moneyline": {
         "away": "-159",
@@ -1370,13 +1370,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 40,
+        "text": "Mostly sunny",
+        "tempF": 39,
         "tempC": 4
       },
       "moneyline": {
-        "away": "+189",
-        "home": "-227"
+        "away": "+196",
+        "home": "-236"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1414,13 +1414,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
+        "text": "Intermittent clouds",
         "tempF": 64,
         "tempC": 18
       },
       "moneyline": {
-        "away": "+140",
-        "home": "-165"
+        "away": "+150",
+        "home": "-177"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1440,7 +1440,7 @@
         "winner": null,
         "record": "8-6-1"
       },
-      "line": "DAL -3",
+      "line": "DAL -3.5",
       "overUnder": 53.5,
       "venue": "AT&T Stadium",
       "city": "Arlington",
@@ -1459,12 +1459,12 @@
       "clock": null,
       "weather": {
         "text": "Hazy sunshine",
-        "tempF": 54,
-        "tempC": 12
+        "tempF": 56,
+        "tempC": 13
       },
       "moneyline": {
-        "away": "-124",
-        "home": "+105"
+        "away": "-123",
+        "home": "+104"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1502,7 +1502,7 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
+        "text": "Sunny",
         "tempF": 74,
         "tempC": 23
       },
@@ -1528,7 +1528,7 @@
         "winner": null,
         "record": "13-2"
       },
-      "line": "BUF -17.5",
+      "line": "BUF -16.5",
       "overUnder": 43.5,
       "venue": "Hard Rock Stadium",
       "city": "Miami Gardens",
@@ -1547,12 +1547,12 @@
       "clock": null,
       "weather": {
         "text": "Sunny",
-        "tempF": 40,
-        "tempC": 4
+        "tempF": 41,
+        "tempC": 5
       },
       "moneyline": {
-        "away": "-210",
-        "home": "+175"
+        "away": "-206",
+        "home": "+172"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1595,8 +1595,8 @@
         "tempC": 21
       },
       "moneyline": {
-        "away": "-189",
-        "home": "+159"
+        "away": "-191",
+        "home": "+160"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1635,12 +1635,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 49,
-        "tempC": 9
+        "tempF": 46,
+        "tempC": 8
       },
       "moneyline": {
-        "away": "-174",
-        "home": "+146"
+        "away": "-172",
+        "home": "+145"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1678,13 +1678,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Partly sunny",
+        "text": "Intermittent clouds",
         "tempF": 58,
         "tempC": 14
       },
       "moneyline": {
-        "away": "-272",
-        "home": "+223"
+        "away": "-281",
+        "home": "+230"
       },
       "detail": "1/3 - 4:05 PM EST",
       "final": false,
@@ -1723,12 +1723,12 @@
       "clock": null,
       "weather": {
         "text": "Hazy sunshine",
-        "tempF": 42,
-        "tempC": 6
+        "tempF": 39,
+        "tempC": 4
       },
       "moneyline": {
-        "away": "+180",
-        "home": "-217"
+        "away": "+174",
+        "home": "-208"
       },
       "detail": "1/3 - 4:25 PM EST",
       "final": false,
@@ -1749,7 +1749,7 @@
         "record": "12-3"
       },
       "line": "CHI -4.5",
-      "overUnder": 51.5,
+      "overUnder": 49.5,
       "venue": "Soldier Field",
       "city": "Chicago",
       "tv": [
@@ -1767,12 +1767,12 @@
       "clock": null,
       "weather": {
         "text": "Rain",
-        "tempF": 60,
-        "tempC": 16
+        "tempF": 55,
+        "tempC": 13
       },
       "moneyline": {
-        "away": "+900",
-        "home": "-1580"
+        "away": "+930",
+        "home": "-1680"
       },
       "detail": "1/3 - 4:25 PM EST",
       "final": false,
@@ -1792,8 +1792,8 @@
         "winner": null,
         "record": "4-11"
       },
-      "line": "SF -17.5",
-      "overUnder": 41.5,
+      "line": "SF -16.5",
+      "overUnder": 40.5,
       "venue": "Levi's Stadium",
       "city": "Santa Clara",
       "tv": [
@@ -1810,13 +1810,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Clear",
-        "tempF": 25,
-        "tempC": -4
+        "text": "Partly cloudy",
+        "tempF": 29,
+        "tempC": -2
       },
       "moneyline": {
-        "away": "-154",
-        "home": "+130"
+        "away": "-153",
+        "home": "+129"
       },
       "detail": "1/3 - 8:20 PM EST",
       "final": false,
@@ -1855,12 +1855,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 38,
-        "tempC": 3
+        "tempF": 36,
+        "tempC": 2
       },
       "moneyline": {
-        "away": "+150",
-        "home": "-179"
+        "away": "+144",
+        "home": "-172"
       },
       "detail": "1/4 - 8:15 PM EST",
       "final": false,
@@ -1881,7 +1881,7 @@
         "record": "6-9"
       },
       "line": "GB -3.5",
-      "overUnder": 43.5,
+      "overUnder": 41.5,
       "venue": "Lambeau Field",
       "city": "Green Bay",
       "tv": [
