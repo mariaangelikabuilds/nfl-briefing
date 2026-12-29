@@ -1,5 +1,5 @@
 {
-  "now_perth": "Tue, 29 Dec, 6:12 am",
+  "now_perth": "Tue, 29 Dec, 2:40 pm",
   "bengals_next": {
     "id": "401873156",
     "week": 17,
@@ -13,8 +13,8 @@
       "tempC": 1
     },
     "moneyline": {
-      "away": "+329",
-      "home": "-419"
+      "away": "+360",
+      "home": "-464"
     },
     "detail": "12/31 - 8:15 PM EST",
     "final": false,
@@ -34,7 +34,7 @@
       "winner": null,
       "record": "5-9-1"
     },
-    "line": "CIN -7.5",
+    "line": "CIN -8.5",
     "overUnder": 51.5,
     "venue": "Paycor Stadium",
     "city": "Cincinnati",
@@ -289,6 +289,24 @@
   },
   "news_bengals": [
     {
+      "headline": "Live tracking 2026 NFL playoff picture after Week 16: Bracket, seeds, draft order",
+      "summary": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
+      "published": "2026-12-29T04:31:58Z",
+      "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
+    },
+    {
+      "headline": "Joe Burrow details pregame run-in with giant American flag before Bengals-Colts",
+      "summary": "Before throwing four touchdowns against the Colts, the Bengals' quarterback had to navigate an unexpected pregame obstacle.",
+      "published": "2026-12-29T02:33:34Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50905136/joe-burrow-bengals-american-flag-pregame-colts"
+    },
+    {
+      "headline": "Cold weather, bold fashion: Jahmyr Gibbs, Detroit Lions lead NFL Week 16 arrivals",
+      "summary": "NFL players set the tone in Week 16 by arriving in style.",
+      "published": "2026-12-29T00:22:52Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
+    },
+    {
       "headline": "Week 17 odds for every game: Bears early favorites over Lions",
       "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 17.",
       "published": "2026-12-28T19:19:34Z",
@@ -307,12 +325,6 @@
       "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
     },
     {
-      "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-      "summary": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
-      "published": "2026-12-28T16:48:32Z",
-      "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
-    },
-    {
       "headline": "NFL Week 16: Big takeaways, questions and fantasy spin from every weekend game",
       "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out this weekend's games.",
       "published": "2026-12-28T05:49:21Z",
@@ -323,21 +335,27 @@
       "summary": "Timely field goals can change game trajectories in a dramatic fashion. Check out the longest field goals in NFL history now.",
       "published": "2026-12-28T05:05:37Z",
       "url": "https://www.espn.com/nfl/story/_/id/40994229/what-longest-field-goals-nfl-history"
-    },
-    {
-      "headline": "Cold weather, bold fashion: Grant Delpit, Cleveland Browns lead NFL Week 16 arrivals",
-      "summary": "NFL players set the tone in Week 16 by arriving in style.",
-      "published": "2026-12-28T01:24:28Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
-    },
-    {
-      "headline": "Panthers troll Steelers multiple times after win to headline NFL Week 16 trolls",
-      "summary": "The pettiness was on full display by NFL teams in Week 16, led by the Carolina Panthers.",
-      "published": "2026-12-28T01:11:15Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50896096/nfl-week-16-trolls"
     }
   ],
   "news_opponent": [
+    {
+      "headline": "Ravens shut down Lamar Jackson for the season",
+      "summary": "Jamison Hensley breaks down the situation regarding Lamar Jackson's return to football and contract negotiations.",
+      "published": "2026-12-29T04:43:55Z",
+      "url": "https://www.espn.com/video/clip/_/id/50906765/ravens-shut-lamar-jackson-season"
+    },
+    {
+      "headline": "Ravens' Henry, 32, 'not tripping' over age amid worst season in 9 years",
+      "summary": "Baltimore Ravens running back Derrick Henry confidently pushed back against questions that he's declining at the age of 32.",
+      "published": "2026-12-29T02:08:21Z",
+      "url": "https://www.espn.com/soccer/story/_/id/50905118/baltimore-ravens-derrick-henry-worst-season-9-years"
+    },
+    {
+      "headline": "Cold weather, bold fashion: Jahmyr Gibbs, Detroit Lions lead NFL Week 16 arrivals",
+      "summary": "NFL players set the tone in Week 16 by arriving in style.",
+      "published": "2026-12-29T00:22:52Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
+    },
     {
       "headline": "Week 17 odds for every game: Bears early favorites over Lions",
       "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 17.",
@@ -367,24 +385,6 @@
       "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out this weekend's games.",
       "published": "2026-12-28T05:49:21Z",
       "url": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026"
-    },
-    {
-      "headline": "What are the longest field goals in NFL history?",
-      "summary": "Timely field goals can change game trajectories in a dramatic fashion. Check out the longest field goals in NFL history now.",
-      "published": "2026-12-28T05:05:37Z",
-      "url": "https://www.espn.com/nfl/story/_/id/40994229/what-longest-field-goals-nfl-history"
-    },
-    {
-      "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-      "summary": "Check here for top moments and TDs from Week 16.",
-      "published": "2026-12-28T04:54:27Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026"
-    },
-    {
-      "headline": "Tyler Loop's perseverance ended Ravens' 9-game winless streak",
-      "summary": "Jamison Hensley reports on how Tyler Loop's perseverance helped the Ravens beat the Brown",
-      "published": "2026-12-28T01:47:22Z",
-      "url": "https://www.espn.com/video/clip/_/id/50896915/tyler-loop-perseverance-ended-ravens-9-game-winless-streak"
     }
   ],
   "league_week": 17,
@@ -1178,44 +1178,56 @@
       "week": 16,
       "kickoff": "2026-12-29T01:15Z",
       "timeValid": true,
-      "state": "pre",
+      "state": "post",
       "clock": null,
-      "weather": {
-        "text": "Clear",
-        "tempF": 35,
-        "tempC": 2
-      },
-      "moneyline": {
-        "away": "+260",
-        "home": "-321"
-      },
-      "detail": "12/28 - 8:15 PM EST",
-      "final": false,
+      "weather": null,
+      "moneyline": null,
+      "detail": "Final",
+      "final": true,
       "home": {
         "id": "8",
         "abbr": "DET",
         "name": "Detroit Lions",
-        "score": null,
-        "winner": null,
-        "record": "11-3"
+        "score": 17,
+        "winner": true,
+        "record": "12-3"
       },
       "away": {
         "id": "19",
         "abbr": "NYG",
         "name": "New York Giants",
-        "score": null,
-        "winner": null,
-        "record": "8-5-1"
+        "score": 10,
+        "winner": false,
+        "record": "8-6-1"
       },
-      "line": "DET -7",
-      "overUnder": 50.5,
+      "line": null,
+      "overUnder": null,
       "venue": "Ford Field",
       "city": "Detroit",
       "tv": [
         "ESPN",
         "ABC"
       ],
-      "leaders": [],
+      "leaders": [
+        {
+          "stat": "passingYards",
+          "line": "24/32, 275 YDS, 1 TD",
+          "player": "Jared Goff",
+          "team": null
+        },
+        {
+          "stat": "rushingYards",
+          "line": "25 CAR, 94 YDS, 1 TD",
+          "player": "Jahmyr Gibbs",
+          "team": null
+        },
+        {
+          "stat": "receivingYards",
+          "line": "5 REC, 104 YDS",
+          "player": "Amon-Ra St. Brown",
+          "team": null
+        }
+      ],
       "kickoff_perth": "Tue, 29 Dec, 9:15 am"
     },
     {
@@ -1227,12 +1239,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 67,
-        "tempC": 19
+        "tempF": 63,
+        "tempC": 17
       },
       "moneyline": {
-        "away": "+254",
-        "home": "-314"
+        "away": "+248",
+        "home": "-305"
       },
       "detail": "1/2 - 4:30 PM EST",
       "final": false,
@@ -1275,8 +1287,8 @@
         "tempC": 16
       },
       "moneyline": {
-        "away": "-346",
-        "home": "+278"
+        "away": "-336",
+        "home": "+271"
       },
       "detail": "1/2 - 8:00 PM EST",
       "final": false,
@@ -1319,7 +1331,7 @@
         "tempC": 12
       },
       "moneyline": {
-        "away": "-158",
+        "away": "-159",
         "home": "+134"
       },
       "detail": "1/3 - 1:00 PM EST",
@@ -1363,8 +1375,8 @@
         "tempC": 4
       },
       "moneyline": {
-        "away": "+191",
-        "home": "-229"
+        "away": "+189",
+        "home": "-227"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1385,7 +1397,7 @@
         "record": "4-11"
       },
       "line": "CLE -4.5",
-      "overUnder": 39.5,
+      "overUnder": 40.5,
       "venue": "Huntington Bank Field",
       "city": "Cleveland",
       "tv": [
@@ -1407,8 +1419,8 @@
         "tempC": 18
       },
       "moneyline": {
-        "away": "+116",
-        "home": "-138"
+        "away": "+140",
+        "home": "-165"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1426,9 +1438,9 @@
         "name": "New York Giants",
         "score": null,
         "winner": null,
-        "record": "8-5-1"
+        "record": "8-6-1"
       },
-      "line": "DAL -2.5",
+      "line": "DAL -3",
       "overUnder": 53.5,
       "venue": "AT&T Stadium",
       "city": "Arlington",
@@ -1451,8 +1463,8 @@
         "tempC": 12
       },
       "moneyline": {
-        "away": "-123",
-        "home": "+104"
+        "away": "-124",
+        "home": "+105"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1491,12 +1503,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 72,
-        "tempC": 22
+        "tempF": 74,
+        "tempC": 23
       },
       "moneyline": {
-        "away": "-1280",
-        "home": "+790"
+        "away": "-1600",
+        "home": "+910"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1516,8 +1528,8 @@
         "winner": null,
         "record": "13-2"
       },
-      "line": "BUF -15.5",
-      "overUnder": 44.5,
+      "line": "BUF -17.5",
+      "overUnder": 43.5,
       "venue": "Hard Rock Stadium",
       "city": "Miami Gardens",
       "tv": [
@@ -1535,12 +1547,12 @@
       "clock": null,
       "weather": {
         "text": "Sunny",
-        "tempF": 41,
-        "tempC": 5
+        "tempF": 40,
+        "tempC": 4
       },
       "moneyline": {
-        "away": "-202",
-        "home": "+169"
+        "away": "-210",
+        "home": "+175"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1579,11 +1591,11 @@
       "clock": null,
       "weather": {
         "text": "Sunny",
-        "tempF": 69,
+        "tempF": 70,
         "tempC": 21
       },
       "moneyline": {
-        "away": "-190",
+        "away": "-189",
         "home": "+159"
       },
       "detail": "1/3 - 1:00 PM EST",
@@ -1627,8 +1639,8 @@
         "tempC": 9
       },
       "moneyline": {
-        "away": "-173",
-        "home": "+145"
+        "away": "-174",
+        "home": "+146"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1671,8 +1683,8 @@
         "tempC": 14
       },
       "moneyline": {
-        "away": "-274",
-        "home": "+225"
+        "away": "-272",
+        "home": "+223"
       },
       "detail": "1/3 - 4:05 PM EST",
       "final": false,
@@ -1715,8 +1727,8 @@
         "tempC": 6
       },
       "moneyline": {
-        "away": "+171",
-        "home": "-204"
+        "away": "+180",
+        "home": "-217"
       },
       "detail": "1/3 - 4:25 PM EST",
       "final": false,
@@ -1734,10 +1746,10 @@
         "name": "Detroit Lions",
         "score": null,
         "winner": null,
-        "record": "11-3"
+        "record": "12-3"
       },
       "line": "CHI -4.5",
-      "overUnder": 50.5,
+      "overUnder": 51.5,
       "venue": "Soldier Field",
       "city": "Chicago",
       "tv": [
@@ -1755,12 +1767,12 @@
       "clock": null,
       "weather": {
         "text": "Rain",
-        "tempF": 59,
-        "tempC": 15
+        "tempF": 60,
+        "tempC": 16
       },
       "moneyline": {
-        "away": "+950",
-        "home": "-1720"
+        "away": "+900",
+        "home": "-1580"
       },
       "detail": "1/3 - 4:25 PM EST",
       "final": false,
@@ -1781,7 +1793,7 @@
         "record": "4-11"
       },
       "line": "SF -17.5",
-      "overUnder": 42.5,
+      "overUnder": 41.5,
       "venue": "Levi's Stadium",
       "city": "Santa Clara",
       "tv": [
@@ -1799,12 +1811,12 @@
       "clock": null,
       "weather": {
         "text": "Clear",
-        "tempF": 33,
-        "tempC": 1
+        "tempF": 25,
+        "tempC": -4
       },
       "moneyline": {
-        "away": "-156",
-        "home": "+132"
+        "away": "-154",
+        "home": "+130"
       },
       "detail": "1/3 - 8:20 PM EST",
       "final": false,
@@ -1843,11 +1855,11 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 37,
+        "tempF": 38,
         "tempC": 3
       },
       "moneyline": {
-        "away": "+151",
+        "away": "+150",
         "home": "-179"
       },
       "detail": "1/4 - 8:15 PM EST",
@@ -1869,7 +1881,7 @@
         "record": "6-9"
       },
       "line": "GB -3.5",
-      "overUnder": 42.5,
+      "overUnder": 43.5,
       "venue": "Lambeau Field",
       "city": "Green Bay",
       "tv": [

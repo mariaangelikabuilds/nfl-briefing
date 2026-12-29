@@ -238,19 +238,10 @@
     "401873151",
     "401873152",
     "401873153",
-    "401873154"
+    "401873154",
+    "401873155"
   ],
   "briefing": {
-    "league": {
-      "lines": [
-        " Buffalo is 13-2 after winning 24-20 in Denver. San Francisco also sits 13-2 but lost 20-9 at Kansas City, where Brock Purdy went 20/33 for 206 yards and two picks.",
-        "Jacksonville is 11-4 after a 30-24 win in Dallas. Dak Prescott threw for 287 yards and 3 TDs with 2 INTs and still lost at home.",
-        "Chicago is 12-3 after edging Green Bay 21-19 on Christmas. The Bears host Detroit in Week 17 as 3.5-point favourites, total 51.5, Mon 4 Jan 5:25 am Perth.",
-        "Carolina went to Pittsburgh and won 16-6. Chuba Hubbard had 27 carries for 124 yards and a TD. Steelers drop to 8-6-1 and are only 1.5-point favourites at Tennessee next.",
-        "Washington won 17-10 in Minnesota to reach 7-7-1. The Vikings fall to 10-5 and are 3.5-point road favourites at the Jets in Week 17.",
-        "Detroit hosts the Giants Tue, 29 Dec, 9:15 am Perth to close Week 16. Lions are 6.5-point favourites, total 50.5."
-      ]
-    },
     "pregame": null,
     "pregame_for": "401873156",
     "postgame": {
@@ -263,8 +254,18 @@
       "division_meaning": "Bengals are 10-5 atop the AFC North at plus 79, a clear game up on Pittsburgh at 8-5-1 and Cleveland at 8-6. Baltimore is 4-9-1. Next up is the Ravens at Paycor, Fri 1 Jan 9:15am Perth, CIN -7.",
       "the_take": "The run game carried this one: 189 yards on 33 carries at 5.7 a pop, with Burrow averaging 4.4 yards an attempt. Worth watching whether that is a plan or a one-week look."
     },
-    "postgame_for": "401873145"
+    "postgame_for": "401873145",
+    "league": {
+      "lines": [
+        " Bears and Lions both sit 12-3 and meet at Soldier Field, Mon 4 Jan 5:25am Perth. Chicago is -4.5 with a total of 51.5 after beating Green Bay 21-19 in Week 16.",
+        "San Francisco fell at Kansas City 20-9, Brock Purdy 20/33 for 206 and 2 INTs. The 49ers are 13-2 and open -17.5 at home against the 4-11 Eagles.",
+        "Buffalo is 13-2 after winning 24-20 in Denver. Next up is Miami, 1-14, with the Bills laid at -17.5 and a 43.5 total.",
+        "Carolina won 16-6 in Pittsburgh behind Chuba Hubbard's 27 car, 124 yds, 1 TD. The Panthers are 9-6 and get Seattle at home as 3-point dogs.",
+        "Jacksonville is 11-4 after a 30-24 win in Dallas and hosts Washington on Sun 3 Jan 5:30am Perth as JAX -7, total 45.5.",
+        "Pittsburgh, 8-6-1, is only -1.5 at 3-12 Tennessee with a 37.5 total. Cleveland, 8-7, is -4.5 at home against Indianapolis."
+      ]
+    }
   },
-  "written_at": "2026-12-28T05:40:09.409Z",
+  "written_at": "2026-12-29T06:40:16.344Z",
   "last_error": null
 }
