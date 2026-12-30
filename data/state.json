@@ -242,17 +242,21 @@
     "401873155"
   ],
   "briefing": {
-    "league": {
-      "lines": [
-        " Bears and Lions both sit 12-3 and meet at Soldier Field, Mon 4 Jan 5:25am Perth. Chicago is -4.5 with a total of 51.5 after beating Green Bay 21-19 in Week 16.",
-        "San Francisco fell at Kansas City 20-9, Brock Purdy 20/33 for 206 and 2 INTs. The 49ers are 13-2 and open -17.5 at home against the 4-11 Eagles.",
-        "Buffalo is 13-2 after winning 24-20 in Denver. Next up is Miami, 1-14, with the Bills laid at -17.5 and a 43.5 total.",
-        "Carolina won 16-6 in Pittsburgh behind Chuba Hubbard's 27 car, 124 yds, 1 TD. The Panthers are 9-6 and get Seattle at home as 3-point dogs.",
-        "Jacksonville is 11-4 after a 30-24 win in Dallas and hosts Washington on Sun 3 Jan 5:30am Perth as JAX -7, total 45.5.",
-        "Pittsburgh, 8-6-1, is only -1.5 at 3-12 Tennessee with a 37.5 total. Cleveland, 8-7, is -4.5 at home against Indianapolis."
-      ]
+    "pregame": {
+      "matchup_read": "Thursday night at Paycor, Bengals 10-5 against a 5-9-1 Ravens team playing out the string. Line is CIN -10.5 with a 51.5 total, kickoff 9:15 am Friday Perth time on Prime Video. Mostly clear, 1C.",
+      "storylines": [
+        "Cincinnati just hung 41 on Indianapolis, with Burrow going 17/23 for 117 yards and 4 touchdowns and the defense forcing five Colts turnovers.",
+        "ESPN headline: Ravens have shut down Lamar Jackson for the season, with contract talks in the background.",
+        "Baltimore arrives on a W1 after beating Cleveland 23-20 in overtime, but sits at minus-53 point differential.",
+        "ESPN's Week 17 clinching scenarios piece says all 14 playoff spots could be locked this week."
+      ],
+      "watch_for": [
+        "Ground game. Perine carried 20 times for 137 yards and a score in Indy, and Cincinnati ran for 189 yards on 33 attempts.",
+        "Red zone work. The Bengals went 5-6 inside the 20 against the Colts, which is how 299 total yards became 41 points.",
+        "Penalties. Six for 59 yards last week. At minus-10.5, sloppy drives are how a bad team hangs around."
+      ],
+      "the_call": "Bengals cover the 10.5. Baltimore is without Jackson for the year per the headline, and Cincinnati's short-field scoring plus the run game should turn this into a four-score night."
     },
-    "pregame": null,
     "pregame_for": "401873156",
     "postgame": {
       "what_decided_it": "Cincinnati lost the yardage battle 299 to 383 and won by 18 because of turnovers. Indy coughed it up five times, four of them Richardson picks. Burrow turned short fields into points: 5-of-6 in the red zone.",
@@ -264,8 +268,18 @@
       "division_meaning": "Bengals are 10-5 atop the AFC North at plus 79, a clear game up on Pittsburgh at 8-5-1 and Cleveland at 8-6. Baltimore is 4-9-1. Next up is the Ravens at Paycor, Fri 1 Jan 9:15am Perth, CIN -7.",
       "the_take": "The run game carried this one: 189 yards on 33 carries at 5.7 a pop, with Burrow averaging 4.4 yards an attempt. Worth watching whether that is a plan or a one-week look."
     },
-    "postgame_for": "401873145"
+    "postgame_for": "401873145",
+    "league": {
+      "lines": [
+        "Bears 12-3 host Lions 12-3 on Mon 4 Jan, 5:25 am Perth, CHI -5.5, total 49.5. Best game of the week and an NFC North seeding swing.",
+        "Buffalo is 13-2 after winning 24-20 at Denver. San Francisco is also 13-2 but lost 20-9 at Kansas City, Purdy throwing two picks.",
+        "Jacksonville is 11-4 after 30-24 at Dallas and hosts Washington on Sun 3 Jan, 5:30 am Perth, JAX -6.5.",
+        "Pittsburgh fell to 8-6-1 losing 16-6 at home to Carolina, who are now 9-6. Steelers are only PIT -2.5 at Tennessee.",
+        "Cleveland is 8-7 after the overtime loss in Baltimore and hosts the 4-11 Colts as a 4.5-point favourite.",
+        "Chargers beat Miami 22-20, dropping the Dolphins to 1-14. Goodell praised both teams for playing to win, per ESPN."
+      ]
+    }
   },
-  "written_at": "2026-12-29T06:40:16.344Z",
+  "written_at": "2026-12-30T05:44:57.500Z",
   "last_error": null
 }
