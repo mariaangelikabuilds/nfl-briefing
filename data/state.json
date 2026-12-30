@@ -242,6 +242,16 @@
     "401873155"
   ],
   "briefing": {
+    "league": {
+      "lines": [
+        "Bears 12-3 host Lions 12-3 on Mon 4 Jan, 5:25 am Perth, CHI -5.5, total 49.5. Best game of the week and an NFC North seeding swing.",
+        "Buffalo is 13-2 after winning 24-20 at Denver. San Francisco is also 13-2 but lost 20-9 at Kansas City, Purdy throwing two picks.",
+        "Jacksonville is 11-4 after 30-24 at Dallas and hosts Washington on Sun 3 Jan, 5:30 am Perth, JAX -6.5.",
+        "Pittsburgh fell to 8-6-1 losing 16-6 at home to Carolina, who are now 9-6. Steelers are only PIT -2.5 at Tennessee.",
+        "Cleveland is 8-7 after the overtime loss in Baltimore and hosts the 4-11 Colts as a 4.5-point favourite.",
+        "Chargers beat Miami 22-20, dropping the Dolphins to 1-14. Goodell praised both teams for playing to win, per ESPN."
+      ]
+    },
     "pregame": {
       "matchup_read": "Thursday night at Paycor, Bengals 10-5 against a 5-9-1 Ravens team playing out the string. Line is CIN -10.5 with a 51.5 total, kickoff 9:15 am Friday Perth time on Prime Video. Mostly clear, 1C.",
       "storylines": [
@@ -268,17 +278,7 @@
       "division_meaning": "Bengals are 10-5 atop the AFC North at plus 79, a clear game up on Pittsburgh at 8-5-1 and Cleveland at 8-6. Baltimore is 4-9-1. Next up is the Ravens at Paycor, Fri 1 Jan 9:15am Perth, CIN -7.",
       "the_take": "The run game carried this one: 189 yards on 33 carries at 5.7 a pop, with Burrow averaging 4.4 yards an attempt. Worth watching whether that is a plan or a one-week look."
     },
-    "postgame_for": "401873145",
-    "league": {
-      "lines": [
-        "Bears 12-3 host Lions 12-3 on Mon 4 Jan, 5:25 am Perth, CHI -5.5, total 49.5. Best game of the week and an NFC North seeding swing.",
-        "Buffalo is 13-2 after winning 24-20 at Denver. San Francisco is also 13-2 but lost 20-9 at Kansas City, Purdy throwing two picks.",
-        "Jacksonville is 11-4 after 30-24 at Dallas and hosts Washington on Sun 3 Jan, 5:30 am Perth, JAX -6.5.",
-        "Pittsburgh fell to 8-6-1 losing 16-6 at home to Carolina, who are now 9-6. Steelers are only PIT -2.5 at Tennessee.",
-        "Cleveland is 8-7 after the overtime loss in Baltimore and hosts the 4-11 Colts as a 4.5-point favourite.",
-        "Chargers beat Miami 22-20, dropping the Dolphins to 1-14. Goodell praised both teams for playing to win, per ESPN."
-      ]
-    }
+    "postgame_for": "401873145"
   },
   "written_at": "2026-12-30T05:44:57.500Z",
   "last_error": null

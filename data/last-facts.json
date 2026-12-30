@@ -1,5 +1,5 @@
 {
-  "now_perth": "Wed, 30 Dec, 1:44 pm",
+  "now_perth": "Thu, 31 Dec, 3:16 am",
   "bengals_next": {
     "id": "401873156",
     "week": 17,
@@ -8,13 +8,13 @@
     "state": "pre",
     "clock": null,
     "weather": {
-      "text": "Mostly clear",
+      "text": "Partly cloudy",
       "tempF": 33,
       "tempC": 1
     },
     "moneyline": {
-      "away": "+394",
-      "home": "-516"
+      "away": "+403",
+      "home": "-531"
     },
     "detail": "12/31 - 8:15 PM EST",
     "final": false,
@@ -100,7 +100,7 @@
     ],
     "kickoff_perth": "Sun, 27 Dec, 5:30 am"
   },
-  "write_pregame": true,
+  "write_pregame": false,
   "write_postgame": false,
   "division": {
     "name": "AFC North",
@@ -289,6 +289,18 @@
   },
   "news_bengals": [
     {
+      "headline": "NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more",
+      "summary": "Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason? And could we see any playoff race surprises?",
+      "published": "2026-12-30T16:30:00Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026"
+    },
+    {
+      "headline": "Week 17 odds for every game: Bears early favorites over Lions",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 17.",
+      "published": "2026-12-30T14:22:43Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals"
+    },
+    {
       "headline": "NFL Week 17 playoff picture: Clinching scenarios for postseason spots, divisions",
       "summary": "It's possible all 14 playoff spots could be secured in Week 17, as well as the 1-seeds in both conferences. Here's how it could all happen.",
       "published": "2026-12-29T19:19:07Z",
@@ -323,25 +335,25 @@
       "summary": "NFL players set the tone in Week 16 by arriving in style.",
       "published": "2026-12-29T00:22:52Z",
       "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
-    },
-    {
-      "headline": "Week 17 odds for every game: Bears early favorites over Lions",
-      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 17.",
-      "published": "2026-12-29T15:18:17Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals"
-    },
-    {
-      "headline": "Early bets for Week 17: 3 totals and 1 spread to take now",
-      "summary": "Which Week 17 lines offered immediate value once odds came out? Here are the games we're jumping on now.",
-      "published": "2026-12-29T15:27:14Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50900891/nfl-week-17-betting-odds-props-early-picks-predictions"
     }
   ],
   "news_opponent": [
     {
+      "headline": "NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more",
+      "summary": "Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason? And could we see any playoff race surprises?",
+      "published": "2026-12-30T16:30:00Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026"
+    },
+    {
+      "headline": "Week 17 odds for every game: Bears early favorites over Lions",
+      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 17.",
+      "published": "2026-12-30T14:22:43Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals"
+    },
+    {
       "headline": "Goodell applauds Fins, Bolts playing to win despite No. 1 pick closer with loss",
       "summary": "NFL commissioner Roger Goodell wrote in a memo that \"Week 16 was one of the proudest moments\" of the season for him because of the intensity of the competition.",
-      "published": "2026-12-29T23:47:19Z",
+      "published": "2026-12-30T11:52:33Z",
       "url": "https://www.espn.com/nfl/story/_/id/50913905/goodell-applauds-dolphins-chargers-trying-win-game"
     },
     {
@@ -373,18 +385,6 @@
       "summary": "NFL players set the tone in Week 16 by arriving in style.",
       "published": "2026-12-29T00:22:52Z",
       "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
-    },
-    {
-      "headline": "Week 17 odds for every game: Bears early favorites over Lions",
-      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 17.",
-      "published": "2026-12-29T15:18:17Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals"
-    },
-    {
-      "headline": "Early bets for Week 17: 3 totals and 1 spread to take now",
-      "summary": "Which Week 17 lines offered immediate value once odds came out? Here are the games we're jumping on now.",
-      "published": "2026-12-29T15:27:14Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50900891/nfl-week-17-betting-odds-props-early-picks-predictions"
     }
   ],
   "league_week": 17,
@@ -1238,13 +1238,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Sunny",
-        "tempF": 66,
-        "tempC": 19
+        "text": "Mostly sunny",
+        "tempF": 65,
+        "tempC": 18
       },
       "moneyline": {
-        "away": "+238",
-        "home": "-292"
+        "away": "+248",
+        "home": "-304"
       },
       "detail": "1/2 - 4:30 PM EST",
       "final": false,
@@ -1287,8 +1287,8 @@
         "tempC": 16
       },
       "moneyline": {
-        "away": "-391",
-        "home": "+310"
+        "away": "-406",
+        "home": "+320"
       },
       "detail": "1/2 - 8:00 PM EST",
       "final": false,
@@ -1326,13 +1326,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Hazy sunshine",
-        "tempF": 55,
-        "tempC": 13
+        "text": "Mostly cloudy",
+        "tempF": 50,
+        "tempC": 10
       },
       "moneyline": {
-        "away": "-154",
-        "home": "+130"
+        "away": "-145",
+        "home": "+123"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1352,7 +1352,7 @@
         "winner": null,
         "record": "5-10"
       },
-      "line": "NO -3",
+      "line": "NO -2.5",
       "overUnder": 44.5,
       "venue": "Mercedes-Benz Stadium",
       "city": "Atlanta",
@@ -1370,13 +1370,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly sunny",
-        "tempF": 39,
+        "text": "Sunny",
+        "tempF": 40,
         "tempC": 4
       },
       "moneyline": {
-        "away": "+193",
-        "home": "-233"
+        "away": "+219",
+        "home": "-267"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1396,7 +1396,7 @@
         "winner": null,
         "record": "4-11"
       },
-      "line": "CLE -4.5",
+      "line": "CLE -5.5",
       "overUnder": 40.5,
       "venue": "Huntington Bank Field",
       "city": "Cleveland",
@@ -1415,12 +1415,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 63,
-        "tempC": 17
+        "tempF": 64,
+        "tempC": 18
       },
       "moneyline": {
-        "away": "+155",
-        "home": "-184"
+        "away": "+135",
+        "home": "-160"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1440,7 +1440,7 @@
         "winner": null,
         "record": "8-6-1"
       },
-      "line": "DAL -3.5",
+      "line": "DAL -3",
       "overUnder": 53.5,
       "venue": "AT&T Stadium",
       "city": "Arlington",
@@ -1458,13 +1458,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Hazy sunshine",
+        "text": "Cloudy",
         "tempF": 55,
         "tempC": 13
       },
       "moneyline": {
-        "away": "-137",
-        "home": "+116"
+        "away": "-138",
+        "home": "+117"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1485,7 +1485,7 @@
         "record": "8-6-1"
       },
       "line": "PIT -2.5",
-      "overUnder": 37.5,
+      "overUnder": 38.5,
       "venue": "Nissan Stadium",
       "city": "Nashville",
       "tv": [
@@ -1503,12 +1503,12 @@
       "clock": null,
       "weather": {
         "text": "Sunny",
-        "tempF": 75,
-        "tempC": 24
+        "tempF": 74,
+        "tempC": 23
       },
       "moneyline": {
-        "away": "-1240",
-        "home": "+770"
+        "away": "-1380",
+        "home": "+830"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1528,7 +1528,7 @@
         "winner": null,
         "record": "13-2"
       },
-      "line": "BUF -17.5",
+      "line": "BUF -15.5",
       "overUnder": 43.5,
       "venue": "Hard Rock Stadium",
       "city": "Miami Gardens",
@@ -1547,12 +1547,12 @@
       "clock": null,
       "weather": {
         "text": "Sunny",
-        "tempF": 40,
+        "tempF": 39,
         "tempC": 4
       },
       "moneyline": {
-        "away": "-205",
-        "home": "+171"
+        "away": "-201",
+        "home": "+168"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1573,7 +1573,7 @@
         "record": "10-5"
       },
       "line": "MIN -4.5",
-      "overUnder": 37.5,
+      "overUnder": 38.5,
       "venue": "MetLife Stadium",
       "city": "East Rutherford",
       "tv": [
@@ -1634,12 +1634,12 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 50,
-        "tempC": 10
+        "text": "Mostly cloudy",
+        "tempF": 48,
+        "tempC": 9
       },
       "moneyline": {
-        "away": "-183",
+        "away": "-184",
         "home": "+154"
       },
       "detail": "1/3 - 1:00 PM EST",
@@ -1678,13 +1678,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Intermittent clouds",
-        "tempF": 59,
-        "tempC": 15
+        "text": "Mostly cloudy",
+        "tempF": 60,
+        "tempC": 16
       },
       "moneyline": {
-        "away": "-269",
-        "home": "+221"
+        "away": "-265",
+        "home": "+218"
       },
       "detail": "1/3 - 4:05 PM EST",
       "final": false,
@@ -1704,7 +1704,7 @@
         "winner": null,
         "record": "6-9"
       },
-      "line": "LV -6",
+      "line": "LV -5.5",
       "overUnder": 46.5,
       "venue": "State Farm Stadium",
       "city": "Glendale",
@@ -1722,13 +1722,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Hazy sunshine",
-        "tempF": 42,
+        "text": "Cloudy",
+        "tempF": 43,
         "tempC": 6
       },
       "moneyline": {
-        "away": "+188",
-        "home": "-227"
+        "away": "+189",
+        "home": "-228"
       },
       "detail": "1/3 - 4:25 PM EST",
       "final": false,
@@ -1766,13 +1766,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Rain",
-        "tempF": 55,
-        "tempC": 13
+        "text": "Cloudy",
+        "tempF": 58,
+        "tempC": 14
       },
       "moneyline": {
-        "away": "+900",
-        "home": "-1580"
+        "away": "+970",
+        "home": "-1780"
       },
       "detail": "1/3 - 4:25 PM EST",
       "final": false,
@@ -1793,7 +1793,7 @@
         "record": "4-11"
       },
       "line": "SF -16.5",
-      "overUnder": 40.5,
+      "overUnder": 41.5,
       "venue": "Levi's Stadium",
       "city": "Santa Clara",
       "tv": [
@@ -1810,13 +1810,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Partly cloudy",
-        "tempF": 31,
-        "tempC": -1
+        "text": "Mostly clear",
+        "tempF": 29,
+        "tempC": -2
       },
       "moneyline": {
-        "away": "-142",
-        "home": "+120"
+        "away": "-147",
+        "home": "+124"
       },
       "detail": "1/3 - 8:20 PM EST",
       "final": false,
@@ -1854,13 +1854,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
+        "text": "Showers",
         "tempF": 37,
         "tempC": 3
       },
       "moneyline": {
-        "away": "+148",
-        "home": "-176"
+        "away": "+147",
+        "home": "-174"
       },
       "detail": "1/4 - 8:15 PM EST",
       "final": false,
