@@ -1,5 +1,5 @@
 {
-  "now_perth": "Thu, 31 Dec, 3:16 am",
+  "now_perth": "Thu, 31 Dec, 1:46 pm",
   "bengals_next": {
     "id": "401873156",
     "week": 17,
@@ -13,8 +13,8 @@
       "tempC": 1
     },
     "moneyline": {
-      "away": "+403",
-      "home": "-531"
+      "away": "+435",
+      "home": "-581"
     },
     "detail": "12/31 - 8:15 PM EST",
     "final": false,
@@ -34,7 +34,7 @@
       "winner": null,
       "record": "5-9-1"
     },
-    "line": "CIN -10.5",
+    "line": "CIN -11.5",
     "overUnder": 51.5,
     "venue": "Paycor Stadium",
     "city": "Cincinnati",
@@ -289,6 +289,30 @@
   },
   "news_bengals": [
     {
+      "headline": "2027 Pro Bowl rosters for AFC, NFC: Which of the NFL's top players made it?",
+      "summary": "One team had 10 selections while 7 didn't have any. Here are the picks, including one rookie, and one \"did you know\" nugget for each team.",
+      "published": "2026-12-31T04:07:14Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50912722/2027-nfl-pro-bowl-rosters-afc-nfc-top-players"
+    },
+    {
+      "headline": "49ers lead NFL with 10 Pro Bowl picks; Panthers among seven teams shut out",
+      "summary": "Nine of the 49ers' NFL-high 10 Pro Bowl selections were named NFC starters, while seven teams didn't have a player make the rosters, including the Panthers and Patriots.",
+      "published": "2026-12-31T03:43:50Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50925986/49ers-lead-nfl-10-pro-bowl-picks-bengals-land-seven"
+    },
+    {
+      "headline": "A New Year's Eve AFC North clincher on the line as the Bengals host the Ravens",
+      "summary": "Everything is set up for the Bengals to make it one of the best New Year's Eve celebrations in the city of Cincinnati's history on Thursday night.",
+      "published": "2026-12-31T02:30:32Z",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873156"
+    },
+    {
+      "headline": "Bengals RB Chase Brown set to return for potential AFC North clincher vs. Ravens",
+      "summary": "Bengals running back Chase Brown doesn't have an injury status for Thursday night's game against the Ravens and is set to return.",
+      "published": "2026-12-30T20:48:02Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50922126/bengals-rb-chase-brown-set-return-vs-ravens"
+    },
+    {
       "headline": "NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more",
       "summary": "Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason? And could we see any playoff race surprises?",
       "published": "2026-12-30T16:30:00Z",
@@ -311,33 +335,27 @@
       "summary": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
       "published": "2026-12-29T20:07:34Z",
       "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
-    },
-    {
-      "headline": "NFL Power Rankings: Stacking all 32 teams for Week 17, plus the best rookies",
-      "summary": "How does every NFL team stack up with two weeks left? We made our 1-32 ranking and picked each roster's best rookie this season.",
-      "published": "2026-12-29T15:52:36Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
-    },
-    {
-      "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 16",
-      "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 16, with the Dolphins taking a big step toward the No. 1 pick.",
-      "published": "2026-12-29T11:43:03Z",
-      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
-    },
-    {
-      "headline": "Joe Burrow details pregame run-in with giant American flag before Bengals-Colts",
-      "summary": "Before throwing four touchdowns against the Colts, the Bengals' quarterback had to navigate an unexpected pregame obstacle.",
-      "published": "2026-12-29T02:33:34Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50905136/joe-burrow-bengals-american-flag-pregame-colts"
-    },
-    {
-      "headline": "Cold weather, bold fashion: Jahmyr Gibbs, Detroit Lions lead NFL Week 16 arrivals",
-      "summary": "NFL players set the tone in Week 16 by arriving in style.",
-      "published": "2026-12-29T00:22:52Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
     }
   ],
   "news_opponent": [
+    {
+      "headline": "2027 Pro Bowl rosters for AFC, NFC: Which of the NFL's top players made it?",
+      "summary": "One team had 10 selections while 7 didn't have any. Here are the picks, including one rookie, and one \"did you know\" nugget for each team.",
+      "published": "2026-12-31T04:07:14Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50912722/2027-nfl-pro-bowl-rosters-afc-nfc-top-players"
+    },
+    {
+      "headline": "A New Year's Eve AFC North clincher on the line as the Bengals host the Ravens",
+      "summary": "Everything is set up for the Bengals to make it one of the best New Year's Eve celebrations in the city of Cincinnati's history on Thursday night.",
+      "published": "2026-12-31T02:30:32Z",
+      "url": "http://www.espn.com/nfl/preview?gameId=401873156"
+    },
+    {
+      "headline": "Bengals RB Chase Brown set to return for potential AFC North clincher vs. Ravens",
+      "summary": "Bengals running back Chase Brown doesn't have an injury status for Thursday night's game against the Ravens and is set to return.",
+      "published": "2026-12-30T20:48:02Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50922126/bengals-rb-chase-brown-set-return-vs-ravens"
+    },
     {
       "headline": "NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more",
       "summary": "Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason? And could we see any playoff race surprises?",
@@ -367,24 +385,6 @@
       "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 16, with the Dolphins taking a big step toward the No. 1 pick.",
       "published": "2026-12-29T11:43:03Z",
       "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
-    },
-    {
-      "headline": "Ravens shut down Lamar Jackson for the season",
-      "summary": "Jamison Hensley breaks down the situation regarding Lamar Jackson's return to football and contract negotiations.",
-      "published": "2026-12-29T04:43:55Z",
-      "url": "https://www.espn.com/video/clip/_/id/50906765/ravens-shut-lamar-jackson-season"
-    },
-    {
-      "headline": "Ravens' Henry, 32, 'not tripping' over age amid worst season in 9 years",
-      "summary": "Baltimore Ravens running back Derrick Henry confidently pushed back against questions that he's declining at the age of 32.",
-      "published": "2026-12-29T02:08:21Z",
-      "url": "https://www.espn.com/soccer/story/_/id/50905118/baltimore-ravens-derrick-henry-worst-season-9-years"
-    },
-    {
-      "headline": "Cold weather, bold fashion: Jahmyr Gibbs, Detroit Lions lead NFL Week 16 arrivals",
-      "summary": "NFL players set the tone in Week 16 by arriving in style.",
-      "published": "2026-12-29T00:22:52Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50875482/nfl-fashion-arrivals-week-16"
     }
   ],
   "league_week": 17,
@@ -1243,8 +1243,8 @@
         "tempC": 18
       },
       "moneyline": {
-        "away": "+248",
-        "home": "-304"
+        "away": "+252",
+        "home": "-310"
       },
       "detail": "1/2 - 4:30 PM EST",
       "final": false,
@@ -1283,12 +1283,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 61,
+        "tempF": 60,
         "tempC": 16
       },
       "moneyline": {
-        "away": "-406",
-        "home": "+320"
+        "away": "-400",
+        "home": "+316"
       },
       "detail": "1/2 - 8:00 PM EST",
       "final": false,
@@ -1327,12 +1327,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly cloudy",
-        "tempF": 50,
-        "tempC": 10
+        "tempF": 51,
+        "tempC": 11
       },
       "moneyline": {
-        "away": "-145",
-        "home": "+123"
+        "away": "-142",
+        "home": "+120"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1353,7 +1353,7 @@
         "record": "5-10"
       },
       "line": "NO -2.5",
-      "overUnder": 44.5,
+      "overUnder": 45.5,
       "venue": "Mercedes-Benz Stadium",
       "city": "Atlanta",
       "tv": [
@@ -1371,12 +1371,12 @@
       "clock": null,
       "weather": {
         "text": "Sunny",
-        "tempF": 40,
-        "tempC": 4
+        "tempF": 41,
+        "tempC": 5
       },
       "moneyline": {
-        "away": "+219",
-        "home": "-267"
+        "away": "+224",
+        "home": "-273"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1396,7 +1396,7 @@
         "winner": null,
         "record": "4-11"
       },
-      "line": "CLE -5.5",
+      "line": "CLE -6",
       "overUnder": 40.5,
       "venue": "Huntington Bank Field",
       "city": "Cleveland",
@@ -1415,12 +1415,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 64,
-        "tempC": 18
+        "tempF": 62,
+        "tempC": 17
       },
       "moneyline": {
-        "away": "+135",
-        "home": "-160"
+        "away": "+134",
+        "home": "-158"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1459,12 +1459,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 55,
-        "tempC": 13
+        "tempF": 53,
+        "tempC": 12
       },
       "moneyline": {
-        "away": "-138",
-        "home": "+117"
+        "away": "-135",
+        "home": "+114"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1507,8 +1507,8 @@
         "tempC": 23
       },
       "moneyline": {
-        "away": "-1380",
-        "home": "+830"
+        "away": "-1600",
+        "home": "+910"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1547,12 +1547,12 @@
       "clock": null,
       "weather": {
         "text": "Sunny",
-        "tempF": 39,
-        "tempC": 4
+        "tempF": 41,
+        "tempC": 5
       },
       "moneyline": {
-        "away": "-201",
-        "home": "+168"
+        "away": "-197",
+        "home": "+165"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1639,7 +1639,7 @@
         "tempC": 9
       },
       "moneyline": {
-        "away": "-184",
+        "away": "-183",
         "home": "+154"
       },
       "detail": "1/3 - 1:00 PM EST",
@@ -1683,8 +1683,8 @@
         "tempC": 16
       },
       "moneyline": {
-        "away": "-265",
-        "home": "+218"
+        "away": "-267",
+        "home": "+220"
       },
       "detail": "1/3 - 4:05 PM EST",
       "final": false,
@@ -1704,7 +1704,7 @@
         "winner": null,
         "record": "6-9"
       },
-      "line": "LV -5.5",
+      "line": "LV -6",
       "overUnder": 46.5,
       "venue": "State Farm Stadium",
       "city": "Glendale",
@@ -1727,8 +1727,8 @@
         "tempC": 6
       },
       "moneyline": {
-        "away": "+189",
-        "home": "-228"
+        "away": "+194",
+        "home": "-234"
       },
       "detail": "1/3 - 4:25 PM EST",
       "final": false,
@@ -1749,7 +1749,7 @@
         "record": "12-3"
       },
       "line": "CHI -5.5",
-      "overUnder": 49.5,
+      "overUnder": 50.5,
       "venue": "Soldier Field",
       "city": "Chicago",
       "tv": [
@@ -1767,8 +1767,8 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 58,
-        "tempC": 14
+        "tempF": 55,
+        "tempC": 13
       },
       "moneyline": {
         "away": "+970",
@@ -1815,8 +1815,8 @@
         "tempC": -2
       },
       "moneyline": {
-        "away": "-147",
-        "home": "+124"
+        "away": "-145",
+        "home": "+122"
       },
       "detail": "1/3 - 8:20 PM EST",
       "final": false,
@@ -1859,8 +1859,8 @@
         "tempC": 3
       },
       "moneyline": {
-        "away": "+147",
-        "home": "-174"
+        "away": "+146",
+        "home": "-173"
       },
       "detail": "1/4 - 8:15 PM EST",
       "final": false,
