@@ -1,5 +1,5 @@
 {
-  "now_perth": "Thu, 31 Dec, 1:46 pm",
+  "now_perth": "Fri, 1 Jan, 3:41 am",
   "bengals_next": {
     "id": "401873156",
     "week": 17,
@@ -8,13 +8,13 @@
     "state": "pre",
     "clock": null,
     "weather": {
-      "text": "Partly cloudy",
-      "tempF": 33,
-      "tempC": 1
+      "text": "Intermittent clouds",
+      "tempF": 32,
+      "tempC": 0
     },
     "moneyline": {
-      "away": "+435",
-      "home": "-581"
+      "away": "+452",
+      "home": "-610"
     },
     "detail": "12/31 - 8:15 PM EST",
     "final": false,
@@ -34,7 +34,7 @@
       "winner": null,
       "record": "5-9-1"
     },
-    "line": "CIN -11.5",
+    "line": "CIN -10.5",
     "overUnder": 51.5,
     "venue": "Paycor Stadium",
     "city": "Cincinnati",
@@ -289,6 +289,30 @@
   },
   "news_bengals": [
     {
+      "headline": "Bengals RG Dalton Risner hospitalized after emergency surgery for knee infection",
+      "summary": "Bengals right guard Dalton Risner needed emergency surgery ahead of Thursday's game against the Ravens because of a left knee infection.",
+      "published": "2026-12-31T14:41:44Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50929118/bengals-rg-dalton-risner-hospitalized-knee-infection"
+    },
+    {
+      "headline": "Best bets and top prop plays for Thursday's Ravens-Bengals game",
+      "summary": "Odds, analysis and recommended plays to help you bet Thursday night's game between the Ravens and Bengals.",
+      "published": "2026-12-31T15:18:39Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50445324/nfl-week-16-odds-ravens-bengals-betting-preview-props"
+    },
+    {
+      "headline": "Ranking the 2026 NFL season's top 40 most important moments entering Week 17",
+      "summary": "As 2026 comes to a close, let's count down the most influential moments of the NFL season through Week 16 -- starting and ending with Thanksgiving games.",
+      "published": "2026-12-31T11:20:44Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50915240/ranking-top-2026-season-most-important-moments-barnwell"
+    },
+    {
+      "headline": "Bengals can clinch AFC North, snap 3-year playoff drought",
+      "summary": "The Bengals are 10.5-point favorites to beat the Ravens and win the division, which is the first goal on their mission.",
+      "published": "2026-12-31T17:09:03Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50922447/bengals-afc-north-clinch-ravens"
+    },
+    {
       "headline": "2027 Pro Bowl rosters for AFC, NFC: Which of the NFL's top players made it?",
       "summary": "One team had 10 selections while 7 didn't have any. Here are the picks, including one rookie, and one \"did you know\" nugget for each team.",
       "published": "2026-12-31T04:07:14Z",
@@ -311,33 +335,33 @@
       "summary": "Bengals running back Chase Brown doesn't have an injury status for Thursday night's game against the Ravens and is set to return.",
       "published": "2026-12-30T20:48:02Z",
       "url": "https://www.espn.com/nfl/story/_/id/50922126/bengals-rb-chase-brown-set-return-vs-ravens"
-    },
-    {
-      "headline": "NFL Week 17 latest intel, buzz questions, coaching carousel updates, news, more",
-      "summary": "Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason? And could we see any playoff race surprises?",
-      "published": "2026-12-30T16:30:00Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026"
-    },
-    {
-      "headline": "Week 17 odds for every game: Bears early favorites over Lions",
-      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 17.",
-      "published": "2026-12-30T14:22:43Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals"
-    },
-    {
-      "headline": "NFL Week 17 playoff picture: Clinching scenarios for postseason spots, divisions",
-      "summary": "It's possible all 14 playoff spots could be secured in Week 17, as well as the 1-seeds in both conferences. Here's how it could all happen.",
-      "published": "2026-12-29T19:19:07Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50910070/nfl-playoff-picture-2026-clinching-scenarios-week-17"
-    },
-    {
-      "headline": "Live tracking 2026 NFL playoff picture post-Week 16: Bracket, seeds, draft order",
-      "summary": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
-      "published": "2026-12-29T20:07:34Z",
-      "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
     }
   ],
   "news_opponent": [
+    {
+      "headline": "Ravens land only two Pro Bowl nods",
+      "summary": "Jamison Hensley breaks down the Ravens two Pro Bowl selections, their fewest in 21 years.",
+      "published": "2026-12-31T14:48:57Z",
+      "url": "https://www.espn.com/video/clip/_/id/50929189/ravens-land-only-two-pro-bowl-nods"
+    },
+    {
+      "headline": "Best bets and top prop plays for Thursday's Ravens-Bengals game",
+      "summary": "Odds, analysis and recommended plays to help you bet Thursday night's game between the Ravens and Bengals.",
+      "published": "2026-12-31T15:18:39Z",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50445324/nfl-week-16-odds-ravens-bengals-betting-preview-props"
+    },
+    {
+      "headline": "Ranking the 2026 NFL season's top 40 most important moments entering Week 17",
+      "summary": "As 2026 comes to a close, let's count down the most influential moments of the NFL season through Week 16 -- starting and ending with Thanksgiving games.",
+      "published": "2026-12-31T11:20:44Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50915240/ranking-top-2026-season-most-important-moments-barnwell"
+    },
+    {
+      "headline": "How Ravens' blown leads defied odds, decimated title mindset",
+      "summary": "Baltimore was \"expecting something bad to happen\" throughout the season. A look at its historic second-half collapses in six plays.",
+      "published": "2026-12-31T11:00:13Z",
+      "url": "https://www.espn.com/nfl/story/_/id/50910943/baltimore-ravens-blown-leads-defied-odds-title-mindset"
+    },
     {
       "headline": "2027 Pro Bowl rosters for AFC, NFC: Which of the NFL's top players made it?",
       "summary": "One team had 10 selections while 7 didn't have any. Here are the picks, including one rookie, and one \"did you know\" nugget for each team.",
@@ -361,30 +385,6 @@
       "summary": "Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason? And could we see any playoff race surprises?",
       "published": "2026-12-30T16:30:00Z",
       "url": "https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026"
-    },
-    {
-      "headline": "Week 17 odds for every game: Bears early favorites over Lions",
-      "summary": "Odds, spreads, totals and FPI predictions for every NFL game in Week 17.",
-      "published": "2026-12-30T14:22:43Z",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals"
-    },
-    {
-      "headline": "Goodell applauds Fins, Bolts playing to win despite No. 1 pick closer with loss",
-      "summary": "NFL commissioner Roger Goodell wrote in a memo that \"Week 16 was one of the proudest moments\" of the season for him because of the intensity of the competition.",
-      "published": "2026-12-30T11:52:33Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50913905/goodell-applauds-dolphins-chargers-trying-win-game"
-    },
-    {
-      "headline": "NFL Power Rankings: Stacking all 32 teams for Week 17, plus the best rookies",
-      "summary": "How does every NFL team stack up with two weeks left? We made our 1-32 ranking and picked each roster's best rookie this season.",
-      "published": "2026-12-29T15:52:36Z",
-      "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
-    },
-    {
-      "headline": "2027 NFL draft order projections for Round 1, chances for top pick after Week 16",
-      "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 through Week 16, with the Dolphins taking a big step toward the No. 1 pick.",
-      "published": "2026-12-29T11:43:03Z",
-      "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks"
     }
   ],
   "league_week": 17,
@@ -1239,12 +1239,12 @@
       "clock": null,
       "weather": {
         "text": "Mostly sunny",
-        "tempF": 65,
-        "tempC": 18
+        "tempF": 66,
+        "tempC": 19
       },
       "moneyline": {
-        "away": "+252",
-        "home": "-310"
+        "away": "+254",
+        "home": "-313"
       },
       "detail": "1/2 - 4:30 PM EST",
       "final": false,
@@ -1287,8 +1287,8 @@
         "tempC": 16
       },
       "moneyline": {
-        "away": "-400",
-        "home": "+316"
+        "away": "-409",
+        "home": "+323"
       },
       "detail": "1/2 - 8:00 PM EST",
       "final": false,
@@ -1309,7 +1309,7 @@
         "record": "10-5"
       },
       "line": "KC -7.5",
-      "overUnder": 43.5,
+      "overUnder": 44.5,
       "venue": "SoFi Stadium",
       "city": "Inglewood",
       "tv": [
@@ -1331,8 +1331,8 @@
         "tempC": 11
       },
       "moneyline": {
-        "away": "-142",
-        "home": "+120"
+        "away": "-132",
+        "home": "+112"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1371,12 +1371,12 @@
       "clock": null,
       "weather": {
         "text": "Sunny",
-        "tempF": 41,
-        "tempC": 5
+        "tempF": 40,
+        "tempC": 4
       },
       "moneyline": {
-        "away": "+224",
-        "home": "-273"
+        "away": "+244",
+        "home": "-300"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1396,8 +1396,8 @@
         "winner": null,
         "record": "4-11"
       },
-      "line": "CLE -6",
-      "overUnder": 40.5,
+      "line": "CLE -6.5",
+      "overUnder": 41.5,
       "venue": "Huntington Bank Field",
       "city": "Cleveland",
       "tv": [
@@ -1415,12 +1415,12 @@
       "clock": null,
       "weather": {
         "text": "Intermittent clouds",
-        "tempF": 62,
+        "tempF": 63,
         "tempC": 17
       },
       "moneyline": {
-        "away": "+134",
-        "home": "-158"
+        "away": "+137",
+        "home": "-163"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1459,12 +1459,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 53,
-        "tempC": 12
+        "tempF": 56,
+        "tempC": 13
       },
       "moneyline": {
-        "away": "-135",
-        "home": "+114"
+        "away": "-146",
+        "home": "+124"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1507,8 +1507,8 @@
         "tempC": 23
       },
       "moneyline": {
-        "away": "-1600",
-        "home": "+910"
+        "away": "-1700",
+        "home": "+940"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1528,7 +1528,7 @@
         "winner": null,
         "record": "13-2"
       },
-      "line": "BUF -15.5",
+      "line": "BUF -16.5",
       "overUnder": 43.5,
       "venue": "Hard Rock Stadium",
       "city": "Miami Gardens",
@@ -1547,12 +1547,12 @@
       "clock": null,
       "weather": {
         "text": "Sunny",
-        "tempF": 41,
-        "tempC": 5
+        "tempF": 40,
+        "tempC": 4
       },
       "moneyline": {
-        "away": "-197",
-        "home": "+165"
+        "away": "-196",
+        "home": "+164"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1572,7 +1572,7 @@
         "winner": null,
         "record": "10-5"
       },
-      "line": "MIN -4.5",
+      "line": "MIN -3.5",
       "overUnder": 38.5,
       "venue": "MetLife Stadium",
       "city": "East Rutherford",
@@ -1596,7 +1596,7 @@
       },
       "moneyline": {
         "away": "-195",
-        "home": "+163"
+        "home": "+164"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1634,13 +1634,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly cloudy",
-        "tempF": 48,
-        "tempC": 9
+        "text": "Intermittent clouds",
+        "tempF": 50,
+        "tempC": 10
       },
       "moneyline": {
-        "away": "-183",
-        "home": "+154"
+        "away": "-190",
+        "home": "+159"
       },
       "detail": "1/3 - 1:00 PM EST",
       "final": false,
@@ -1678,13 +1678,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Mostly cloudy",
-        "tempF": 60,
+        "text": "Intermittent clouds",
+        "tempF": 61,
         "tempC": 16
       },
       "moneyline": {
-        "away": "-267",
-        "home": "+220"
+        "away": "-252",
+        "home": "+208"
       },
       "detail": "1/3 - 4:05 PM EST",
       "final": false,
@@ -1704,7 +1704,7 @@
         "winner": null,
         "record": "6-9"
       },
-      "line": "LV -6",
+      "line": "LV -5.5",
       "overUnder": 46.5,
       "venue": "State Farm Stadium",
       "city": "Glendale",
@@ -1722,13 +1722,13 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Cloudy",
-        "tempF": 43,
+        "text": "Mostly cloudy",
+        "tempF": 42,
         "tempC": 6
       },
       "moneyline": {
-        "away": "+194",
-        "home": "-234"
+        "away": "+199",
+        "home": "-240"
       },
       "detail": "1/3 - 4:25 PM EST",
       "final": false,
@@ -1749,7 +1749,7 @@
         "record": "12-3"
       },
       "line": "CHI -5.5",
-      "overUnder": 50.5,
+      "overUnder": 49.5,
       "venue": "Soldier Field",
       "city": "Chicago",
       "tv": [
@@ -1767,12 +1767,12 @@
       "clock": null,
       "weather": {
         "text": "Cloudy",
-        "tempF": 55,
-        "tempC": 13
+        "tempF": 58,
+        "tempC": 14
       },
       "moneyline": {
-        "away": "+970",
-        "home": "-1780"
+        "away": "+980",
+        "home": "-1820"
       },
       "detail": "1/3 - 4:25 PM EST",
       "final": false,
@@ -1815,8 +1815,8 @@
         "tempC": -2
       },
       "moneyline": {
-        "away": "-145",
-        "home": "+122"
+        "away": "-142",
+        "home": "+120"
       },
       "detail": "1/3 - 8:20 PM EST",
       "final": false,
@@ -1854,9 +1854,9 @@
       "state": "pre",
       "clock": null,
       "weather": {
-        "text": "Showers",
-        "tempF": 37,
-        "tempC": 3
+        "text": "Cloudy",
+        "tempF": 43,
+        "tempC": 6
       },
       "moneyline": {
         "away": "+146",
@@ -1881,7 +1881,7 @@
         "record": "6-9"
       },
       "line": "GB -3.5",
-      "overUnder": 41.5,
+      "overUnder": 40.5,
       "venue": "Lambeau Field",
       "city": "Green Bay",
       "tv": [
