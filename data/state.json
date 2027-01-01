@@ -243,6 +243,16 @@
     "401873156"
   ],
   "briefing": {
+    "league": {
+      "lines": [
+        "Bills are 13-2 and laid 16.5 at 1-14 Miami, Mon 2:00 am Perth. The 49ers, also 13-2, are 15.5-point favourites over 4-11 Philadelphia, Mon 5:25 am.",
+        "Bears and Lions are both 12-3 and meet at Soldier Field, Mon 5:25 am Perth, Chicago -6, total 49.5. Winner takes the inside track on the NFC North.",
+        "Browns host Indianapolis at -6.5 on Mon 2:00 am. A headline frames it as win-and-get-help for Cleveland's playoff hopes, and they visit Paycor in Week 18.",
+        "Jaguars are 11-4 and favoured by 6.5 over Washington on Sun 5:30 am Perth, total 43.5. Denver, 11-4, is -2.5 at New England on Mon 9:20 am.",
+        "Steelers, 8-6-1 and on an L1, are only 2.5-point favourites at 3-12 Tennessee. Total of 38.5 tells you what the market expects.",
+        "Week 18 times are all unset, including Bears at Vikings and Steelers at Ravens. No kickoff confirmed yet."
+      ]
+    },
     "pregame": null,
     "pregame_for": "401873174",
     "postgame": {
@@ -255,17 +265,7 @@
       "division_meaning": "The AFC North is clinched, per the ESPN headline. Cincinnati sits 11-5 on a W2 with a plus-86 differential. Pittsburgh is 8-6-1, Cleveland 8-7, Baltimore 5-10-1.",
       "the_take": "The run game is the worry heading into January: 14 carries, 46 yards, 3.3 a pop. Burrow threw it 59 times to win a home game against a 5-10-1 team. That math does not hold in the playoffs."
     },
-    "postgame_for": "401873156",
-    "league": {
-      "lines": [
-        "Bills are 13-2 and laid 16.5 at 1-14 Miami, Mon 2:00 am Perth. The 49ers, also 13-2, are 15.5-point favourites over 4-11 Philadelphia, Mon 5:25 am.",
-        "Bears and Lions are both 12-3 and meet at Soldier Field, Mon 5:25 am Perth, Chicago -6, total 49.5. Winner takes the inside track on the NFC North.",
-        "Browns host Indianapolis at -6.5 on Mon 2:00 am. A headline frames it as win-and-get-help for Cleveland's playoff hopes, and they visit Paycor in Week 18.",
-        "Jaguars are 11-4 and favoured by 6.5 over Washington on Sun 5:30 am Perth, total 43.5. Denver, 11-4, is -2.5 at New England on Mon 9:20 am.",
-        "Steelers, 8-6-1 and on an L1, are only 2.5-point favourites at 3-12 Tennessee. Total of 38.5 tells you what the market expects.",
-        "Week 18 times are all unset, including Bears at Vikings and Steelers at Ravens. No kickoff confirmed yet."
-      ]
-    }
+    "postgame_for": "401873156"
   },
   "written_at": "2027-01-01T06:07:19.831Z",
   "last_error": null
