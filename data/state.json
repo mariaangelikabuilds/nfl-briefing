@@ -239,47 +239,34 @@
     "401873152",
     "401873153",
     "401873154",
-    "401873155"
+    "401873155",
+    "401873156"
   ],
   "briefing": {
+    "pregame": null,
+    "pregame_for": "401873174",
+    "postgame": {
+      "what_decided_it": "Cincinnati won the possession game, not the efficiency one. Baltimore averaged 7.7 yards a play to Cincy's 5.7, but the Bengals went 10-17 on third down, 4-4 in the red zone and 1-1 on fourth, and won it 37-30 in OT.",
+      "standouts": [
+        "Joe Burrow: 36/59, 410 yards, 4 TD, 0 INT, including the 8-yard score to Andrei Iosivas in overtime per the ESPN recap.",
+        "Ja'Marr Chase: 12 catches, 185 yards, 3 TD. Tee Higgins added 7 for 106.",
+        "Derrick Henry went for 16 carries, 109 yards and 2 TD, and Baltimore still lost."
+      ],
+      "division_meaning": "The AFC North is clinched, per the ESPN headline. Cincinnati sits 11-5 on a W2 with a plus-86 differential. Pittsburgh is 8-6-1, Cleveland 8-7, Baltimore 5-10-1.",
+      "the_take": "The run game is the worry heading into January: 14 carries, 46 yards, 3.3 a pop. Burrow threw it 59 times to win a home game against a 5-10-1 team. That math does not hold in the playoffs."
+    },
+    "postgame_for": "401873156",
     "league": {
       "lines": [
-        "Bears 12-3 host Lions 12-3 on Mon 4 Jan, 5:25 am Perth, CHI -5.5, total 49.5. Best game of the week and an NFC North seeding swing.",
-        "Buffalo is 13-2 after winning 24-20 at Denver. San Francisco is also 13-2 but lost 20-9 at Kansas City, Purdy throwing two picks.",
-        "Jacksonville is 11-4 after 30-24 at Dallas and hosts Washington on Sun 3 Jan, 5:30 am Perth, JAX -6.5.",
-        "Pittsburgh fell to 8-6-1 losing 16-6 at home to Carolina, who are now 9-6. Steelers are only PIT -2.5 at Tennessee.",
-        "Cleveland is 8-7 after the overtime loss in Baltimore and hosts the 4-11 Colts as a 4.5-point favourite.",
-        "Chargers beat Miami 22-20, dropping the Dolphins to 1-14. Goodell praised both teams for playing to win, per ESPN."
+        "Bills are 13-2 and laid 16.5 at 1-14 Miami, Mon 2:00 am Perth. The 49ers, also 13-2, are 15.5-point favourites over 4-11 Philadelphia, Mon 5:25 am.",
+        "Bears and Lions are both 12-3 and meet at Soldier Field, Mon 5:25 am Perth, Chicago -6, total 49.5. Winner takes the inside track on the NFC North.",
+        "Browns host Indianapolis at -6.5 on Mon 2:00 am. A headline frames it as win-and-get-help for Cleveland's playoff hopes, and they visit Paycor in Week 18.",
+        "Jaguars are 11-4 and favoured by 6.5 over Washington on Sun 5:30 am Perth, total 43.5. Denver, 11-4, is -2.5 at New England on Mon 9:20 am.",
+        "Steelers, 8-6-1 and on an L1, are only 2.5-point favourites at 3-12 Tennessee. Total of 38.5 tells you what the market expects.",
+        "Week 18 times are all unset, including Bears at Vikings and Steelers at Ravens. No kickoff confirmed yet."
       ]
-    },
-    "pregame": {
-      "matchup_read": "Thursday night at Paycor, Bengals 10-5 against a 5-9-1 Ravens team playing out the string. Line is CIN -10.5 with a 51.5 total, kickoff 9:15 am Friday Perth time on Prime Video. Mostly clear, 1C.",
-      "storylines": [
-        "Cincinnati just hung 41 on Indianapolis, with Burrow going 17/23 for 117 yards and 4 touchdowns and the defense forcing five Colts turnovers.",
-        "ESPN headline: Ravens have shut down Lamar Jackson for the season, with contract talks in the background.",
-        "Baltimore arrives on a W1 after beating Cleveland 23-20 in overtime, but sits at minus-53 point differential.",
-        "ESPN's Week 17 clinching scenarios piece says all 14 playoff spots could be locked this week."
-      ],
-      "watch_for": [
-        "Ground game. Perine carried 20 times for 137 yards and a score in Indy, and Cincinnati ran for 189 yards on 33 attempts.",
-        "Red zone work. The Bengals went 5-6 inside the 20 against the Colts, which is how 299 total yards became 41 points.",
-        "Penalties. Six for 59 yards last week. At minus-10.5, sloppy drives are how a bad team hangs around."
-      ],
-      "the_call": "Bengals cover the 10.5. Baltimore is without Jackson for the year per the headline, and Cincinnati's short-field scoring plus the run game should turn this into a four-score night."
-    },
-    "pregame_for": "401873156",
-    "postgame": {
-      "what_decided_it": "Cincinnati lost the yardage battle 299 to 383 and won by 18 because of turnovers. Indy coughed it up five times, four of them Richardson picks. Burrow turned short fields into points: 5-of-6 in the red zone.",
-      "standouts": [
-        " Samaje Perine: 20 carries, 137 yards, 1 TD, plus 3 catches for 29 yards and a receiving score. Career-high rushing night per ESPN.",
-        "Joe Burrow: 17-of-23, 117 yards, 4 TD, 0 INT. Only 4.4 yards per pass, but the offense never gave it back.",
-        "Ja'Marr Chase: 5 catches, 30 yards, 1 TD. Quiet volume, still found the end zone."
-      ],
-      "division_meaning": "Bengals are 10-5 atop the AFC North at plus 79, a clear game up on Pittsburgh at 8-5-1 and Cleveland at 8-6. Baltimore is 4-9-1. Next up is the Ravens at Paycor, Fri 1 Jan 9:15am Perth, CIN -7.",
-      "the_take": "The run game carried this one: 189 yards on 33 carries at 5.7 a pop, with Burrow averaging 4.4 yards an attempt. Worth watching whether that is a plan or a one-week look."
-    },
-    "postgame_for": "401873145"
+    }
   },
-  "written_at": "2026-12-30T05:44:57.500Z",
+  "written_at": "2027-01-01T06:07:19.831Z",
   "last_error": null
 }
